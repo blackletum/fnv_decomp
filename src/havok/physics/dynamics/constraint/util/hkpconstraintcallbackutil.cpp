@@ -41,7 +41,7 @@ struct ListenerOwner
 };
 
 // src: GUESS 0x00d85d40 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d85d40(ListenerArray* pArr)
+static void Object_ProcessEntries_00d85d40(ListenerArray* pArr)
 {
     for (int i = (int)pArr->m_wCount - 1; i >= 0; i--)
     {

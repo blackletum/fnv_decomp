@@ -1425,7 +1425,7 @@ void ReleasePendingTable()
         NiRefObject* pObject = *(NiRefObject**)((char*)g_pendingTable + offset);
         if (pObject)
         {
-            if (pDecrement((volatile long*)&pObject->m_uiRefCount) == 0)
+            if (pDecrement((long*)&pObject->m_uiRefCount) == 0)
                 pObject->DeleteThis();
             *(NiRefObject**)((char*)g_pendingTable + offset) = 0;
         }
@@ -1497,7 +1497,7 @@ int FUN_00a66960_cls::NiGeometryData_GetTextureSet(int a1)
 
 // File-static comparison with a compiler-chosen register convention.
 // @fnv 0x00a66970
-static __declspec(noinline) int CompareFloatArrays(const float* pfA, const float* pfB, unsigned int auiCount)
+static int CompareFloatArrays(const float* pfA, const float* pfB, unsigned int auiCount)
 {
     for (unsigned int i = 0; i < auiCount; i++)
     {
@@ -2701,7 +2701,7 @@ extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long volati
 
 inline void NiTexture::DecRefCount()
 {
-    if (InterlockedDecrement((long volatile*)&m_uiRefCount) == 0)
+    if (InterlockedDecrement((long*)&m_uiRefCount) == 0)
         DeleteThis();
 }
 
@@ -4707,7 +4707,7 @@ void __cdecl ConvertPackedPixelsToRGBA(unsigned int width, unsigned int height, 
     }
 }
 
-static __declspec(noinline) int CompareValues(const float* a, const float* b, unsigned count)
+static int CompareValues(const float* a, const float* b, unsigned count)
 {
     for (unsigned i = 0; i < count; ++i)
     {
@@ -4731,11 +4731,11 @@ struct PivotGeometry
     float* normals;
     float* colors;
     float* texcoords;
-    __declspec(noinline) int NiGeometryData_VertexCompare(unsigned short v0, unsigned short v1, unsigned char mask);
+    int NiGeometryData_VertexCompare(unsigned short v0, unsigned short v1, unsigned char mask);
     int NiGeometryData_ChoosePivot(unsigned short* pusIndex, unsigned char mask, int l, int r);
 };
 // src: XBOX_RETAIL_PDB 0x00a66db0
-__declspec(noinline) int PivotGeometry::NiGeometryData_VertexCompare(unsigned short v0, unsigned short v1, unsigned char mask)
+int PivotGeometry::NiGeometryData_VertexCompare(unsigned short v0, unsigned short v1, unsigned char mask)
 {
     int result;
     if (mask & 1)

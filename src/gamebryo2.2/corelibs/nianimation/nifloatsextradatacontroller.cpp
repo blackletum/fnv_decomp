@@ -155,7 +155,7 @@ void __fastcall RegisterFloatsExtraDataController(
 
 extern char* DAT_0109b220;
 extern "C" size_t __cdecl strlen(const char*);
-__declspec(dllimport) long __stdcall InterlockedDecrement(long volatile*);
+__declspec(dllimport) long __stdcall InterlockedDecrement(long*);
 void* __cdecl NiMalloc(unsigned int);
 void __cdecl NiFree(void*);
 char* __cdecl FUN_00a305b0(char*, unsigned int, const char*, char*, int);

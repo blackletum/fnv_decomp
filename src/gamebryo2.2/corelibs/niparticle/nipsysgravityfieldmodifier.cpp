@@ -271,7 +271,7 @@ void NiPSysGravityFieldModifier::LoadBinary(NiStream& kStream)
     NiPSysFieldModifier::LoadBinary(kStream);
     NiPoint3* a = &originalDirection;
     a->LoadBinary(kStream);
-    volatile unsigned int* src = reinterpret_cast<volatile unsigned int*>(&originalDirection);
+    volatile unsigned int* src = reinterpret_cast<unsigned int*>(&originalDirection);
     src[0] = src[0];
     src[1] = src[1];
     src[2] = src[2];

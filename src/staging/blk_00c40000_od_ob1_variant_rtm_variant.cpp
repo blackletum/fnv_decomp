@@ -720,7 +720,7 @@ struct RefCountedObject
 {
     virtual ~RefCountedObject();
     virtual void vfn_0004();
-    volatile long m_lObjectReferenceCount;
+    long m_lObjectReferenceCount;
 };
 
 extern GlobalObject_00a7b610 g_01202e60;
@@ -1387,7 +1387,7 @@ struct S_00c44d90_Cls
     void(__cdecl* m_pfnWork)(int, int);
     int* m_pArg;
     unsigned int m_uiCount;
-    volatile long m_lIndex;
+    long m_lIndex;
 };
 void __cdecl RunWorkItems(S_00c44d90_Cls* pParam);
 void NiStreamLoadBinary_char_00a643b0(NiStream& kStream, bool& m_bHeaderParsed);
@@ -4188,7 +4188,7 @@ class BC45120Object
 struct Ref462f0
 {
     void* vtable;
-    volatile long references;
+    long references;
 };
 struct Slot462f0
 {
@@ -4512,7 +4512,7 @@ struct RefObj
 {
     int unk00;
     int unk04;
-    volatile long m_iObjectReferenceCount;
+    long m_iObjectReferenceCount;
 };
 struct RefPtr
 {
@@ -4748,7 +4748,7 @@ struct Ref354
 {
     virtual void v00();
     virtual void Destroy();
-    volatile long references;
+    long references;
     void DecRefCount()
     {
         if (!InterlockedDecrement(&references))
@@ -4782,7 +4782,7 @@ inline void LockState354::BSSpinLock_Lock(int)
     else
     {
         unsigned int attempts = 0;
-        while (BSAtomicCompareExchange((volatile long*)&owner, 0, thread))
+        while (BSAtomicCompareExchange((long*)&owner, 0, thread))
         {
             ++attempts;
             if (attempts > 10000)
@@ -4806,7 +4806,7 @@ struct Ref351
 {
     virtual void v00();
     virtual void Destroy();
-    volatile long references;
+    long references;
     void IncRefCount()
     {
         InterlockedIncrement(&references);
@@ -5088,7 +5088,7 @@ class DispatchRef
   public:
     virtual void vfn_00();
     virtual void Destroy();
-    volatile long m_lRefCount;
+    long m_lRefCount;
     __forceinline void IncRefCount()
     {
         InterlockedIncrement(&m_lRefCount);
@@ -5171,7 +5171,7 @@ struct RefTarget
 {
     virtual void Reserved();
     virtual void DeleteThis();
-    volatile long refCount;
+    long refCount;
 };
 
 struct Owner
@@ -5353,7 +5353,7 @@ struct RefObj5b
 
     virtual void DeleteThis();
 
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
 
     int unk08;
 
@@ -5569,7 +5569,7 @@ struct RefObjSI
 {
     virtual ~RefObjSI();
     virtual void DeleteThis();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     void IncRefCount()
     {
         InterlockedIncrement(&m_uiRefCount);
@@ -5808,7 +5808,7 @@ struct QueueRefObj
 {
     int unk00;
     int unk04;
-    volatile long refCount;
+    long refCount;
     void BSTask_int64_DecRefCount();
     __forceinline void AcquireReference()
     {
@@ -5914,7 +5914,7 @@ struct Lock
         else
         {
             unsigned int spins = 0;
-            while (BSAtomicCompareExchange((volatile long*)&owner, 0, currentThread))
+            while (BSAtomicCompareExchange((long*)&owner, 0, currentThread))
             {
                 spins = spins + 1;
                 if (spins > 10000)
@@ -6597,7 +6597,7 @@ struct SpinLock
         else
         {
             unsigned int spins = 0;
-            while (CompareMapLock((volatile long*)&owner, 0, threadId))
+            while (CompareMapLock((long*)&owner, 0, threadId))
             {
                 ++spins;
                 if (spins > 10000)
@@ -7556,7 +7556,7 @@ struct MyRef
 {
     virtual void vf00();
     virtual void DeleteThis();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     void IncRefCount()
     {
         InterlockedIncrement(&m_uiRefCount);
@@ -7671,7 +7671,7 @@ struct C45Object
 {
     virtual void v00();
     virtual void v04();
-    volatile long m04;
+    long m04;
     void Inc()
     {
         InterlockedIncrement(&m04);
@@ -7717,7 +7717,7 @@ struct RefC46
 {
     virtual void V0();
     virtual void DeleteThis();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     __forceinline void DecRefCount()
     {
         if (InterlockedDecrement(&m_uiRefCount) == 0)
@@ -8501,7 +8501,7 @@ struct FUN_00438690
     }
     __forceinline void Wrap(int& index)
     {
-        volatile int divisor = size;
+        int divisor = size;
         if (divisor < 0)
             return;
         if (index < 0)
@@ -8535,7 +8535,7 @@ struct WrappedIndex086
     };
     __forceinline void Wrap(const FUN_00438690& array)
     {
-        volatile int divisor = array.size;
+        int divisor = array.size;
         if (divisor < 0)
             return;
         if (value < 0)
@@ -8639,11 +8639,11 @@ struct RefBase086
     int unk04;
     inline void AcquireReference()
     {
-        NiIncrement086((volatile long*)&unk04);
+        NiIncrement086((long*)&unk04);
     }
     inline void DecRef()
     {
-        if (!NiDecrement086((volatile long*)&unk04))
+        if (!NiDecrement086((long*)&unk04))
             v1();
     }
 };
@@ -9793,7 +9793,7 @@ struct List
 struct Object
 {
     int field_00;
-    volatile long field_04;
+    long field_04;
 };
 struct Ref
 {
@@ -9914,7 +9914,7 @@ struct S_C5B4D0_Node
 {
     virtual void v0();
     virtual void DeleteThis();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     int unk08;
     int unk0c;
     int unk10;
@@ -10171,7 +10171,7 @@ struct NavObject
 {
     virtual void Dtor();
     virtual void DeleteThis();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     __forceinline void IncRefCount()
     {
         InterlockedIncrement(&m_uiRefCount);
@@ -10414,7 +10414,7 @@ struct RefC5BB
 {
     virtual void v_00();
     virtual void v_04();
-    volatile long field_04;
+    long field_04;
     void IncRefCount()
     {
         InterlockedIncrement(&field_04);
@@ -11095,7 +11095,7 @@ struct MyNode
 {
     virtual void vfn_0000();
     virtual void DeleteThis();
-    volatile long refs;
+    long refs;
     __forceinline void IncRefCount()
     {
         InterlockedIncrement(&refs);
@@ -11230,7 +11230,7 @@ class CloneObj
     virtual void v16();
     virtual void v17();
     virtual CloneObj* MakeClone(unsigned int cloning);
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     void DeleteThis();
     void IncRefCount()
     {
@@ -11300,7 +11300,7 @@ extern "C" __declspec(dllimport) unsigned long __stdcall WaitForSingleObject(voi
                                                                              unsigned long dwMilliseconds);
 struct SyncC44
 {
-    volatile long count;
+    long count;
     void* handle;
 };
 // 8-byte local: only the pointer is stored. The second dword is the unreferenced
@@ -11405,7 +11405,7 @@ struct RemovalMapLink
 struct RemovalMapObject
 {
     long unk00, unk04;
-    volatile long count;
+    long count;
     void BSTask_int64_DecRefCount();
 };
 extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(volatile long*);
@@ -11538,7 +11538,7 @@ struct RemovalMapState
 extern "C" __declspec(dllimport) int __stdcall ReleaseSemaphore(void*, long, long*);
 struct WorkerSemaphore
 {
-    volatile long count;
+    long count;
     void* handle;
     inline void Wait()
     {
@@ -11590,8 +11590,8 @@ struct WorkerJob
 {
     virtual ~WorkerJob();
     int unk04;
-    volatile long refs;
-    volatile long state;
+    long refs;
+    long state;
     inline void AddRef()
     {
         InterlockedIncrement(&refs);
@@ -12082,7 +12082,7 @@ struct C5RefObj
         if (InterlockedDecrement(&m_uiRefCount) == 0)
             vfn_04();
     }
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
 };
 struct C5Mat3
 {

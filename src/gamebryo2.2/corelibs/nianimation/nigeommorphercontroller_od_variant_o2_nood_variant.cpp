@@ -30,7 +30,7 @@ __forceinline void StrArr::append(char*& value)
         SetSize(index + m_usGrowBy);
     SetAt(index, value);
 }
-__declspec(noinline) void StrArr::SetAt(unsigned int index, char*& value)
+void StrArr::SetAt(unsigned int index, char*& value)
 {
     if (index >= m_usSize)
     {

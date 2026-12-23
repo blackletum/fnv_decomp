@@ -37,7 +37,7 @@ static const VTable g_vtbl = {
 struct MyCls
 {
     const VTable* m_vtbl;
-    __declspec(noinline) void SetVirtualTable_00cbbfe0();
+    void SetVirtualTable_00cbbfe0();
     MyCls* EvaluateValue_00cbc450(int arg);
 };
 // src: GUESS 0x00cbbfe0 (confidence: low)

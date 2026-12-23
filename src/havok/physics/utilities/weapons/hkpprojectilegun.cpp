@@ -97,7 +97,7 @@ class hkpProjectileGun : public hkpFirstPersonGun
     void* m_world; // src: XBOX_RETAIL_PDB +0x38 (old: m_pOwningWorld)
     void* m_destructionWorld; // src: XBOX_RETAIL_PDB +0x3c (old: m_pBroadPhaseRegionData)
     hkpProjectileGun(void* flag);
-    __declspec(noinline) virtual ~hkpProjectileGun() throw();
+    virtual ~hkpProjectileGun() throw();
     virtual void trigger(int, int);
     virtual void v10(float, int, int, int, int, int);
     void TriggerIfElapsed(int, int);
@@ -106,8 +106,8 @@ class hkpProjectileGun : public hkpFirstPersonGun
     __declspec(noinline) void ClearProjectileFlags();
     hkpGunProjectile* FindFirstUnflaggedObject();
     void destroyAgedProjectiles(float);
-    __declspec(noinline) void clearProjectiles() throw();
-    __declspec(noinline) void removeDestroyedProjectiles();
+    void clearProjectiles() throw();
+    void removeDestroyedProjectiles();
     void onUpdate(float, int, int, int, int, int);
     void GetCallResult(unsigned int);
     void addProjectile(hkpGunProjectile*);

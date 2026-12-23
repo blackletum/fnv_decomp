@@ -1679,7 +1679,7 @@ void SeqOwner::hkpMoppDefaultSplitter_findSplittingPlanePositions(OutRec* node, 
     tail->count = 0;
 }
 // src: HAVOK_LIB 0x00e0a850
-__declspec(noinline) float ScorerObj::hkpMoppCostFunction_costUnbalancedPlaneLeft(SearchCtx* c)
+float ScorerObj::hkpMoppCostFunction_costUnbalancedPlaneLeft(SearchCtx* c)
 {
     float center = (c->range0 + c->range1) * 0.5;
     float diff = c->cand - center;
@@ -1710,7 +1710,7 @@ __declspec(noinline) float ScorerObj::hkpMoppCostFunction_costUnbalancedPlaneLef
 
 extern "C" double fabs(double);
 // src: HAVOK_LIB 0x00e0a6c0
-__declspec(noinline) float ScorerObj::hkpMoppCostFunction_costNumUnBalanced(SearchCtx* c)
+float ScorerObj::hkpMoppCostFunction_costNumUnBalanced(SearchCtx* c)
 {
     float d = (float)(c->index - c->pos);
     d = (float)fabs(d);

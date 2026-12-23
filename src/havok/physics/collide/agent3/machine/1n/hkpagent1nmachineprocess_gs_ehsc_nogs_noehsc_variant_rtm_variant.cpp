@@ -1024,7 +1024,7 @@ struct AgentProcessingBodyTemp
     AgentTransform m_kTransformA;
     AgentTransform m_kTransformB;
 };
-__declspec(noinline) static void CreateAgentInputWithTemporaryBodies(MachineAgentInputLocalForm& in,
+static void CreateAgentInputWithTemporaryBodies(MachineAgentInputLocalForm& in,
                                                                      AgentProcessingBodyTemp& temp,
                                                                      MachineAgentInputLocalForm& out)
 {

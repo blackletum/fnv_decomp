@@ -55,7 +55,7 @@ struct D892State
 // src: GUESS 0x00d892f0 (confidence: low)
 // pdb: hkSolver::applyAngularImpulse0 | hkpSolver.obj | debug, object-file run extension, low
 // pdb params: imp, jac, mA, mB, sr
-static __declspec(noinline) void hkVector4_UpdateState_00d892f0(const D892Params* params, bool update, D892State* state,
+static void hkVector4_UpdateState_00d892f0(const D892Params* params, bool update, D892State* state,
                                               const hkVector4* vel, const hkVector4* damping)
 {
     LocalM128 dt = _mm_load_ss(&state->m_dt);

@@ -1166,8 +1166,8 @@ struct Base_b4888
 {
     unsigned int unk00;
     unsigned short unk04;
-    volatile unsigned short m_06;
-    volatile unsigned int m_08;
+    unsigned short m_06;
+    unsigned int m_08;
 
     Base_b4888()
     {

@@ -101,5 +101,5 @@ inline hkMoppBvTreeShapeBase::~hkMoppBvTreeShapeBase() throw()
 
 // @fnv 0x00d543e0
 // pdb: hkpMoppBvTreeShape::~hkpMoppBvTreeShape | hkpMoppBvTreeShape.obj | retail, upstream name already matches, high
-__declspec(noinline) hkpMoppBvTreeShape::~hkpMoppBvTreeShape() throw()
+hkpMoppBvTreeShape::~hkpMoppBvTreeShape() throw()
 {}

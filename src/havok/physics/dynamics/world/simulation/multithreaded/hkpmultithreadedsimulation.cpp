@@ -317,7 +317,7 @@ struct FUN_00d02c80 : FUN_00d0d020
     FUN_00cf6da0 secondLock;
     FUN_00c90f30 counter;
     int unkB8, unkBC;
-    volatile int active;
+    int active;
     int unkC4;
     int unkC8;
     int unkCC;
@@ -1819,7 +1819,7 @@ struct S00d02880_Key
 // src: HAVOK_LIB 0x00d02880
 // pdb: getIslandEntriesInfo | hkpMultithreadedSimulation.obj | retail, upstream name already matches, high
 // pdb params: island, islandEntriesInfos
-static __declspec(noinline) S00d02880_Elem* getIslandEntriesInfo(S00d02880_Arr* island, S00d02880_Key islandEntriesInfos)
+static S00d02880_Elem* getIslandEntriesInfo(S00d02880_Arr* island, S00d02880_Key islandEntriesInfos)
 {
     int key = islandEntriesInfos.v;
     long i = 0;
@@ -3521,7 +3521,7 @@ struct Stepper
 
     int f064;
 
-    volatile char enabled;
+    char enabled;
     char flag69, flag6a, flag6b;
 
     PairBuffer<StepPair> added;

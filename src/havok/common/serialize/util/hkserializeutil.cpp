@@ -721,7 +721,7 @@ struct S00d48680_Obj
 // src: XBOX_RETAIL_PDB 0x00d48680
 // pdb: `anonymous namespace'::loadStreamIntoBuffer | hkSerializeUtil.obj | retail, call graph, high
 // pdb params: stream, buf
-static __declspec(noinline) void anonymous_namespace_loadStreamIntoBuffer(S00d48680_Obj* stream, S00d48680_Arr* buf)
+static void anonymous_namespace_loadStreamIntoBuffer(S00d48680_Obj* stream, S00d48680_Arr* buf)
 {
     unsigned char flag;
     if (stream->v9(flag))
@@ -865,7 +865,7 @@ struct RootObject
 {
     ObjectImpl* impl;
     void hkDataObject_hkDataObject(ObjectImpl*) throw();
-    __declspec(noinline) void ReleaseStorage_00dba7f0() throw();
+    void ReleaseStorage_00dba7f0() throw();
     RootObject(ObjectImpl* p) throw()
     {
         hkDataObject_hkDataObject(p);
@@ -962,7 +962,7 @@ struct DeprecatedLoader
     virtual Resource* load(LoadStream&, const LoadFormat&, LoadError*) throw();
 };
 // src: GUESS 0x00d48760 (confidence: low)
-static __declspec(noinline) __declspec(nothrow) Resource* Object_ProcessAndReturnValue_00d48760(LoadStream& input, const LoadFormat& format,
+static __declspec(nothrow) Resource* Object_ProcessAndReturnValue_00d48760(LoadStream& input, const LoadFormat& format,
                                                                        LoadError* error,
                                                                        const TypeRegistry& types) throw()
 {
@@ -1115,7 +1115,7 @@ struct S00d48950_Sys
 // pdb: `anonymous namespace'::checkTagfileWorld | hkSerializeUtil.obj | retail, unique string literal, high
 // pdb params: world, errorOut, versionManager, classReg
 // pdb locals: classes, assertBuf, ostr
-static __declspec(noinline) int anonymous_namespace_checkTagfileWorld(S00d48950_Result* world, S00d48950_Target* errorOut,
+static int anonymous_namespace_checkTagfileWorld(S00d48950_Result* world, S00d48950_Target* errorOut,
                                              S00d48950_Lookup* versionManager, S00d48950_Root* classReg)
 {
     errorOut->hkVersionPatchManager_recomputePatchDependencies();
@@ -1155,7 +1155,7 @@ S00d48950_Result* volatile g00d48950_result;
 S00d48950_Target* volatile g00d48950_target;
 S00d48950_Lookup* volatile g00d48950_lookup;
 S00d48950_Root* volatile g00d48950_root;
-volatile int g00d48950_out;
+int g00d48950_out;
 void S00d48950_Caller()
 {
     g00d48950_out = anonymous_namespace_checkTagfileWorld(g00d48950_result, g00d48950_target, g00d48950_lookup, g00d48950_root);

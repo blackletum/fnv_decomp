@@ -83,7 +83,7 @@ void* __fastcall ReleaseQuaternionInterpolator(NiQuaternionInterpolator* self, v
     NiRefObject* p = self->m_spQuaternionData.m_pObject;
     if (p)
     {
-        if (InterlockedDecrement((long volatile*)&p->m_uiRefCount) == 0)
+        if (InterlockedDecrement((long*)&p->m_uiRefCount) == 0)
             p->DeleteThis();
     }
     self->NiKeyBasedInterpolator::~NiKeyBasedInterpolator();
@@ -105,7 +105,6 @@ bool __fastcall IsQuaternionPose(NiQuaternionInterpolator* self, void*, unsigned
 }
 
 extern "C" void* __cdecl memcpy(void*, const void*, unsigned int);
-#pragma intrinsic(memcpy)
 
 inline void CopyQuaternionValue(NiQuaternion& dst, const NiQuaternion& src)
 {
@@ -114,7 +113,7 @@ inline void CopyQuaternionValue(NiQuaternion& dst, const NiQuaternion& src)
 
 inline void NiRefObject::DecRefCount()
 {
-    if (InterlockedDecrement((long volatile*)&m_uiRefCount) == 0)
+    if (InterlockedDecrement((long*)&m_uiRefCount) == 0)
         DeleteThis();
 }
 
@@ -229,7 +228,7 @@ void CopyRotationData();
 
 inline void DecRef(NiRefObject* p)
 {
-    if (InterlockedDecrement((long volatile*)&p->m_uiRefCount) == 0)
+    if (InterlockedDecrement((long*)&p->m_uiRefCount) == 0)
         p->DeleteThis();
 }
 
@@ -241,7 +240,7 @@ inline void Assign(NiRefObject*& dst, NiRefObject* src)
             DecRef(dst);
         dst = src;
         if (dst)
-            InterlockedIncrement((long volatile*)&dst->m_uiRefCount);
+            InterlockedIncrement((long*)&dst->m_uiRefCount);
     }
 }
 

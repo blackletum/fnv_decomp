@@ -834,7 +834,7 @@ void S00cfa6e0_Dst::hkpConstraintQueryIn_set(S00cfa6e0_Src* apSource, S00cfa6e0_
 struct FUN_00cfa7d0
 {
     int m_0000;
-    volatile int m_0004;
+    int m_0004;
     int m_0008;
     int m_000C;
     int m_0010;
@@ -1284,10 +1284,10 @@ static __forceinline void unlockWorldOperations(hkpWorld* world) {
 // Retain the missing memory-usage method without duplicating the world layout.
 class hkpWorldMemoryUsage : public hkpWorld {
 public:
-    __declspec(noinline) void ComputeMemoryUsage(MemoryRequirements*);
+    void ComputeMemoryUsage(MemoryRequirements*);
 };
 
-__declspec(noinline) void hkpWorldMemoryUsage::ComputeMemoryUsage(MemoryRequirements* memory) {
+void hkpWorldMemoryUsage::ComputeMemoryUsage(MemoryRequirements* memory) {
     memory->max = memory->sum = 0;
     memory->biggest = 0;
     for (int index=m_activeSimulationIslands.m_iElementCount-1; index>=0; --index) {

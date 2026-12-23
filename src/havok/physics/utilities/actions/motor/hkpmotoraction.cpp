@@ -45,7 +45,7 @@ struct FUN_00d4d720
     int unk1c;
     hkVec4 m_kAxisEndPoints;
     volatile float m_fSpinRate;
-    volatile float m_fGain;
+    float m_fGain;
     volatile unsigned char m_bSlotEnabled;
 
     FUN_00d4d720(int body, const float* axis, float spinRate, float gain);

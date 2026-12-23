@@ -166,7 +166,7 @@ inline hkStringBuf& hkStringBuf::operator=(const char* s)
 // @fnv 0x00cbbd40
 // src: XBOX_RETAIL_PDB 0x00cbbd40
 // pdb: Writer::MemberWriteFlags::~MemberWriteFlags | hkBinaryTagfileWriter.obj | retail, call graph, high
-__declspec(noinline) void hkStringBuf::Writer_MemberWriteFlags_dtor() throw()
+void hkStringBuf::Writer_MemberWriteFlags_dtor() throw()
 {
     hkMemoryRouter* pHolder = (&hkMemoryRouter::getInstance());
     hkMemoryAllocator* r = reinterpret_cast<hkMemoryAllocator*>(pHolder->m_temp);

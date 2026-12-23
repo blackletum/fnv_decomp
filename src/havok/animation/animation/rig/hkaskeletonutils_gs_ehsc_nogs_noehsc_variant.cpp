@@ -329,7 +329,7 @@ void __cdecl hkQsTransform_ProcessEntries_00cddf20(int numTransforms, const hkQs
     }
 }
 
-__declspec(noinline) inline void hkQuaternion::SetProduct(const hkQuaternion& q0, const hkQuaternion& q1)
+inline void hkQuaternion::SetProduct(const hkQuaternion& q0, const hkQuaternion& q1)
 {
     __m128 a = reinterpret_cast<const __m128&>(q0);
     __m128 b = reinterpret_cast<const __m128&>(q1);

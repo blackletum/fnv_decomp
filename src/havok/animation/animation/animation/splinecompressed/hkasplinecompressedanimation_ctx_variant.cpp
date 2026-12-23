@@ -44,8 +44,8 @@ int __stdcall S00e340e0_read(const unsigned char* p, float t, unsigned char qt, 
 // The shared header supplies the complete animation layout but not these sampling entry points.
 // This fieldless adapter adds their declarations without duplicating animation storage.
 struct SplineAnimationSampler : hkaSplineCompressedAnimation {
-    __declspec(noinline) void hkaAnimation_getFrameAndDelta(float time, unsigned int& frameOut, float& deltaOut) const;
-    __declspec(noinline) void GetBlockAndTime(unsigned int frame, float delta, int& blockOut, float& blockTimeOut, unsigned char& quantizedTimeOut) const;
+    void hkaAnimation_getFrameAndDelta(float time, unsigned int& frameOut, float& deltaOut) const;
+    void GetBlockAndTime(unsigned int frame, float delta, int& blockOut, float& blockTimeOut, unsigned char& quantizedTimeOut) const;
     __declspec(noinline) void EvaluateSpline(float t, unsigned char qt, unsigned char q, int type, const unsigned char*& data, hkVector4& out) const;
     __declspec(noinline) void ExtractFrame(float t, unsigned char qt, unsigned char q, int type, const unsigned char*& data, hkQuaternion& out) const;
     __declspec(noinline) void sampleScale(float t, unsigned char qt, unsigned char q, int type, const unsigned char*& data, hkVector4& out) const;

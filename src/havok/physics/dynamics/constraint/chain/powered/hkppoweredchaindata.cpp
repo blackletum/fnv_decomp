@@ -281,7 +281,7 @@ struct S00e3b810_Dst
 
 // @fnv 0x00e3b810
 // src: HAVOK_LIB 0x00e3b810
-static __declspec(noinline) void hk1dAngularVelocityMotorCommitJacobianInMotorInfo(const S00e3b810_Src* src, S00e3b810_Dst* d, S00e3b810_Out* out,
+static void hk1dAngularVelocityMotorCommitJacobianInMotorInfo(const S00e3b810_Src* src, S00e3b810_Dst* d, S00e3b810_Out* out,
                                               const float* s)
 {
     out->m_uiX = src->m_uiZ * s[1];

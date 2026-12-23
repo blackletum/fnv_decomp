@@ -905,9 +905,9 @@ class A1400FixedString
         {
             char* pcNew = kOther.m_pcHandle;
             if (pcNew != g_pcA1400NullString)
-                InterlockedIncrement((long volatile*)(pcNew - 8));
+                InterlockedIncrement((long*)(pcNew - 8));
             if (m_pcHandle != g_pcA1400NullString)
-                InterlockedDecrement((long volatile*)(m_pcHandle - 8));
+                InterlockedDecrement((long*)(m_pcHandle - 8));
             m_pcHandle = pcNew;
         }
         return *this;
@@ -1033,7 +1033,7 @@ struct RefObject
 {
     virtual void Virtual0();
     virtual void Release();
-    volatile long referenceCount;
+    long referenceCount;
     void DecRefCount()
     {
         if (InterlockedDecrement(&referenceCount) == 0)
@@ -1164,7 +1164,7 @@ struct A33950RefObject
 {
     virtual void Unused();
     virtual void Release();
-    volatile long refCount;
+    long refCount;
 };
 struct A33950Object
 {
@@ -1430,7 +1430,7 @@ struct IDTag
     static void ReleaseStr(char* pc)
     {
         if (pc)
-            InterlockedDecrement((long volatile*)(pc - 8));
+            InterlockedDecrement((long*)(pc - 8));
     }
     IDTag& operator=(const IDTag& kTag);
     static void* operator new[](unsigned int uiSize)

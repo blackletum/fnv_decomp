@@ -27,7 +27,6 @@ struct NiMatrix3_ColView : public NiMatrix3
     { return NiPoint3((&m_pEntry[0][0])[c], (&m_pEntry[0][0])[3+c], (&m_pEntry[0][0])[6+c]); }
 };
 extern "C" void* __cdecl memcpy(void*, const void*, unsigned int);
-#pragma intrinsic(memcpy)
 // The shared stream declarations omit the position and transfer callback fields.
 inline unsigned int NiBinaryStream::BinaryRead(void* buffer, unsigned int bytes, unsigned int* sizes, unsigned int count)
 {
@@ -96,7 +95,7 @@ extern const void* DAT_0109b5ac[];
 // @fnv 0x00a5ecb0
 // pdb: NiNode::NiNode | NiNode.obj | retail, call graph, medium
 // pdb params: uiNumChildren
-__declspec(noinline) NiNode* __fastcall InitializeNiNode(NiNode* node, void*, unsigned int uiNumChildren)
+NiNode* __fastcall InitializeNiNode(NiNode* node, void*, unsigned int uiNumChildren)
 {
     ::new ((void*)node) NiAVObject;
     *(const void***)node = DAT_0109b5ac;
@@ -416,7 +415,7 @@ inline void LengthInPlace(float& value, float a, float b)
 {
     value = a * a + b * b;
     value = (float)sqrt((double)value);
-    static_cast<volatile float&>(value) = static_cast<const volatile float&>(value);
+    static_cast<float&>(value) = static_cast<const volatile float&>(value);
 }
 inline float RoundTo(float& out, float value)
 {

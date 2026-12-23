@@ -627,7 +627,7 @@ __forceinline hkReal hkpSampledHeightFieldShape::getScaledHeight(int x, int z) c
 }
 
 
-__declspec(noinline) hkBool
+hkBool
 // src: XBOX_PDB 0x00d26940
     __cdecl hkpTriSampledHeightFieldBvTreeShape_getExtentsForQueryAabb(const hkAabb& aabb, const hkpTriSampledHeightFieldCollection* collection, hkUint32& minX,
                          hkUint32& maxX, hkUint32& minZ, hkUint32& maxZ)

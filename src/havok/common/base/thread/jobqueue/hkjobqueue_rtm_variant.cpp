@@ -779,7 +779,7 @@ struct FUN_00d05490 : D05490Base
     int m_i54;
     SubObj m_sub;
     int m_i70;
-    volatile unsigned char m_b74;
+    unsigned char m_b74;
     unsigned char m_b75;
     unsigned char m_b76;
     unsigned char m_b77;
@@ -1061,18 +1061,18 @@ __forceinline unsigned int ReadTick(volatile unsigned int* tick)
     return *tick;
 }
 struct TimerSamples {
-    volatile unsigned int cloth;
-    volatile unsigned int pathfinding;
-    volatile unsigned int physicsSecondary;
-    volatile unsigned int characterProxy;
-    volatile unsigned int raycast;
-    volatile unsigned int userJob;
-    volatile unsigned int behavior;
-    volatile unsigned int unknownJob;
-    volatile unsigned int collision;
-    volatile unsigned int end;
-    volatile unsigned int physics;
-    volatile unsigned int animation;
+    unsigned int cloth;
+    unsigned int pathfinding;
+    unsigned int physicsSecondary;
+    unsigned int characterProxy;
+    unsigned int raycast;
+    unsigned int userJob;
+    unsigned int behavior;
+    unsigned int unknownJob;
+    unsigned int collision;
+    unsigned int end;
+    unsigned int physics;
+    unsigned int animation;
 };
 struct JobFetchView {
     int ForwardWithZero(int job, int flags);

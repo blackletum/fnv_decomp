@@ -1038,7 +1038,7 @@ struct RefEntryObject
 {
     virtual void Unknown();
     virtual void Release();
-    volatile long referenceCount;
+    long referenceCount;
     void IncRefCount()
     {
         InterlockedIncrement(&referenceCount);
@@ -2714,15 +2714,15 @@ class CAC680Object
 // Rect-like record used by InitRect and its helper.
 struct FUN_00cb0ed0_rect
 {
-    volatile int m_fMinimumU;
-    volatile int m_fMinimumV;
-    volatile int m_fMaximumU;
-    volatile int m_fMaximumV;
-    volatile bool m_bValueAt0C;
+    int m_fMinimumU;
+    int m_fMinimumV;
+    int m_fMaximumU;
+    int m_fMaximumV;
+    bool m_bValueAt0C;
 };
 void __cdecl hkMonitorStream_resize(FUN_00cb0ed0_rect* pRect, int aFlag);
 void __cdecl InitRect(FUN_00cb0ed0_rect* pRect, int nLeft, int nSize);
-static __declspec(noinline) char CB1030ToLower(char c)
+static char CB1030ToLower(char c)
 {
     if (c >= 'A' && c <= 'Z')
         return (char)(c - 'A' + 'a');
@@ -5909,13 +5909,13 @@ struct WorkState
     union
     {
         int offset;
-        volatile unsigned int beginTick;
+        unsigned int beginTick;
     };
     union
     {
         unsigned int size;
         int remaining;
-        volatile unsigned int endTick;
+        unsigned int endTick;
     };
     S00cbf950_Target* volatile owner;
 };

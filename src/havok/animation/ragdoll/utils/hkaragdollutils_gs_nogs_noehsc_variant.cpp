@@ -153,7 +153,7 @@ extern char str_010cbd50[];
 // pdb: _accessConstraintPivotA | hkaRagdollUtils.obj | retail, upstream name already matches, high
 // pdb params: constraint
 // pdb locals: assertBuf, ostr
-static __declspec(noinline) void* _accessConstraintPivotA(ShapeOwner* constraint)
+static void* _accessConstraintPivotA(ShapeOwner* constraint)
 {
     InnerShape* shape = constraint->inner;
     switch (shape->getType())
@@ -179,8 +179,8 @@ static __declspec(noinline) void* _accessConstraintPivotA(ShapeOwner* constraint
         return 0;
     }
 }
-volatile int g_in9c40;
-volatile int g_out9c40;
+int g_in9c40;
+int g_out9c40;
 void CallTarget_ce9c40()
 {
     g_out9c40 = (int)_accessConstraintPivotA((ShapeOwner*)g_in9c40);

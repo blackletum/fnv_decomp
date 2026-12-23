@@ -14,7 +14,6 @@
 #include "../../../../../../include/hkMonitorStream.h"
 #include <xmmintrin.h>
 
-extern "C" void _ReadWriteBarrier(void);
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long dwTlsIndex);
 extern unsigned long DAT_0126835c;
 extern double DAT_010d09b8;
@@ -39,7 +38,6 @@ void hkpDashpotAction::applyAction_00d4da60(hkPadSpu<const hkStepInfo*> stepInfo
         {
             hkMonitorStream::TimerCommand* pRec = reinterpret_cast<hkMonitorStream::TimerCommand*>(pBuf->m_end.m_storage);
             pRec->m_commandAndMonitor = "TtDashpot";
-            _ReadWriteBarrier();
             unsigned int tick;
             __asm {
                 rdtsc
@@ -70,7 +68,6 @@ void hkpDashpotAction::applyAction_00d4da60(hkPadSpu<const hkStepInfo*> stepInfo
     __m128 damping = _mm_load_ss(&factor);
     __m128 dampingVec = _mm_shuffle_ps(damping,damping,0);
     _mm_store_ps(&impulse->x, _mm_add_ps(_mm_mul_ps(dampingVec, relVel), impulse->m_vComponents));
-    _ReadWriteBarrier();
     _mm_store_ps(&scratch.opposite.x, _mm_mul_ps(dashpotApplyBroadcast(DAT_01012054), impulse->m_vComponents));
     entityA->activate_00c9c1d0();
     entityA->m_motion.ApplyImpulseAtPoint(scratch.opposite, scratch.points[1]);
@@ -83,7 +80,6 @@ void hkpDashpotAction::applyAction_00d4da60(hkPadSpu<const hkStepInfo*> stepInfo
         {
             hkMonitorStream::TimerCommand* pRec = reinterpret_cast<hkMonitorStream::TimerCommand*>(pBuf->m_end.m_storage);
             pRec->m_commandAndMonitor = "Et";
-            _ReadWriteBarrier();
             unsigned int tick;
             __asm {
                 rdtsc

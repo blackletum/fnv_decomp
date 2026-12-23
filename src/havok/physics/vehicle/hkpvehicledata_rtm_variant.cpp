@@ -427,7 +427,6 @@ __forceinline void initVehicleComponents(hkpVehicleData& self,
                                          const RigidBody* chassis)
 {
     self.m_alreadyInitialised = true;
-    _ReadWriteBarrier();
 
     int axle = 0;
     if (self.m_numWheels > 0)

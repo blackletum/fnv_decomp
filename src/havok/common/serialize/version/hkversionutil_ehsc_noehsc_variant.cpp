@@ -177,14 +177,13 @@ struct S00dc15a0_Array
 };
 extern "C" void __cdecl hkArrayUtil__reserve(S00dc15a0_Buffer* mem, int** array, int numElem, int sizeElem);
 // src: GUESS 0x00dc12c0 (confidence: low)
-static __declspec(noinline) int Object_ComputeValue_00dc12c0(S00dc15a0_Params* params, int value, int flags, S00dc15a0_Array* arr)
+static int Object_ComputeValue_00dc12c0(S00dc15a0_Params* params, int value, int flags, S00dc15a0_Array* arr)
 {
     arr->m_iElementCount = (int)&params + (int)&value + (int)&flags;
     return arr->m_capFlags;
 }
 int __cdecl Object_BuildIndexArrayAndDispatch(S00dc15a0_Params* params, int value, int flags);
 
-extern "C" void _ReadWriteBarrier();
 struct ByteBuffer
 {
     ~ByteBuffer();
@@ -348,7 +347,7 @@ struct ListenerInput
 // pdb: `anonymous namespace'::copySomeObjects | hkVersionUtil.obj | retail, object-file run extension, low
 // pdb params: objectsIn, objectsOut, objectIndices, tracker
 // pdb locals: buffer, out, relocations, overrides, copier
-static __declspec(noinline) char* Object_ComputeValue_00dc12c0(IndexArray* indices, ObjectInput objectInput, OffsetInput offsetInput,
+static char* Object_ComputeValue_00dc12c0(IndexArray* indices, ObjectInput objectInput, OffsetInput offsetInput,
                                                CopyListener* listener)
 {
     ByteBuffer buffer;
@@ -376,7 +375,6 @@ static __declspec(noinline) char* Object_ComputeValue_00dc12c0(IndexArray* indic
     map.size = 0;
     map.capacity = -1;
     hkMemoryRouter* mapRouter = (&hkMemoryRouter::getInstance());
-    _ReadWriteBarrier();
     map.EnsureCapacity(reinterpret_cast<CopyAllocator*>(mapRouter->m_heap), 0);
     int i;
     for (i = 0; i < indices->size; ++i)
@@ -394,7 +392,6 @@ static __declspec(noinline) char* Object_ComputeValue_00dc12c0(IndexArray* indic
         int entryOffset = buffer.size;
         void* entryObject = object->object;
         hkMemoryRouter* entryRouter = (&hkMemoryRouter::getInstance());
-        _ReadWriteBarrier();
         map.hkMapBase_unsigned_long_unsigned_long_hkMapOperations_unsigned_long_insert(reinterpret_cast<CopyAllocator*>(entryRouter->m_heap), entryObject, entryOffset);
         writer.hkObjectCopier_copyObject(object->object, object->type, (int)stream.writer, type, &fixups);
     }
@@ -402,7 +399,6 @@ static __declspec(noinline) char* Object_ComputeValue_00dc12c0(IndexArray* indic
     if (size)
     {
         hkMemoryRouter* allocationRouter = (&hkMemoryRouter::getInstance());
-        _ReadWriteBarrier();
         char* result = reinterpret_cast<CopyAllocator*>(allocationRouter->m_heap)->allocate(size);
         listener->AddMemoryChunk(result, buffer.size, 5);
         hkString_memCpy(result, buffer.data, buffer.size);

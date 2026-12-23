@@ -123,7 +123,7 @@ struct FUN_00d0b180_cls
 // pdb: hkpCollisionCallbackUtil::hkpCollisionCallbackUtil | hkpCollisionCallbackUtil.obj | retail, object-file run extension, low
 FUN_00d0b180_cls* FUN_00d0b180_cls::Initialize()
 {
-    *(volatile unsigned short*)&unk06 = 1;
+    *(unsigned short*)&unk06 = 1;
     *(void* volatile*)&unk08 = &DAT_010cb1e4;
     *(void* volatile*)&unk0c = &DAT_010cb1c4;
     FUN_00d0b180_sub* sub = &unk14;

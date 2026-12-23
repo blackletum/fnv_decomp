@@ -162,7 +162,7 @@ template <> __forceinline void hkArrayBase<hkpAgentNnSector*>::_pushBack(hkMemor
 // pdb: hkAgentNnMachine_AllocateEntry | hkpAgentNnMachine.obj | retail, call graph (shared callers), high
 // pdb params: track, forcePpuEntry
 // pdb locals: sector
-static __declspec(noinline) char* hkAgentNnMachine_AllocateEntry(hkpAgentNnTrack* pool)
+static char* hkAgentNnMachine_AllocateEntry(hkpAgentNnTrack* pool)
 {
     if (pool->m_bytesUsedInLastSector < 0x200)
     {
@@ -380,7 +380,7 @@ struct State
     unsigned used;
     SlabArray slabs;
 };
-__declspec(noinline) static Record* hkAgentNnMachine_AllocateEntry(State* state) // src: XBOX_RETAIL_PDB 0x00cfe820
+static Record* hkAgentNnMachine_AllocateEntry(State* state) // src: XBOX_RETAIL_PDB 0x00cfe820
 {
     if (state->used < 512u)
     {
@@ -746,7 +746,7 @@ struct S_cfe020_Entry
     int unk70;
     int unk74;
     int unk78;
-    volatile int unk7c;
+    int unk7c;
     __forceinline S_cfe020_Entry& operator=(const S_cfe020_Entry& o)
     {
         unk00 = o.unk00;
@@ -1076,7 +1076,7 @@ void __cdecl hkSweptTransformUtil_lerp2(const SweptPose&, float, Transform&);
 // src: HAVOK_LIB 0x00cfde10
 // pdb: hkAgentNnMachine_initInputAtTime | hkpAgentNnMachine.obj | retail, upstream name already matches, high
 // pdb params: in, temp, out
-static __declspec(noinline) void hkAgentNnMachine_initInputAtTime(PairInput& out, PairInput& in, PairTemporary& temp)
+static void hkAgentNnMachine_initInputAtTime(PairInput& out, PairInput& in, PairTemporary& temp)
 {
     hkSweptTransformUtil_lerp2(in.bodyA->GetMotionState()->getSweptTransform(), in.context->step.start, temp.ta);
     hkSweptTransformUtil_lerp2(in.bodyB->GetMotionState()->getSweptTransform(), in.context->step.start, temp.tb);

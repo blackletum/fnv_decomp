@@ -58,7 +58,7 @@ void hkPhysicsCommandMachineProcess(int world, CommandRecord* begin, int size)
     CommandRecord* pEnd = (CommandRecord*)((char*)begin + size);
     if (begin < pEnd)
     {
-        int ctx = *(volatile int*)&world;
+        int ctx = *(int*)&world;
         do
         {
             switch (begin->tag)

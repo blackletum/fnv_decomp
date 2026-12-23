@@ -3,7 +3,6 @@
 // to their real unit once identified.
 
 #include "tesland_decls.h"
-#pragma optimize("", off)
 int TruncateFloatToInt(float value);
 
 #include <xmmintrin.h>

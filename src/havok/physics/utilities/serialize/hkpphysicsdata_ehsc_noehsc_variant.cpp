@@ -690,7 +690,7 @@ static __forceinline SplitSystem* makeSystem()
 }
 typedef int SplitSystem::*MoveMember;
 // src: HAVOK_LIB 0x00d4bf70
-static __declspec(noinline) void tryMoveEntity(SplitSystem* fromSystem, SplitSystem* volatile toSystem, MoveMember encoded)
+static void tryMoveEntity(SplitSystem* fromSystem, SplitSystem* volatile toSystem, MoveMember encoded)
 {
     SplitSystem* to = toSystem;
     SplitBody* body;

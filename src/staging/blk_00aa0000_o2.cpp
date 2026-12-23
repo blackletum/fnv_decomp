@@ -831,7 +831,7 @@ void __cdecl FreeAllocatorBlock(unsigned int value);
 
 struct S_00aa36f0_Foo
 {
-    volatile unsigned int unk00;
+    unsigned int unk00;
     unsigned char unk04;
     unsigned char unk05;
     S_00aa36f0_State* unk08;
@@ -898,7 +898,7 @@ extern "C" void* __cdecl MemSetAA3(void* pvDest, int iValue, unsigned int uiSize
 __forceinline NiRefObject::NiRefObject()
 {
     m_uiRefCount = 0;
-    InterlockedIncrement((long volatile*)&ms_lObjectCount);
+    InterlockedIncrement((long*)&ms_lObjectCount);
 }
 
 class NiGlobalConstantEntry;
@@ -1174,9 +1174,9 @@ class FixedStringAA0
         if (m_kHandle != pkHandle)
         {
             if (pkHandle != DAT_0109b220)
-                InterlockedIncrement((long volatile*)(pkHandle - 8));
+                InterlockedIncrement((long*)(pkHandle - 8));
             if (m_kHandle != DAT_0109b220)
-                InterlockedDecrement((long volatile*)(m_kHandle - 8));
+                InterlockedDecrement((long*)(m_kHandle - 8));
             m_kHandle = pkHandle;
         }
         return *this;
@@ -1221,7 +1221,7 @@ void __cdecl BSPackedAdditionalGeometryData_RegisterStreamables()
 static inline void DecRefStringAA0(char*& kHandle)
 {
     if (kHandle != DAT_0109b220)
-        InterlockedDecrement((long volatile*)(kHandle - 8));
+        InterlockedDecrement((long*)(kHandle - 8));
 }
 struct FixedStrAA0
 {

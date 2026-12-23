@@ -343,7 +343,7 @@ int hkpCdBody_UpdateState_00d2d4f0(int a, int b, hkTransform* l, void* c, int d,
 int Hkpbvtreeagent3_ForwardCall_00d2d4b0(int a, S00d2d890_Hits* h);
 int hkAgent1nMachine_Process(int a, void* b, int c, char* d, int e);
 char* __cdecl hkBvTreeAgent3_process(char* input, int entry, char* agentData, int separatingNormal, int output);
-__declspec(noinline) void hkBvTreeAgent3_process_UpdateState_00d2d9d0(void* pObject);
+void hkBvTreeAgent3_process_UpdateState_00d2d9d0(void* pObject);
 void hkBvTreeAgent3_registerAgent3(hkpCollisionDispatcher* target);
 
 typedef float hkReal;

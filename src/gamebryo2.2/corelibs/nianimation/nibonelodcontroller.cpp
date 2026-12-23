@@ -1111,7 +1111,7 @@ static void A54440Finish(NiRefObject* ref, A54440Remap* ctx)
 }
 
 template <>
-__declspec(noinline) bool NiTMapBase<NiTPointerAllocator<unsigned int>, NiObject*, NiObject*>::GetAt(NiObject* source, NiObject*& out) const
+bool NiTMapBase<NiTPointerAllocator<unsigned int>, NiObject*, NiObject*>::GetAt(NiObject* source, NiObject*& out) const
 {
     CloneMapItem* item = A54440Find(this, source);
     if (item)

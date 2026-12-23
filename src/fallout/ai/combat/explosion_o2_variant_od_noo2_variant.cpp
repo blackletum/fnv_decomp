@@ -250,12 +250,12 @@ struct FUN_00cbc650_cls
 };
 struct FUN_00cbc6a0_Data
 {
-    volatile unsigned int unk00;
-    volatile unsigned int unk04;
-    volatile unsigned int unk08;
-    volatile unsigned int unk0C;
-    volatile unsigned int unk10;
-    volatile unsigned int unk14;
+    unsigned int unk00;
+    unsigned int unk04;
+    unsigned int unk08;
+    unsigned int unk0C;
+    unsigned int unk10;
+    unsigned int unk14;
 };
 struct FUN_00cbc6a0_Class
 {

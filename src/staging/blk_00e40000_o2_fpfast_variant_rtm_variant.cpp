@@ -285,18 +285,18 @@ struct FUN_00e43f30_cls
 {
     void* volatile m_00;
     unsigned short m_04;
-    volatile unsigned short m_06;
-    volatile float m_08;
-    volatile float m_0c;
-    volatile float m_10;
-    volatile float m_14;
-    volatile float m_18;
-    volatile int m_1c;
-    volatile int m_20;
-    volatile unsigned int m_24;
-    volatile int m_28;
-    volatile int m_2c;
-    volatile unsigned int m_30;
+    unsigned short m_06;
+    float m_08;
+    float m_0c;
+    float m_10;
+    float m_14;
+    float m_18;
+    int m_1c;
+    int m_20;
+    unsigned int m_24;
+    int m_28;
+    int m_2c;
+    unsigned int m_30;
     FUN_00e43f30_cls();
 };
 class BE468B0Base
@@ -611,7 +611,7 @@ double __cdecl FUN_00ec6940(double value);
 struct FourComponentVector
 {
     float x, y, z, w;
-    __declspec(noinline) FourComponentVector(float a, float b, float c, float d);
+    FourComponentVector(float a, float b, float c, float d);
     FourComponentVector hkaNURBS_Point_floor() const;
 };
 FourComponentVector::FourComponentVector(float a, float b, float c, float d) : x(a), y(b), z(c), w(d)
@@ -634,18 +634,18 @@ struct Vec4f
     float operator[](int i) const;
     float& operator[](int i);
 };
-__declspec(noinline) Vec4f::Vec4f(float a, float b, float c, float d)
+Vec4f::Vec4f(float a, float b, float c, float d)
 {
     x = a;
     y = b;
     z = c;
     w = d;
 }
-__declspec(noinline) float Vec4f::operator[](int i) const
+float Vec4f::operator[](int i) const
 {
     return (&x)[i];
 }
-__declspec(noinline) float& Vec4f::operator[](int i)
+float& Vec4f::operator[](int i)
 {
     return (&x)[i];
 }
@@ -1135,12 +1135,12 @@ struct FUN_00e44070
 {
     int* volatile m_00;
     unsigned short unk04;
-    volatile unsigned short m_06;
-    volatile float m_08;
-    volatile float m_0c;
+    unsigned short m_06;
+    float m_08;
+    float m_0c;
     void* volatile m_10;
-    volatile int m_14;
-    volatile unsigned int m_18;
+    int m_14;
+    unsigned int m_18;
 
     FUN_00e44070();
 };
@@ -1605,7 +1605,7 @@ struct E51F00Format
     float range;
     float minimum;
 };
-static void __declspec(noinline) E51F00Helper(float* data, int count, float* minOut, float* maxOut)
+static void E51F00Helper(float* data, int count, float* minOut, float* maxOut)
 {
     if (count <= 0)
     {
@@ -2004,7 +2004,7 @@ class FUN_00e48390 : public TypedObjectE483
   public:
     FUN_00e48390(int a, int b);
     virtual ~FUN_00e48390();
-    volatile float m_fCoefficientA;
+    float m_fCoefficientA;
     float m_fB;
     int m_iB;
     int m_iA;

@@ -60,7 +60,7 @@ extern void __cdecl hk1dAngularBilateralConstraintBuildJacobian(ThreeVectors*, i
 
 // @fnv 0x00d6c470
 // src: GUESS 0x00d6c470 (confidence: low)
-static __declspec(noinline) void Runtime_UpdateState_00d6c470(const FaceCode* face, const __m128* normals, const unsigned char* points,
+static void Runtime_UpdateState_00d6c470(const FaceCode* face, const __m128* normals, const unsigned char* points,
                                               int a, int b)
 {
     unsigned int index = face->index;
@@ -116,7 +116,7 @@ struct Triple
 
 // @fnv 0x00d6c500
 // src: GUESS 0x00d6c500 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d6c500(Span* span, int a1, Box base, Box p10, int a2)
+static void Object_ProcessEntries_00d6c500(Span* span, int a1, Box base, Box p10, int a2)
 {
     char* b = base.p;
     for (int i = span->start; i < span->start + span->count; ++i)

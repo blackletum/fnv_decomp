@@ -254,7 +254,7 @@ struct Buffer
 // pdb: _writeData | hkObjectSerialize.obj | retail, upstream name already matches, high
 // pdb params: s, dataID, classID, data, dataSize, reloc, endianSwap
 // pdb locals: a, assertBuf, ostr
-static __declspec(noinline) int _writeData(unsigned int a1, unsigned int a2, unsigned int a3, unsigned int a4,
+static int _writeData(unsigned int a1, unsigned int a2, unsigned int a3, unsigned int a4,
                                              const void* payload, unsigned int payloadBytes, ByteSwap byteSwap,
                                              FixupLists* data, Sink* sink)
 {
@@ -491,7 +491,7 @@ struct ObjectWriteFlag
 };
 
 // src: HAVOK_LIB 0x00e0b850
-static __declspec(noinline) int _writeData(FixupLists* fixups, Sink* output, unsigned int idLow, unsigned int idHigh,
+static int _writeData(FixupLists* fixups, Sink* output, unsigned int idLow, unsigned int idHigh,
                                              unsigned int classLow, unsigned int classHigh, const void* payload,
                                              unsigned int payloadSize, ObjectWriteFlag swap)
 {

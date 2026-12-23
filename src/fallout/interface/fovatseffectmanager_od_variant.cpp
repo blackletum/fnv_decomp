@@ -7,7 +7,6 @@ extern unsigned __int64 selected_target_masks[43];
 #include "../../../include/NiPoint3.h"
 // The shared manager supplies NiPoint3; skip the legacy dependency copy.
 #define FNV_NIPOINT3_H
-#pragma optimize("", off)
 #include "fovatseffectmanager_perks.h"
 void ApplyPerkModifiers(int entryPoint, Actor* actor, ...);
 #include "fovatseffectmanager_effects.h"

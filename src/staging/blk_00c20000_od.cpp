@@ -577,7 +577,7 @@ bool FUN_00c3fe80_Class::LockFreeMapInterface_GetAt(int aiArg1, int aiArg2, int 
                                     if (*ppOut)
                                     {
                                         obj = (char*)*ppOut;
-                                        InterlockedIncrement((long volatile*)(obj + 8));
+                                        InterlockedIncrement((long*)(obj + 8));
                                     }
                                 }
                                 {
@@ -1785,7 +1785,7 @@ struct RefObject
 {
     void* vtable;
     long unk04;
-    volatile long refCount;
+    long refCount;
 };
 struct Array
 {

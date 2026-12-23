@@ -217,12 +217,12 @@ char FUN_00905510_Class::LockAndCall(int aMessage)
     char r;
     while (true)
     {
-        if (BSAtomicCompareExchange((long volatile*)(this + 1), 0, 1) == 0)
+        if (BSAtomicCompareExchange((long*)(this + 1), 0, 1) == 0)
         {
             BlkInterfaceView::PrintDebugMessage();
             r = ((char(__thiscall*)(void*, int))vtbl[6])(this, aMessage);
             BlkInterfaceView::PrintDebugMessage();
-            BSAtomicCompareExchange((long volatile*)(this + 1), 1, 0);
+            BSAtomicCompareExchange((long*)(this + 1), 1, 0);
             break;
         }
     }

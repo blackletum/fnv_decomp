@@ -1591,12 +1591,12 @@ class SpawnedMid
     int m_a0;
     SpawnedMid()
     {
-        *(volatile int*)&m_8c = 0;
-        *(volatile int*)&m_90 = 0;
-        *(volatile int*)&m_94 = (int)0x80000000;
-        *(volatile int*)&m_98 = 0;
-        *(volatile int*)&m_9c = 0;
-        *(volatile int*)&m_a0 = (int)0x80000000;
+        *(int*)&m_8c = 0;
+        *(int*)&m_90 = 0;
+        *(int*)&m_94 = (int)0x80000000;
+        *(int*)&m_98 = 0;
+        *(int*)&m_9c = 0;
+        *(int*)&m_a0 = (int)0x80000000;
     }
 };
 class FUN_00dfc850 : public SpawnedBase, public SpawnedMid
@@ -3004,7 +3004,6 @@ struct FUN_00df7210_Class
 };
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long dwTlsIndex);
 extern "C" unsigned __int64 __rdtsc(void);
-extern "C" void _ReadWriteBarrier(void);
 extern unsigned long DAT_0126835c;
 extern char DAT_010dba3c[];
 extern char DAT_010c41f8[];
@@ -3021,8 +3020,7 @@ static inline void TimerCommandKdWrite(const char* name)
     {
         TimerCommandKd* h = (TimerCommandKd*)s->m_end.m_storage;
         h->m_name = name;
-        _ReadWriteBarrier();
-        volatile unsigned int t = (unsigned int)__rdtsc();
+        unsigned int t = (unsigned int)__rdtsc();
         h->m_uiCommandId = t;
         s->m_end.m_storage = (char*)(h + 1);
     }
@@ -3207,7 +3205,7 @@ struct S00de0fe0_C983Obj
 };
 extern void* DAT_012681e0;
 // src: HAVOK_LIB 0x00ddfb70
-__declspec(noinline) void S00de0fe0_Arr::hkpShapeDisplayBuilder_hkpShapeDisplayBuilderEnvironment_hkpShapeDisplayBuilderEnvironment()
+void S00de0fe0_Arr::hkpShapeDisplayBuilder_hkpShapeDisplayBuilderEnvironment_hkpShapeDisplayBuilderEnvironment()
 {
     count = 0;
 }
@@ -3295,8 +3293,7 @@ static inline void TimerMark(const char* name)
     {
         hkMonitorStream::TimerCommand* h = (hkMonitorStream::TimerCommand*)s->m_end.m_storage;
         h->m_commandAndMonitor = name;
-        _ReadWriteBarrier();
-        volatile unsigned int t = (unsigned int)__rdtsc();
+        unsigned int t = (unsigned int)__rdtsc();
         h->m_time0 = t;
         s->m_end.m_storage = (char*)(h + 1);
     }
@@ -3343,7 +3340,7 @@ static int g_w1 = 1;
 static int g_ws = 3;
 static float g_wv = 1.0f;
 // src: HAVOK_LIB 0x00df9ae0
-static __declspec(noinline) float rand01(void)
+static float rand01(void)
 {
     g_w1 = (g_w1 * 3) << (g_ws & 31);
     return g_wv;
@@ -3382,7 +3379,7 @@ extern "C" void* df3210_target(void);
 
 // @fnv 0x00df3210
 // src: GUESS 0x00df3210 (confidence: low)
-static __declspec(noinline) void Runtime_UpdateState_00df3210(__m128* p)
+static void Runtime_UpdateState_00df3210(__m128* p)
 {
     __m128 z = _mm_setzero_ps();
     *p++ = z;
@@ -3404,7 +3401,7 @@ extern const float DAT_010cd644;
 
 // @fnv 0x00df3170
 // src: GUESS 0x00df3170 (confidence: low)
-static __declspec(noinline) void hkVector4_ComputeValues_00df3170(const unsigned short* src, hkVector4* d)
+static void hkVector4_ComputeValues_00df3170(const unsigned short* src, hkVector4* d)
 {
     __m128i zero = _mm_setzero_si128();
     __m128i data = _mm_loadu_si128((const __m128i*)src);

@@ -271,7 +271,7 @@ void FUN_00cbc650_cls::bhkLiquidAction_LoadBinary(FUN_00cbc650_obj* volatile arS
     bhkUnaryAction_LoadBinary(obj);
     if (obj->m_1e5 != 1)
     {
-        volatile unsigned int* p = (volatile unsigned int*)vGet(&arStream);
+        volatile unsigned int* p = (unsigned int*)vGet(&arStream);
         p[2] = _byteswap_ulong(p[2]);
         p[3] = _byteswap_ulong(p[3]);
         p[4] = _byteswap_ulong(p[4]);
@@ -281,8 +281,8 @@ void FUN_00cbc650_cls::bhkLiquidAction_LoadBinary(FUN_00cbc650_obj* volatile arS
 
 struct FUN_00cbc6a0_Data
 {
-    volatile unsigned int unk00;
-    volatile unsigned int unk04;
+    unsigned int unk00;
+    unsigned int unk04;
     volatile unsigned int unk08;
     volatile unsigned int unk0C;
     volatile unsigned int unk10;

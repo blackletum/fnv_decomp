@@ -384,6 +384,6 @@ unsigned char* FUN_00cb2160_cls::hkTransform_isApproximatelyEqual(unsigned char*
     }
     r = 0;
 done:
-    *(unsigned char volatile*)out = r;
+    *(unsigned char*)out = r;
     return out;
 }

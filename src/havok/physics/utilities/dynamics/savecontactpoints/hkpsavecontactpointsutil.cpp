@@ -3227,7 +3227,7 @@ struct AgentKey
     void* value;
 };
 // src: COMMUNITY 0x00dcd4d0
-__declspec(noinline) int __cdecl hkpSaveContactPointsUtil_getSerializedAgentType(AgentKey key)
+int __cdecl hkpSaveContactPointsUtil_getSerializedAgentType(AgentKey key)
 {
     if (key.value == (void*)hkBoxBoxAgent3_process)
         return 1;

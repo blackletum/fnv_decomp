@@ -1042,7 +1042,7 @@ __forceinline hkReal hk4dGskCalcPointVelocity(const hkMotionState* msA, const hk
     hkReal separatingVelocity = scalarReal(relVel.dot3(separatingNormal));
     return separatingVelocity;
 }
-static __declspec(noinline) hkReal
+static hkReal
     CalcSeparatingVelocity(const hkMotionState* msA, const hkMotionState* msB,
                                                     const hkVector4& separatingPoint,
                                                     const hkVector4& separatingNormal, const hkVector4& linearTimInfo,
@@ -1118,7 +1118,7 @@ static __forceinline void hkGskRecalcContact(ConvexShapePairCache* gsk, const hk
 // pdb: hk4dGskCalcToiFinal | hkpContinuousGsk.obj | retail, object-file run extension, low
 // pdb params: in3, tol, gsk, featureChange, oldMasterNormal, deltaAngles, startRt, endRt, distance0, distance1, out
 // pdb locals: normalA, pointA, wTb, aTb, wTa, stepInfo, oldMasterNormalInA, assertBuf, ostr, cache, properties, separatingVelocity, cp, weldedNormal, pointWs, featurePoints, numFeaturePoints, pointOnA, collPInput, collidePointsOut, newPos
-static __declspec(noinline) void hkVector4_ProcessEntries_00db54b0(const AgentSubtypeMarker& in3, ContactPointWeldingParameters& tol,
+static void hkVector4_ProcessEntries_00db54b0(const AgentSubtypeMarker& in3, ContactPointWeldingParameters& tol,
                                               ConvexShapePairCache& gsk, int featureChange,
                                               const hkVector4& oldMasterNormal, const hkVector4* deltaAngles,
                                               hkReal startRt, hkReal endRt, hkReal distance0, hkReal distance1,

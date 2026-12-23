@@ -2386,7 +2386,7 @@ struct B6B330CriticalSection
 // @fnv 0x00b6b330
 // pdb: NiXenonRenderer::EndUsingRenderTargetGroup | BSRenderedTexture.obj | retail, call graph, low
 // pdb note: debug build links it to NiXenonRenderer::BeginFrame
-__declspec(noinline) bool __fastcall TryUnlockRenderer(NiRenderer* renderer, void*)
+bool __fastcall TryUnlockRenderer(NiRenderer* renderer, void*)
 {
     if (!((renderer->m_eFrameState == 1 || renderer->m_eFrameState == 2) && renderer->m_bRenderTargetGroupActive == 1))
         return false;
@@ -2839,7 +2839,7 @@ void FUN_00b6d130_cls::BSTextureManager_ClearShadowDepthBuffer()
     NiRefObject* pCounted = m_pCounted;
     if (pCounted != 0)
     {
-        if (InterlockedDecrement((long volatile*)&pCounted->m_uiRefCount) == 0)
+        if (InterlockedDecrement((long*)&pCounted->m_uiRefCount) == 0)
         {
             pCounted->DeleteThis();
         }
@@ -11042,7 +11042,7 @@ struct FUN_00b9e7c0_list
 };
 struct FUN_00c1b4a0_holder : FUN_00b9e7c0_list
 {
-    __declspec(noinline) void FUN_00c1b4a0(NiPointer<Target051>* p);
+    void FUN_00c1b4a0(NiPointer<Target051>* p);
     __forceinline void Insert(Target051* obj)
     {
         FUN_00c1b4a0(&NiPointer<Target051>(obj));

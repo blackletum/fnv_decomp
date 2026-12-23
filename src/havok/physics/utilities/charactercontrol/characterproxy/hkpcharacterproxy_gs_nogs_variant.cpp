@@ -139,7 +139,7 @@ struct FUN_00cad6f0_class
     int unk78;
     int unk7c;
     void** items;
-    volatile int itemCount;
+    int itemCount;
     void __thiscall RemoveItem(void* item);
 };
 struct FUN_00cade20_Class
@@ -323,8 +323,8 @@ struct FUN_00cacf10_cls
 };
 struct ArgminState
 {
-    volatile float best;
-    volatile int idx;
+    float best;
+    int idx;
 };
 // Stand-in model for the object whose method RemoveTarget is being rebuilt.
 // Layout is taken from the original disassembly, not from the pack's unit file.
@@ -402,7 +402,7 @@ struct BhkProxy
     int unk7c;
     int unk80;
     BhkTarget** m_ids;
-    volatile int m_idcount;
+    int m_idcount;
 
     void RemoveTarget(BhkTarget* entity);
 };

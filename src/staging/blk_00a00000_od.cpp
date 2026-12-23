@@ -795,7 +795,7 @@ class S_00a0c9f0
 // pdb locals: pkNode
 void __thiscall S_00a0c9f0::_NiTListBase_AddHead(int* pValue)
 {
-    volatile int dummy_frame[7];
+    int dummy_frame[7];
     S_00a0c9f0_Node* pNode = m_kNodePool.NiGeometry_AddProperty();
     pNode->m_val = *pValue;
     pNode->m_pkPrev = 0;

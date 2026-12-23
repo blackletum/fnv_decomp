@@ -154,7 +154,7 @@ struct S00cb2550_Quat
 // pdb: quaternionFromRotatation | hkQuaternion.obj | retail, upstream name already matches, high
 // pdb params: quatOut, r
 // pdb locals: u, next
-static __declspec(noinline) void quaternionFromRotatation(S00cb2550_Quat* quatOut, const S00cb2550_Rot& r)
+static void quaternionFromRotatation(S00cb2550_Quat* quatOut, const S00cb2550_Rot& r)
 {
     S00cb2550_V4 v;
     float trace = r(0, 0) + r(1, 1) + r(2, 2);

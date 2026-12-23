@@ -571,7 +571,7 @@ unsigned int __cdecl gm_GetTickCount();
 // Keep local statics linkable for rebinding while retaining the original out-of-line code.
 // @fnv 0x007585a0
 // pdb: ComputersMenu::FlashCursor | ComputersMenu.obj | debug, call graph, high
-__declspec(noinline) inline void ComputersMenu::UpdateBlink()
+inline void ComputersMenu::UpdateBlink()
 {
     static unsigned int nextTick = 0;
     static float interval = tile40->FUN_00a011b0(GetTileValueID("_blink_interval", -1));
@@ -2105,7 +2105,7 @@ Tile* __cdecl Tile_GetTileByName(Tile* apTarget, const char* apName);
 // @fnv 0x0075abd0
 // pdb: ListBox<TERMINAL_MENU_ITEM *>::UpdateHighlightBoxPos | ComputersMenu.obj | retail, call graph, high
 // pdb locals: phighlightY, pselectedHeight, hlBox, tmp
-__declspec(dllexport) __declspec(noinline) inline void HighlightList_computersmenu::UpdateHighlight()
+__declspec(dllexport) inline void HighlightList_computersmenu::UpdateHighlight()
 {
     static const char* highlightY = Tile_AddUserTrait("_highlight_y", -1);
     static const char* selectedHeight = Tile_AddUserTrait("_selected_height", -1);

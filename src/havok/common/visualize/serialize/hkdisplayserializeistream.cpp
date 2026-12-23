@@ -61,7 +61,7 @@ BSAudio* __cdecl hkMemoryRouter_getInstance();
 extern "C" void __cdecl hkArrayUtil__reserve(void*, void*, int, int);
 // The triangle reader is absent from the shared stream declaration. The unused
 // fastcall register argument leaves its original thiscall entry ABI intact.
-__declspec(noinline) void __fastcall ReadDisplayTriangle(hkDisplaySerializeIStream*, void*, void*);
+void __fastcall ReadDisplayTriangle(hkDisplaySerializeIStream*, void*, void*);
 typedef void (__thiscall* DisplayTriangleReader)(hkDisplaySerializeIStream*, void*);
 
 // @fnv 0x00ddacd0
@@ -162,7 +162,7 @@ void hkDisplaySerializeIStream::readTransform(hkTransform* t)
 // @fnv 0x00ddac00
 // pdb: hkDisplaySerializeIStream::readTriangle | hkDisplaySerializeIStream.obj | retail, object-file run extension, low
 // pdb params: ti
-__declspec(noinline) void __fastcall ReadDisplayTriangle(hkDisplaySerializeIStream* stream, void*, void* output)
+void __fastcall ReadDisplayTriangle(hkDisplaySerializeIStream* stream, void*, void* output)
 {
     int* dst = (int*)output;
     {

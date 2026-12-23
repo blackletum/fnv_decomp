@@ -4,7 +4,6 @@
 
 #include "nifile_packet.h"
 // The dispatch helper retains the original unoptimized request construction.
-#pragma optimize("", off)
 
 class FUN_00afe9f0
 {

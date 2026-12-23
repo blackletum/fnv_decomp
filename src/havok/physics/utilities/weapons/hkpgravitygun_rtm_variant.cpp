@@ -19,7 +19,6 @@ extern "C"
     void _mm_store_ss(float*, LocalM128);
     void _mm_store_ps(float*, LocalM128);
 }
-#pragma intrinsic(_mm_load_ss, _mm_load_ps, _mm_shuffle_ps, _mm_mul_ps, _mm_store_ss, _mm_store_ps)
 
 #include "../../../../../include/hkArray.h"
 #include "../../../../../include/hkBool.h"

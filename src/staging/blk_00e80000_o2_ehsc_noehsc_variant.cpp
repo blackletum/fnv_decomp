@@ -6914,12 +6914,12 @@ struct StringTable {
     static void IncRefCount(char* pcHandle)
     {
         if (pcHandle != DAT_0109b220)
-            InterlockedIncrement((long volatile*)(pcHandle - 8));
+            InterlockedIncrement((long*)(pcHandle - 8));
     }
     static void DecRefCount(char* pcHandle)
     {
         if (pcHandle != DAT_0109b220)
-            InterlockedDecrement((long volatile*)(pcHandle - 8));
+            InterlockedDecrement((long*)(pcHandle - 8));
     }
 };
 class FixedStr {
@@ -6950,11 +6950,11 @@ public:
 };
 struct Ptr_e98cb0 {
     NiRefObject* m_p;
-    void Release() { NiRefObject* r = m_p; if (r && InterlockedDecrement(reinterpret_cast<long volatile*>(&r->m_uiRefCount)) == 0) r->DeleteThis(); }
+    void Release() { NiRefObject* r = m_p; if (r && InterlockedDecrement(reinterpret_cast<long*>(&r->m_uiRefCount)) == 0) r->DeleteThis(); }
     void Clear() {
         NiRefObject* r = m_p;
         if (r) {
-            if (InterlockedDecrement(reinterpret_cast<long volatile*>(&r->m_uiRefCount)) == 0) r->DeleteThis();
+            if (InterlockedDecrement(reinterpret_cast<long*>(&r->m_uiRefCount)) == 0) r->DeleteThis();
             m_p = 0;
         }
     }

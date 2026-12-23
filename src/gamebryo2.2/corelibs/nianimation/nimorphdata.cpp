@@ -118,7 +118,7 @@ void* __fastcall DestroyMorphTarget(NiMorphData::MorphTarget* self, int, unsigne
             }
             char* pName = pEntry->m_kName.m_kHandle;
             if (pName != fnv_00a41660::DAT_0109b220)
-                fnv_00a41660::InterlockedDecrement((long volatile*)(pName - 8));
+                fnv_00a41660::InterlockedDecrement((long*)(pName - 8));
         }
         void* header = (char*)self - 4;
         if (flags & 1)

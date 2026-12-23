@@ -104,7 +104,7 @@ bool S_00c8c390::bhkTransformShape_RegisterStreamables(NiStream* arStream)
 struct S_00c8c810_A
 {
     int _0;
-    volatile long _ref;
+    long _ref;
 };
 struct S_00c8c810_B
 {
@@ -1087,13 +1087,13 @@ struct BhkAllocObj
     float unk04;
     int unk08;
     int unk0c;
-    volatile float unk10;
-    volatile float unk14;
-    volatile float unk18;
-    volatile float unk1c;
-    volatile float unk20;
-    volatile float unk24;
-    volatile float unk28;
+    float unk10;
+    float unk14;
+    float unk18;
+    float unk1c;
+    float unk20;
+    float unk24;
+    float unk28;
     volatile float unk2c;
 };
 
@@ -2168,7 +2168,7 @@ extern "C" unsigned long __cdecl _byteswap_ulong(unsigned long);
 // pdb params: arVector
 void __cdecl bhkStream_Endian(unsigned int* arTrans)
 {
-    *(volatile unsigned int*)&arTrans[0] = _byteswap_ulong(*(volatile unsigned int*)&arTrans[0]);
+    *(volatile unsigned int*)&arTrans[0] = _byteswap_ulong(*(unsigned int*)&arTrans[0]);
     *(volatile unsigned int*)&arTrans[1] = _byteswap_ulong(*(volatile unsigned int*)&arTrans[1]);
     *(volatile unsigned int*)&arTrans[2] = _byteswap_ulong(*(volatile unsigned int*)&arTrans[2]);
     *(volatile unsigned int*)&arTrans[3] = _byteswap_ulong(*(volatile unsigned int*)&arTrans[3]);
@@ -2179,7 +2179,7 @@ void __cdecl bhkStream_Endian(unsigned int* arTrans)
     *(volatile unsigned int*)&arTrans[8] = _byteswap_ulong(*(volatile unsigned int*)&arTrans[8]);
     *(volatile unsigned int*)&arTrans[9] = _byteswap_ulong(*(volatile unsigned int*)&arTrans[9]);
     *(volatile unsigned int*)&arTrans[10] = _byteswap_ulong(*(volatile unsigned int*)&arTrans[10]);
-    *(volatile unsigned int*)&arTrans[11] = _byteswap_ulong(*(volatile unsigned int*)&arTrans[11]);
+    *(unsigned int*)&arTrans[11] = _byteswap_ulong(*(volatile unsigned int*)&arTrans[11]);
 }
 
 struct FUN_00c8c1e0_arg

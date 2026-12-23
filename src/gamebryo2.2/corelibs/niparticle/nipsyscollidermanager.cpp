@@ -73,11 +73,11 @@ void NiPSysColliderManager::CloneCollider(NiPSysColliderManager* pkDest, Cloning
         NiPSysCollider* pkOld = pkDest->m_spColliders;
         if (pkOld != pkClone)
         {
-            if (pkOld && InterlockedDecrement(reinterpret_cast<long volatile*>(&pkOld->m_uiRefCount)) == 0)
+            if (pkOld && InterlockedDecrement(reinterpret_cast<long*>(&pkOld->m_uiRefCount)) == 0)
                 pkOld->DeleteThis();
             pkDest->m_spColliders = pkClone;
             if (pkClone)
-                InterlockedIncrement(reinterpret_cast<long volatile*>(&pkClone->m_uiRefCount));
+                InterlockedIncrement(reinterpret_cast<long*>(&pkClone->m_uiRefCount));
         }
     }
 }
@@ -105,12 +105,12 @@ void NiPSysColliderManager::LinkObject(NiStream& kStream)
     {
         if (pOldObject)
         {
-            if (InterlockedDecrement(reinterpret_cast<long volatile*>(&pOldObject->m_uiRefCount)) == 0)
+            if (InterlockedDecrement(reinterpret_cast<long*>(&pOldObject->m_uiRefCount)) == 0)
                 pOldObject->DeleteThis();
         }
         m_spColliders = static_cast<NiPSysCollider*>(pNewObject);
         if (pNewObject)
-            InterlockedIncrement(reinterpret_cast<long volatile*>(&pNewObject->m_uiRefCount));
+            InterlockedIncrement(reinterpret_cast<long*>(&pNewObject->m_uiRefCount));
     }
 }
 
@@ -143,7 +143,7 @@ void* NiPSysColliderManager::ReleaseCollider(unsigned int flag)
     NiPSysCollider* p = m_spColliders;
     if (p != 0)
     {
-        if (InterlockedDecrement(reinterpret_cast<long volatile*>(&p->m_uiRefCount)) == 0)
+        if (InterlockedDecrement(reinterpret_cast<long*>(&p->m_uiRefCount)) == 0)
             p->DeleteThis();
     }
     reinterpret_cast<NiPSysPositionModifier*>(this)->NiPSysPositionModifier::~NiPSysPositionModifier();

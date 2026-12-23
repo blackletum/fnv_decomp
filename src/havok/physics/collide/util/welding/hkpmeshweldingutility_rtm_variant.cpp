@@ -47,7 +47,7 @@ struct ComparisonResult
     }
 };
 // src: GUESS 0x00ddcda0 (confidence: low)
-__declspec(noinline) ComparisonResult Object_CompareField08_00ddcda0(const Record& left, const Record& right)
+ComparisonResult Object_CompareField08_00ddcda0(const Record& left, const Record& right)
 {
     return ComparisonResult(left.key > right.key);
 }
@@ -474,7 +474,7 @@ template <typename T, typename L> inline void quickSort(T* pArr, int size, L cmp
         hkAlgorithm_quickSortRecursive_struct_hkEntry_class_hkAlgorithm_less_struct_hkEntry(pArr, 0, size - 1, cmpLess);
 }
 extern "C" double __cdecl fabs(double);
-__declspec(noinline) ComparisonResult __cdecl AreZDiffering(const S_00ddecf0_Key& a, const S_00ddecf0_Key& b) throw()
+ComparisonResult __cdecl AreZDiffering(const S_00ddecf0_Key& a, const S_00ddecf0_Key& b) throw()
 {
     float delta = a.b - b.b;
     float distance = (float)fabs(delta);

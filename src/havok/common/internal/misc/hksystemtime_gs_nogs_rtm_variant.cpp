@@ -126,7 +126,7 @@ static __forceinline LocalM128 dot3(LocalM128 a, LocalM128 b)
     return _mm_add_ss(_mm_shuffle_ps(q, q, 0xaa), _mm_add_ss(_mm_shuffle_ps(q, q, 0x55), q));
 }
 // src: GUESS 0x00e29920 (confidence: low)
-extern "C" __declspec(noinline) bool Object_ProcessAndReturnValue_00e29920(FNV_Vec4* a, FNV_Vec4* b, FNV_Vec4* n, FNV_Vec4* a2, FNV_Vec4* b2,
+extern "C" bool Object_ProcessAndReturnValue_00e29920(FNV_Vec4* a, FNV_Vec4* b, FNV_Vec4* n, FNV_Vec4* a2, FNV_Vec4* b2,
                                                   FNV_Vec4* n2, float thresh, float limit) throw()
 {
     float dot;

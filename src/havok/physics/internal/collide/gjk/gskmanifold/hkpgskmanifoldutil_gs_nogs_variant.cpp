@@ -91,7 +91,7 @@ struct S_00dad6a0_Rec
 };
 // @fnv 0x00dad6a0
 // src: GUESS 0x00dad6a0 (confidence: low)
-static __declspec(noinline) int Object_ProcessAndReturnValue_00dad6a0(S_00dad6a0_Rec* rec, S_00dad6a0_Vec* vecs, S_00dad6a0_Out* out)
+static int Object_ProcessAndReturnValue_00dad6a0(S_00dad6a0_Rec* rec, S_00dad6a0_Vec* vecs, S_00dad6a0_Out* out)
 {
     const __m128& pa = *(__m128*)((char*)vecs + rec->m_kPointA);
     const __m128& pb = *(__m128*)((char*)vecs + rec->m_kPointB);

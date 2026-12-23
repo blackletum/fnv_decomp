@@ -210,7 +210,7 @@ struct FUN_00d49420_cls
 };
 extern volatile int DAT_01269b70;
 // src: XBOX_RETAIL_PDB 0x00d48950
-static __declspec(noinline) int anonymous_namespace_checkTagfileWorld(int world, int errorOut, int versionManager, int classReg)
+static int anonymous_namespace_checkTagfileWorld(int world, int errorOut, int versionManager, int classReg)
 {
     int* pb = &versionManager;
     if (world)
@@ -300,7 +300,7 @@ int S00d48d30_Finish(int opts);
 void hkSerializeUtil_detectFormat(void* reader, int* details) throw();
 int __cdecl hkDataObjectUtil_toResourceWithRegistry(const S00d48d30_Ref& r, int classReg);
 // src: XBOX_RETAIL_PDB 0x00d48a90
-static __declspec(noinline) int anonymous_namespace_loadBinaryTagfileIntoWorld(S00d48d30_Stream* streamIn, S00d48d30_Reader* world, S00d48d30_Result* errorOut)
+static int anonymous_namespace_loadBinaryTagfileIntoWorld(S00d48d30_Stream* streamIn, S00d48d30_Reader* world, S00d48d30_Result* errorOut)
 {
     world->prepare();
     if (world->open(streamIn) == 0)
@@ -316,7 +316,7 @@ static __declspec(noinline) int anonymous_namespace_loadBinaryTagfileIntoWorld(S
     return 0;
 }
 // src: XBOX_RETAIL_PDB 0x00d48760
-static __declspec(noinline) int anonymous_namespace_loadPackfile(S00d48d30_Stream* streamIn, S00d48d30_Format* details, S00d48d30_Result* errorOut,
+static int anonymous_namespace_loadPackfile(S00d48d30_Stream* streamIn, S00d48d30_Format* details, S00d48d30_Result* errorOut,
                                              int typeReg)
 {
     if (details->m_type < 2)
@@ -532,7 +532,7 @@ struct OldLoader
 };
 
 // src: XBOX_RETAIL_PDB 0x00d48680
-static __declspec(noinline) void anonymous_namespace_loadStreamIntoBuffer(S00d48680_Obj* stream, S00d48680_Arr* buf)
+static void anonymous_namespace_loadStreamIntoBuffer(S00d48680_Obj* stream, S00d48680_Arr* buf)
 {
     VersionedDataBlock& input = *(VersionedDataBlock*)stream;
     Buffer& bytes = *(Buffer*)buf;
@@ -566,7 +566,7 @@ void __cdecl S00d48680_Entry(S00d48680_Obj* obj, S00d48680_Arr* arr)
 // pdb: `anonymous namespace'::loadPackfile | hkSerializeUtil.obj | retail, unique string literal, high
 // pdb params: streamIn, details, errorOut, typeReg
 // pdb locals: buf
-static __declspec(noinline) void* anonymous_namespace_loadPackfile(VersionedDataBlock& streamIn, const LoadFormat& details, LoadError* errorOut,
+static void* anonymous_namespace_loadPackfile(VersionedDataBlock& streamIn, const LoadFormat& details, LoadError* errorOut,
                                                const void* typeReg)
 {
     if (details.kind == 2)

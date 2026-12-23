@@ -85,7 +85,7 @@ struct FUN_00de8da0_Class
     void hkMatrix4_setMul(void* dst, const float* src);
 };
 // src: GUESS 0x00de8910 (confidence: low)
-__declspec(noinline) void FUN_00de8910_Class::UpdateState_00de8910(float s)
+void FUN_00de8910_Class::UpdateState_00de8910(float s)
 {
     unk00 = s;
     unsigned u = (unsigned)(int)s;

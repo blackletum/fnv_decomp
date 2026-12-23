@@ -207,7 +207,6 @@ extern "C" void __cdecl _hkMoppObbVirtualMachine_queryAabb(int code,int aabb,int
 }
 
 #include <math.h>
-extern "C" void _ReadWriteBarrier();
 extern "C" void _ReadBarrier();
 extern "C" void _WriteBarrier();
 
@@ -248,7 +247,6 @@ void __cdecl hkQuatStore_e52d90_ComputeValues_00e52d90(const unsigned short* in,
         f[missing] = -f[missing];
 }
 
-extern "C" void _ReadWriteBarrier();
 static __forceinline int readPacked(const unsigned char* q) {int a=q[0]; int b=q[1]; int c=q[2]; return ((a<<8)+b<<8)+c;}
 static __forceinline int readUpper(const unsigned char* q) {return ((q[0]<<8)+q[1]<<8)+q[2];}
 struct P1 { union { struct { int f0; int f4; int xyz[3]; int f14; }; int fields[6]; }; };
@@ -529,7 +527,7 @@ __forceinline void Cls::interpret(P1* a1, unsigned char* p, F8* const& a3) {
     case 72: case 73: case 74: case 75: case 76: case 77: case 78: case 79:
       right = op - 48;
     append: {
-      hkArray<int>* item=vec; unsigned int bounds_test=right; _ReadWriteBarrier(); *(volatile int*)&right=right; bounds_test+=cur->f0;
+      hkArray<int>* item=vec; unsigned int bounds_test=right;  *(volatile int*)&right=right; bounds_test+=cur->f0;
       Resource* first = (Resource*)hkMemoryRouter_getInstance();
       if (item->m_iElementCount == (item->m_iCapacityState & 0x3fffffff)) ResizeAudioStream(first->allocator, item, 4);
       int* message = &item->m_data[item->m_iElementCount++];
@@ -547,12 +545,9 @@ __forceinline void Cls::interpret(P1* a1, unsigned char* p, F8* const& a3) {
 // pdb locals: scaledQuery, fQueryR, assertBuf, ostr
 void Cls::Interpret_Thunk(P1* a1, unsigned char* p, F8* a3) { interpret(a1, p, a3); }
 
-extern "C" void _ReadWriteBarrier();
 __forceinline int rightPacked(const unsigned char* q){return ((q[0]<<8)+q[1]<<8)+q[2];}
-extern "C" void _ReadWriteBarrier();
-__forceinline int packedLocal(const unsigned char* q){_ReadWriteBarrier(); int a=q[0]; return ((a<<8)+q[1]<<8)+q[2];}
-extern "C" void _ReadWriteBarrier();
-static __forceinline int read24(const unsigned char* q) {_ReadWriteBarrier(); int a=q[0]; int b=q[1]; int c=q[2]; return ((a<<8)+b<<8)+c;}
+__forceinline int packedLocal(const unsigned char* q){ int a=q[0]; return ((a<<8)+q[1]<<8)+q[2];}
+static __forceinline int read24(const unsigned char* q) { int a=q[0]; int b=q[1]; int c=q[2]; return ((a<<8)+b<<8)+c;}
 extern "C" void __debugbreak();
 struct IntegerOrigin { int x,y,z; int& operator[](int i) { return (&x)[i]; }
     int volatileAt(int i) const { return reinterpret_cast<const volatile int*>(&x)[i]; } };

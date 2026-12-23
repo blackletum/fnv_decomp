@@ -395,7 +395,7 @@ struct S29cd0_hkpWorldRayCastBundleCommand
 };
 
 // src: GUESS 0x00e29a10 (confidence: low)
-__declspec(noinline) void Runtime_ProcessEntries_00e29a10(const S29cd0_hkLocalArray<S29cd0_int4>& clusters,
+void Runtime_ProcessEntries_00e29a10(const S29cd0_hkLocalArray<S29cd0_int4>& clusters,
                                        const S29cd0_hkVector4* rayFrom, const S29cd0_hkVector4* rayTo,
                                        S29cd0_hkpWorldRayCastOutput* resultBuffer,
                                        S29cd0_hkpWorldRayCastCommand* singleCommandsOut, int& numSingleCommandsOut,
@@ -449,7 +449,7 @@ __declspec(noinline) void Runtime_ProcessEntries_00e29a10(const S29cd0_hkLocalAr
 }
 
 // src: GUESS 0x00e29920 (confidence: low)
-__declspec(noinline) bool Object_ProcessAndReturnValue_00e29920(const S29cd0_hkVector4& points00, const S29cd0_hkVector4& points01,
+bool Object_ProcessAndReturnValue_00e29920(const S29cd0_hkVector4& points00, const S29cd0_hkVector4& points01,
                                        const S29cd0_hkVector4& rayVector0, const S29cd0_hkVector4& points10,
                                        const S29cd0_hkVector4& points11, const S29cd0_hkVector4& rayVector1,
                                        S29cd0_hkReal angleAllowance, S29cd0_hkReal distanceAllowance)

@@ -64,7 +64,7 @@ extern float DAT_0101b31c;
 // pdb: _getPlaneToSurfaceDistance | hkpConvexRadiusBuilder.obj | retail, upstream name already matches, high
 // pdb params: shape
 // pdb locals: vertices
-static __declspec(noinline) float _getPlaneToSurfaceDistance(int dummy, D31Mgr* mgr)
+static float _getPlaneToSurfaceDistance(int dummy, D31Mgr* mgr)
 {
     D31Pair* pair = mgr->FUN_00d58d50();
     D31Arr out;

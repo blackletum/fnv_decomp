@@ -871,8 +871,8 @@ bool TargetStream::BSStream_LoadStream()
 }
 
 namespace fnv_00c3afc0 {
-extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long volatile*);
-extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long volatile*);
+extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long*);
+extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long*);
 struct RttiY;
 extern RttiY DAT_011f4304;
 struct RefY
@@ -2262,7 +2262,7 @@ struct Aade20Iterator : Aade20ConstIterator
     Aade20Iterator(float* p, const Aade20FloatVector* vector) : Aade20ConstIterator(p, vector)
     {}
 };
-__declspec(noinline) bool Aade20ConstIterator::operator!=(const Aade20ConstIterator & other) const
+bool Aade20ConstIterator::operator!=(const Aade20ConstIterator & other) const
 {
     if (owner != other.owner)
         _invalid_parameter_noinfo();
@@ -2280,7 +2280,7 @@ inline Aade20Iterator Aade20FloatVector::makeIterator(Aade20ConstIterator p) con
 {
     return Aade20Iterator(p.value, this);
 }
-__declspec(noinline) float* Aade20Copy(float* from, float* stop, float* out)
+float* Aade20Copy(float* from, float* stop, float* out)
 {
     while (from != stop)
     {

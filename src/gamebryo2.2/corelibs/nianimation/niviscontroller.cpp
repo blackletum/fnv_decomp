@@ -158,12 +158,12 @@ extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long volati
 
 inline void NiInterpolator::IncRefCount()
 {
-    InterlockedIncrement((long volatile*)&m_uiRefCount);
+    InterlockedIncrement((long*)&m_uiRefCount);
 }
 
 inline void NiInterpolator::DecRefCount()
 {
-    if (InterlockedDecrement((long volatile*)&m_uiRefCount) == 0)
+    if (InterlockedDecrement((long*)&m_uiRefCount) == 0)
         DeleteThis();
 }
 

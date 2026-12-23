@@ -202,7 +202,7 @@ typedef hkArray<const char*> DD9D70StringArray;
 // src: HAVOK_LIB 0x00dd9d70
 // pdb: _getGeometryByteSize | hkServerDebugDisplayHandler.obj | retail, upstream name already matches, high
 // pdb params: geometries
-static __declspec(noinline) int _getGeometryByteSize(const DD9D70StringArray& geometries)
+static int _getGeometryByteSize(const DD9D70StringArray& geometries)
 {
     int size = 4;
     for (int i = 0; i < geometries.m_iElementCount; i++)

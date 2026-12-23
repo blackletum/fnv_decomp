@@ -2308,7 +2308,7 @@ struct ClampBox
 
 // Clamps each axis of self to the range defined by other and accumulates the squared deviation into out.
 // @fnv 0x00eb4490
-static __declspec(noinline) void ClampPointToBox(ClampBox* apBox, ClampPoint* apPoint, float* afSquaredDistance)
+static void ClampPointToBox(ClampBox* apBox, ClampPoint* apPoint, float* afSquaredDistance)
 {
     float d;
 
@@ -2376,7 +2376,7 @@ struct S00eb4de0_Box
 // pdb: Case0 | NiDistSegBox.obj | retail, upstream name already matches, high
 // pdb params: kBox, i0, i1, i2, rkPnt, rkDir, fLParam, rfSqrDistance
 // pdb locals: fProd1, fProd0, fInvLSqr, fDelta, fInv, fPmE0, fPmE1, fPpE1, fPpE0
-static __declspec(noinline) void Case0(const S00eb4de0_Box& kBox, int i0, int i1, int i2,
+static void Case0(const S00eb4de0_Box& kBox, int i0, int i1, int i2,
                                               NiPoint3& rkPnt, const NiPoint3& rkDir, float* fLParam,
                                               float& rfSqrDistance)
 {
@@ -2543,7 +2543,7 @@ union AxisIndex
 // pdb: Case00 | NiDistSegBox.obj | retail, upstream name already matches, high
 // pdb params: kBox, i0, i1, i2, rkPnt, rkDir, fLParam, rfSqrDistance
 // pdb locals: fDelta
-static __declspec(noinline) void Case00(AxisValues* kBox, int i0, int i1, float* i2,
+static void Case00(AxisValues* kBox, int i0, int i1, float* i2,
                                               BoxInput rkPnt, AxisIndex rkDir, const AxisValues* fLParam,
                                               float* rfSqrDistance)
 {
@@ -3908,7 +3908,7 @@ class PortBox
 // pdb note: debug build links it to NiSqrDistance::Compute
 // pdb params: kBox, i0, i1, i2, rkPnt, rkDir, rkPmE, fLParam, rfSqrDistance
 // pdb locals: fT, fParam, fDelta, fTmp, kPpE, fInv, fLSqr
-static __declspec(noinline) void Face_00eb4590(const PortBox& box, int aiAxis0, int aiAxis1, int aiAxis2,
+static void Face_00eb4590(const PortBox& box, int aiAxis0, int aiAxis1, int aiAxis2,
                                               PortPoint& origin, const PortPoint& direction, const PortPoint& PmE,
                                               float& lineParam, float& sqrDistance)
 {
@@ -4083,7 +4083,7 @@ static __declspec(noinline) void Face_00eb4590(const PortBox& box, int aiAxis0, 
         }
     }
 }
-extern "C" __declspec(noinline) void face_public_entry(const PortBox* box, int axis0, int axis1, int axis2,
+extern "C" void face_public_entry(const PortBox* box, int axis0, int axis1, int axis2,
                                                        PortPoint* origin, const PortPoint* direction,
                                                        const PortPoint* difference, float* line, float* distance)
 {

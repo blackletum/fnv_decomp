@@ -3520,11 +3520,11 @@ extern const double DAT_01012060;
 
 inline void NiAVObject::IncRefCount()
 {
-    InterlockedIncrement(reinterpret_cast<long volatile*>(&m_uiRefCount));
+    InterlockedIncrement(reinterpret_cast<long*>(&m_uiRefCount));
 }
 inline void NiAVObject::DecRefCount()
 {
-    if (InterlockedDecrement(reinterpret_cast<long volatile*>(&m_uiRefCount)) == 0)
+    if (InterlockedDecrement(reinterpret_cast<long*>(&m_uiRefCount)) == 0)
         DeleteThis();
 }
 template <class T> inline NiPointer<T>::NiPointer() : m_pObject(0)

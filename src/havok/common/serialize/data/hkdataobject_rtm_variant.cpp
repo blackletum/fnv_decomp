@@ -540,7 +540,7 @@ struct VirtualTarget
 struct ValueHolder
 {
     void* m_uiFilterValue;
-    __declspec(noinline) void __thiscall SetValue(void* p);
+    void __thiscall SetValue(void* p);
 };
 void __thiscall ValueHolder::SetValue(void* p)
 {
@@ -1439,7 +1439,7 @@ void __cdecl Object_DoNothing_00dba660();
 struct ObjectValue
 {
     void* object;
-    __declspec(noinline) ObjectValue(void* value);
+    ObjectValue(void* value);
 };
 ObjectValue::ObjectValue(void* value) : object(value)
 {}
@@ -1779,7 +1779,7 @@ struct DataClassResult : FUN_00dba650_cls
     }
 };
 // src: GUESS 0x00dba650 (confidence: low)
-__declspec(noinline) DataClassResult* DataClassResult::SetField00(unsigned int value)
+DataClassResult* DataClassResult::SetField00(unsigned int value)
 {
     m_00 = value;
     return this;

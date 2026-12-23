@@ -163,7 +163,6 @@ struct S00e34c10_Anim : hkaDeltaCompressedAnimation
 // FUN_00e34d80 - hkaDeltaCompressedAnimation block decode launcher (Havok timer-wrapped)
 // Per-TU private conventions: anim arrives in eax; callee FUN_00e349c0 takes dst in eax.
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long tlsIndex);
-extern "C" void _ReadWriteBarrier(void);
 extern "C" unsigned __int64 __rdtsc(void);
 extern unsigned int DAT_0126835c;
 extern char DAT_010eb77c[];
@@ -194,7 +193,7 @@ struct DqArgs
     unsigned int m_quantOff;                  // +0x1c
 };
 // src: HAVOK_LIB 0x00e349c0
-static __declspec(noinline) void _decompress_00e349c0(float* dst, DqArgs args)
+static void _decompress_00e349c0(float* dst, DqArgs args)
 {
     float* out = dst + args.m_offset;
     const float* offs = (const float*)args.m_offsetIdxOff;
@@ -300,7 +299,6 @@ struct AnimationEndian : hkaDeltaCompressedAnimation
 #include <string.h>
 #include <windows.h>
 extern "C" unsigned __int64 __rdtsc();
-extern "C" void _ReadWriteBarrier();
 struct ProfileRecord
 {
     const char* name;
@@ -380,7 +378,7 @@ struct RecomposeParameters
 union BlendStorage
 {
     float inverseDelta;
-    volatile unsigned int stamp;
+    unsigned int stamp;
 };
 struct SampleScratch
 {
@@ -421,7 +419,6 @@ static void _decompress_00e349c0(float* output, DecodeParameters parameters)
 __forceinline void UpdateBlockTail(unsigned int f, const int& step, int total, int& result)
 {
     int block = f / step;
-    _ReadWriteBarrier();
     if ((block + 1) * step > total)
         result = total - block * step;
 }

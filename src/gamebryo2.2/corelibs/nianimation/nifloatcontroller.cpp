@@ -55,12 +55,12 @@ void NiFloatController::LinkObject_00a57a70(NiStream& kStream)
     {
         if (pOld)
         {
-            if (InterlockedDecrement((long volatile*)&pOld->m_ref) == 0)
+            if (InterlockedDecrement((long*)&pOld->m_ref) == 0)
                 pOld->DeleteThis();
         }
         m_spFloatData = (NiFloatData*)pkObj;
         if (pkObj)
-            InterlockedIncrement((long volatile*)&pkObj->m_ref);
+            InterlockedIncrement((long*)&pkObj->m_ref);
     }
 }
 

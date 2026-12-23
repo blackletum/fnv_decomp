@@ -50,7 +50,7 @@ void __cdecl FUN_00a57c70();
 void __cdecl ReadLinkID();
 void __cdecl NiLight_SetAmbientColor();
 extern int DAT_0109ad74;
-__declspec(noinline) NiPoint3InterpController* __fastcall InitializePoint3Controller(NiPoint3InterpController* self);
+NiPoint3InterpController* __fastcall InitializePoint3Controller(NiPoint3InterpController* self);
 
 extern "C" bool __stdcall FUN_00a57780(void*);
 
@@ -172,7 +172,7 @@ void* __fastcall DestroyAndFree(NiLightColorController* self, void*, unsigned in
     void* p = *(void* volatile*)((char*)self + 0x34);
     if (p)
     {
-        if (InterlockedDecrement((long volatile*)((char*)p + 4)) == 0)
+        if (InterlockedDecrement((long*)((char*)p + 4)) == 0)
             ((NiInterpolator*)p)->DeleteThis();
     }
     ((void(__thiscall*)(NiLightColorController*))FUN_00a6d290)(self);
@@ -287,7 +287,7 @@ struct RefObject
     virtual void Unknown45();
     virtual void Unknown46();
     virtual void Activate();
-    volatile long referenceCount;
+    long referenceCount;
     unsigned int unk08;
     unsigned int unk0c;
     unsigned int unk10;

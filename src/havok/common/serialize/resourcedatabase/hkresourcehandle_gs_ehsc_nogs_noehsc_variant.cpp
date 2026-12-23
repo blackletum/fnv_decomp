@@ -210,7 +210,7 @@ struct S00e2e3f0_Obj
     void hkMemoryResourceHandle_clearExternalLinks();
 };
 // src: GUESS 0x00cb0c00 (confidence: low)
-extern "C" __declspec(noinline) void __fastcall Object_UpdateFields_00cb0c00(void* self)
+extern "C" void __fastcall Object_UpdateFields_00cb0c00(void* self)
 {
     Deallocate(self);
 }
@@ -333,8 +333,8 @@ struct FUN_00e2e9e0_class
 {
     void* m_class;
     unsigned short unk04;
-    volatile unsigned short m_handle;
-    volatile int m_iObjectReferenceCount;
+    unsigned short m_handle;
+    int m_iObjectReferenceCount;
     FUN_00cb0a60_target m_target;
     int m_uiStandInValue;
     int m_iValueAfterStandIn;

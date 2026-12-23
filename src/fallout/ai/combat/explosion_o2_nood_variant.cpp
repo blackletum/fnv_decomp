@@ -1580,7 +1580,7 @@ __forceinline float LiquidMax(float v, float m)
 }
 
 // src: GUESS 0x004390c0 (confidence: high)
-__declspec(noinline) bool LiquidVec::HasEqualComponents(const LiquidVec& p)
+bool LiquidVec::HasEqualComponents(const LiquidVec& p)
 {
     bool a = x == p.x;
     bool b = y == p.y;

@@ -453,7 +453,7 @@ void FUN_00c21c60_cls::CopySourceToOutput()
     NiNode* y = MeshNode(m_b8);
     FUN_00c21c60_src* pSource = y->m_kWorldBound != 0 ? reinterpret_cast<FUN_00c21c60_src*>(y->m_kWorldBound) : &DAT_011f4288;
     unsigned int a = pSource->m_00;
-    volatile float fValue = pSource->m_0c;
+    float fValue = pSource->m_0c;
     FUN_00c21c60_src* pOutput = m_20;
     pOutput->m_00 = a;
     pOutput->m_04 = pSource->m_04;

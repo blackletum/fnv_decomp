@@ -432,7 +432,7 @@ struct SeekBinaryFile
     skac53::GvFileHandle* pFile;
     virtual void v00();
     void FutBinaryFileC_close();
-    __declspec(noinline) bool ProcessAndReturnValue_00ac53a0(long offset);
+    bool ProcessAndReturnValue_00ac53a0(long offset);
 };
 
 // @fnv 0x00ac53a0

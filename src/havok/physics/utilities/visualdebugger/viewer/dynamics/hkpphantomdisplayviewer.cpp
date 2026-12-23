@@ -551,7 +551,6 @@ struct MonitorCommand
     }
     void setTime(volatile unsigned int& slot)
     {
-        _ReadWriteBarrier();
         slot = (unsigned int)__rdtsc();
         time0 = slot;
     }

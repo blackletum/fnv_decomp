@@ -414,7 +414,7 @@ struct Step_OutArg { Step_Bool* value; Step_OutArg() {} };
 // pdb: hkSolveIntegrateVelocitiesByTheSteps | hkpSolver.obj | retail, call graph, high
 // pdb params: info, currentSolverStep, accumulators, accumulatorsEnd, outSolveFinished
 // pdb locals: isLast, sumVelFactor
-extern "C" __declspec(noinline) int __cdecl hkSolveIntegrateVelocitiesByTheSteps(
+extern "C" int __cdecl hkSolveIntegrateVelocitiesByTheSteps(
     const Step_SolverInfo& info,
     int currentSolverStep,
     Step_InArg accumulators,

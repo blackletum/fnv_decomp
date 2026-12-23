@@ -828,7 +828,7 @@ __declspec(noinline) void ThreadMemoryBase::hkThreadMemory_setMemory(void* a, vo
     }
 }
 
-__declspec(noinline) void HKThreadMemory::InitSizeClasses()
+void HKThreadMemory::InitSizeClasses()
 {
     for (int i = 0; i <= 0x28; i++)
     {

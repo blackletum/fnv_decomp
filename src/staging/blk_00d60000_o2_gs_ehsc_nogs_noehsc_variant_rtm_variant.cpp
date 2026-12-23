@@ -866,7 +866,7 @@ struct FUN_00d608a0
 int __cdecl hkString_strCmp(int, int);
 struct R
 {
-    volatile char value;
+    char value;
     R(bool b) : value(b)
     {}
 };
@@ -968,7 +968,7 @@ struct Z0
     void UpdateFields_00d73400();
 };
 // src: GUESS 0x00d73400 (confidence: low)
-__declspec(noinline) void Z0::UpdateFields_00d73400()
+void Z0::UpdateFields_00d73400()
 {
     m_iUnk00 = 0;
     m_iUnk04 = 0;
@@ -1097,7 +1097,7 @@ inline float Fwd(float x)
 
 // @fnv 0x00d6b3c0
 // src: GUESS 0x00d6b3c0 (confidence: low)
-static __declspec(noinline) float Object_ProcessAndReturnValue_00d6b3c0(LocalM128* p, float a1, float a2)
+static float Object_ProcessAndReturnValue_00d6b3c0(LocalM128* p, float a1, float a2)
 {
     LocalM128 value = _mm_load_ps((const float*)p);
     float minSq = a1 * a1;

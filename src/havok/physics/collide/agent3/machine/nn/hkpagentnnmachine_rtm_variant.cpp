@@ -318,7 +318,7 @@ extern "C"
 // pdb: hkAgentNnMachine_InlineProcessAgent | hkpAgentNnMachine.obj | retail, upstream name already matches, high
 // pdb params: entry, input, numTim, output, mgr
 // pdb locals: transformForTransformedShapeB, cdBodyForTransformedShapeA, transformForTransformedShapeA, cdBodyForTransformedShapeB, dummyCdBodyHasTransformFlag, in3, assertBuf, ostr, prevInput, prevTemp
-    static __declspec(noinline) void __cdecl hkAgentNnMachine_InlineProcessAgent(hkpAgentNnEntry* entry,
+    static void __cdecl hkAgentNnMachine_InlineProcessAgent(hkpAgentNnEntry* entry,
                                                           const hkpProcessCollisionInput& input, int& numTim,
                                                           hkpProcessCollisionOutput& output, hkpContactMgr* mgr)
     {

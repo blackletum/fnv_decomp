@@ -2274,9 +2274,9 @@ void* FUN_00ca0090_cls::bhkBoxShape_CreateCinfo(unsigned char* arCreated)
         unsigned char adj = (unsigned char)(0x10 - ((unsigned int)raw & 0xf));
         raw[adj - 1] = adj;
         *(unsigned int*)(raw + adj) = 0;
-        volatile float* p = (volatile float*)(raw + adj);
+        volatile float* p = (float*)(raw + adj);
         p[1] = DAT_010c72bc;
-        volatile float* v = (volatile float*)(raw + adj + 0x10);
+        volatile float* v = (float*)(raw + adj + 0x10);
         v[0] = 0.0f;
         v[1] = 0.0f;
         v[2] = 0.0f;
@@ -2903,7 +2903,7 @@ struct World_c6b
 {
     virtual void v00();
     virtual void DeleteThis();
-    volatile long m_lRefCount;
+    long m_lRefCount;
     HkWorld_c6b* m_pkWorld;
     void Lock();
     void Unlock();
@@ -5309,7 +5309,6 @@ void __fastcall SetHavokWorldObject(bhkWorldObject*, void*, hkReferencedObject*)
 void __fastcall CheckHavokWorldObject(bhkWorldObject*, void*);
 
 extern "C" void _ReadWriteBarrier();
-#pragma intrinsic(_ReadWriteBarrier)
 
 inline bhkSerializable::bhkSerializable()
 {}

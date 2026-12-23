@@ -1127,7 +1127,7 @@ struct FUN_00d50c90 : ReferenceFields
 // pdb params: f
 FUN_00d50c90::FUN_00d50c90()
 {
-    *(volatile int*)&scheme.info.m_iSchemaByteSize += 16;
+    *(int*)&scheme.info.m_iSchemaByteSize += 16;
     atom.hkpBridgeConstraintAtom_init(this);
 }
 
@@ -1384,7 +1384,7 @@ float __cdecl Atan2(float y, float x);
 // src: XBOX_PDB 0x00d50450
 // pdb: calcDeltaAngleAroundAxis | hkpGenericConstraintData.obj | retail, upstream name already matches, high
 // pdb params: axis, vars
-static __declspec(noinline) float calcDeltaAngleAroundAxis(const AngularFrames* frames, int vars)
+static float calcDeltaAngleAroundAxis(const AngularFrames* frames, int vars)
 {
     const hkVector4q& dirA = frames->m_rotA.getColumn(DAT_011b5a90[vars]);
     const float sinAngle = frames->m_rotB.getColumn(DAT_011b5a94[vars]).dot3(dirA);
@@ -1644,7 +1644,7 @@ extern int DAT_011b5a90[];
 extern float Atan2(float, float);
 extern float dotAngle(LocalM128, LocalM128);
 // src: XBOX_PDB 0x00d50450
-static __declspec(noinline) float calcDeltaAngleAroundAxis(AnglePool* pool, int vars)
+static float calcDeltaAngleAroundAxis(AnglePool* pool, int vars)
 {
     LocalM128 first = pool->vectors[DAT_011b5a90[vars] + 5];
     LocalM128 basis[3] = {pool->vectors[8], pool->vectors[9], pool->vectors[10]};

@@ -995,7 +995,7 @@ typedef void(__cdecl* CollideFn5)(CdBody* a, CdBody* b, CollisionInput* input, v
 // pdb locals: checker, newA
 void __cdecl hkpBvAgent_staticLinearCast(CdBody* bodyA, CdBody* bodyB, CollisionInput* input, void* pointDetails, void* startCollector)
 {
-    volatile unsigned int ticks;
+    unsigned int ticks;
     D458Begin(DAT_010cf414, DAT_010cf404, ticks);
     BvShape* bvShape = bodyA->m_pCollisionShape;
     CdBody tmp;

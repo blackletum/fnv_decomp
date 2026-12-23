@@ -13,8 +13,6 @@
 #include "../../../../include/NiTStringPointerMap.h"
 #include "../../../../include/NiUpdateData.h"
 #include "ninode_packet_decls.h"
-#pragma optimize("", off)
-#pragma optimize("", on)
 
 namespace s005468d0 {
 

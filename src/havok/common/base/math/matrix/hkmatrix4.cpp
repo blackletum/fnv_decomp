@@ -133,7 +133,7 @@ void __fastcall hkMatrix4_CopyMatrixWithAffineFourthComponents(hkMatrix4* matrix
     rows[1] = source[1];
     rows[2] = source[2];
     rows[3] = source[3];
-    volatile float* pfValues = (volatile float*)matrix;
+    volatile float* pfValues = (float*)matrix;
     pfValues[3] = 0.0f;
     pfValues[7] = 0.0f;
     pfValues[11] = 0.0f;

@@ -263,7 +263,7 @@ extern "C" void hk1dLinearFrictionBuildJacobian(S00d6e280_Call* info, S00d6e280_
 
 // @fnv 0x00d6e280
 // src: GUESS 0x00d6e280 (confidence: low)
-static __declspec(noinline) void Object_ProcessAndReturnValue_00d6e280(S00d6e280_Rec** cursor, __m128* table, S00d6e280_Obj* self,
+static void Object_ProcessAndReturnValue_00d6e280(S00d6e280_Rec** cursor, __m128* table, S00d6e280_Obj* self,
                                               S00d6e280_Other* other, const S00d6e280_Arg* a1)
 {
     if (self->m_flag2 != 0)
@@ -393,7 +393,7 @@ void __cdecl hkSolverBuildJacobianFromAtomsNotContact(NodeKind* node, DispatchAr
 
 // @fnv 0x00d6ecb0
 // src: GUESS 0x00d6ecb0 (confidence: low)
-static __declspec(noinline) void hkSimpleContactConstraintDataBuildJacobian_CopyMemory_00d6ecb0(FnvPacket* arg1, void* arg2, FnvNode* node)
+static void hkSimpleContactConstraintDataBuildJacobian_CopyMemory_00d6ecb0(FnvPacket* arg1, void* arg2, FnvNode* node)
 {
     FnvPacket localPacket = *arg1;
     __m128 v1;
@@ -454,7 +454,7 @@ struct Jacobian337
 };
 // @fnv 0x00d6cc80
 // src: GUESS 0x00d6cc80 (confidence: low)
-static __declspec(noinline) void Object_UpdateFields_00d6cc80(const AngularJacobianBodyInputs* pair, Jacobian337* output, const __m128* direction,
+static void Object_UpdateFields_00d6cc80(const AngularJacobianBodyInputs* pair, Jacobian337* output, const __m128* direction,
                                               float* effectiveMass)
 {
     __m128 value = *direction;
@@ -539,7 +539,7 @@ static float sum3(__m128 v)
 
 // @fnv 0x00d6d2e0
 // src: GUESS 0x00d6d2e0 (confidence: low)
-static __declspec(noinline) int Object_ProcessEntries_00d6d2e0(Obj* self, Src* src, Mat* a2, Mat* a3, Out* out)
+static int Object_ProcessEntries_00d6d2e0(Obj* self, Src* src, Mat* a2, Mat* a3, Out* out)
 {
     if (self->flag != 0)
     {
@@ -671,7 +671,7 @@ extern const double DAT_010c9300;
 // pdb: buildJacobianFromLinMotorAtom | hkpBuildJacobianFromAtoms.obj | retail, object-file run extension, low
 // pdb params: atom, in, baseA, baseB, out
 // pdb locals: motorIn, motorOut
-static __declspec(noinline) void Object_ProcessAndReturnValue_00d6f300(S00d6f300_A* s, S00d6f300_O* o, S00d6f300_B* a2, __m128* a3,
+static void Object_ProcessAndReturnValue_00d6f300(S00d6f300_A* s, S00d6f300_O* o, S00d6f300_B* a2, __m128* a3,
                                               S00d6f300_Cmd** p)
 {
     unsigned char* base = o->m_64;

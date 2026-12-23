@@ -174,13 +174,13 @@ struct FixedStr
     FixedStr(const FixedStr& o)
     {
         if (o.h != EmptyFS)
-            InterlockedIncrement((long volatile*)(o.h - 8));
+            InterlockedIncrement((long*)(o.h - 8));
         h = o.h;
     }
     ~FixedStr()
     {
         if (h != EmptyFS)
-            InterlockedDecrement((long volatile*)(h - 8));
+            InterlockedDecrement((long*)(h - 8));
     }
     bool Equals(const char*) const;
 };
@@ -1557,7 +1557,7 @@ static inline bool IsFiniteFloat(float r)
 {
     return ((*(unsigned int*)&r) & 0x7f800000) != 0x7f800000;
 }
-static __declspec(noinline) bool* CheckFloatsValid(const float* pData, int iCount, bool* pOut)
+static bool* CheckFloatsValid(const float* pData, int iCount, bool* pOut)
 {
     for (int i = 0; i < iCount; i++)
         if (!IsFiniteFloat(pData[i]))
@@ -1795,7 +1795,7 @@ struct FixedStr9
     ~FixedStr9()
     {
         if (m_h != (char*)DAT_0109b220)
-            InterlockedDecrement((long volatile*)(m_h - 8));
+            InterlockedDecrement((long*)(m_h - 8));
     }
 };
 struct PolyBase
@@ -2129,7 +2129,7 @@ __forceinline void hkQuaternion::SetConjugate(const hkQuaternion& q)
 }
 
 // 0x00c66320: keep the original inline linkage and non-inlined call behavior.
-inline __declspec(noinline) void hkQuaternion::SetProduct(const hkQuaternion& q0, const hkQuaternion& q1)
+inline void hkQuaternion::SetProduct(const hkQuaternion& q0, const hkQuaternion& q1)
 {
     __m128 a = reinterpret_cast<const hkVector4&>(q0).m_vComponents;
     __m128 b = reinterpret_cast<const hkVector4&>(q1).m_vComponents;

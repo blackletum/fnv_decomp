@@ -558,7 +558,7 @@ extern "C" void __cdecl hkSweptTransformUtil_warpToPosition(const __m128* source
 {
     data->zero = _mm_setzero_ps();
     data->sourceCopy = *source;
-    volatile float* savedLane = (volatile float*)((char*)data + 0x4c);
+    volatile float* savedLane = (float*)((char*)data + 0x4c);
     float oldW = *savedLane;
     __m128 transform = data->transform;
     __m128 result = _mm_mul_ps(_mm_shuffle_ps(transform, transform, _MM_SHUFFLE(1, 1, 1, 1)), data->row1);

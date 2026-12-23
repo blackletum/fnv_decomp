@@ -3198,7 +3198,7 @@ InterlockedCompareExchange_t DAT_00fdf1bc = InterlockedCompareExchange;
 // pdb params: apAddress, aiCompare, aiValue
 void __cdecl BSAtomicCompareExchange(void* apDestination, void* pSrc, unsigned int n)
 {
-    DAT_00fdf1bc(static_cast<long volatile*>(apDestination), n, reinterpret_cast<long>(pSrc));
+    DAT_00fdf1bc(static_cast<long*>(apDestination), n, reinterpret_cast<long>(pSrc));
 }
 
 struct ObjB4037

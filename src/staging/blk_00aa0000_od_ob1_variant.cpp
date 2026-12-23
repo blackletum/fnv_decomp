@@ -1108,7 +1108,7 @@ struct ShutdownObject
 };
 struct ShutdownHandle
 {
-    volatile long count;
+    long count;
     void* handle;
     unsigned int state;
     void Wait()
@@ -19656,7 +19656,7 @@ struct EntryString
         unsigned int n = 0xffffffff;
         return n <= 1 ? 1 : n - 1;
     }
-    __declspec(noinline) bool Grow(unsigned int n, bool trim = false)
+    bool Grow(unsigned int n, bool trim = false)
     {
         unsigned int maximum = max_size();
         if (maximum < n)
@@ -19679,7 +19679,7 @@ struct EntryString
     {
         return 16 <= reserved ? heapPointer() : buffer;
     }
-    const __declspec(noinline) char* ptr() const
+    const char* ptr() const
     {
         return 16 <= reserved ? heapPointer() : buffer;
     }
@@ -20029,7 +20029,7 @@ struct FinalString
     {
         ::operator delete(p);
     }
-    __declspec(noinline) void Tidy(bool built, unsigned int n)
+    void Tidy(bool built, unsigned int n)
     {
         if (!built)
             ;

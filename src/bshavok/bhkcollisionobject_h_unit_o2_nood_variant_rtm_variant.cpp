@@ -424,7 +424,7 @@ struct CollisionSync
     void bhkCollisionObject_NitohkTransform();
 };
 // src: COMMUNITY 0x00560e10
-__declspec(noinline) hkVector4* Body::bhkRigidBody_GetAngularVelocity()
+hkVector4* Body::bhkRigidBody_GetAngularVelocity()
 {
     hkVector4* p = data ? &data->angularVelocity : &DAT_01267e30;
     __m128 m = _mm_and_ps(p->quad, DAT_01017d10.quad);

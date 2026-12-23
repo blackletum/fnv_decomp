@@ -393,13 +393,13 @@ extern const char DAT_010ea448[];
 extern const char DAT_010ea3c8[];
 
 // src: GUESS 0x00e03100 (confidence: low)
-__declspec(noinline) static int Object_ProcessAndReturnValue_00e03100(Obj* p)
+static int Object_ProcessAndReturnValue_00e03100(Obj* p)
 {
     int n = p->m();
     return n ? p->m() : 1;
 }
 
-__declspec(noinline) static void WriteUIntArray(const unsigned int* data, int count, Writer* w, int elemSize)
+static void WriteUIntArray(const unsigned int* data, int count, Writer* w, int elemSize)
 {
     if (elemSize == 4) { w->write(data, elemSize, count); return; }
     {
@@ -416,7 +416,7 @@ __declspec(noinline) static void WriteUIntArray(const unsigned int* data, int co
     }
 }
 
-__declspec(noinline) static int saveCstring(Ctx* dataIn, List* klassMemOffset, int dataOut, int fixups) // src: XBOX_RETAIL_PDB 0x00e03e20
+static int saveCstring(Ctx* dataIn, List* klassMemOffset, int dataOut, int fixups) // src: XBOX_RETAIL_PDB 0x00e03e20
 {
     objectCopierPadUp(dataIn->hkOArchive_getStreamWriter(), 2);
     VObj* target = dataIn->hkOArchive_getStreamWriter()->v20();
@@ -433,7 +433,7 @@ __declspec(noinline) static int saveCstring(Ctx* dataIn, List* klassMemOffset, i
 
 extern const char str_010ea3e4[];
 // src: XBOX_RETAIL_PDB 0x00e03170
-__declspec(noinline) static void writePodArray(Target* oa, unsigned int mtype, unsigned int elemsize, unsigned int nelem, void* startAddress)
+static void writePodArray(Target* oa, unsigned int mtype, unsigned int elemsize, unsigned int nelem, void* startAddress)
 {
     switch (nelem) {
     case 12: case 13: case 14: case 15: case 16: case 17: case 18:

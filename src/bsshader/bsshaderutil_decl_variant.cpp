@@ -22,8 +22,6 @@ public:
     void FUN_0066b0d0(CleanupObject* object);
     CleanupObject* Modelloader_GetReferencedThis();
 };
-#pragma optimize("", off)
-#pragma optimize("", on)
 inline void NiRefObject::IncRefCount()
 {
     InterlockedIncrement((volatile long*)&m_uiRefCount);

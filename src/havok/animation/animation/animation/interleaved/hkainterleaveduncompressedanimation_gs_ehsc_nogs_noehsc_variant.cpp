@@ -20,7 +20,7 @@ __forceinline void hkQuaternion::operator=(const hkQuaternion& q)
 }
 
 // src: COMMUNITY 0x00c66320
-inline __declspec(noinline) void hkQuaternion::setMul(const hkQuaternion& q0, const hkQuaternion& q1)
+inline void hkQuaternion::setMul(const hkQuaternion& q0, const hkQuaternion& q1)
 {
     __m128 a = reinterpret_cast<const hkVector4&>(q0).m_vComponents;
     __m128 b = reinterpret_cast<const hkVector4&>(q1).m_vComponents;

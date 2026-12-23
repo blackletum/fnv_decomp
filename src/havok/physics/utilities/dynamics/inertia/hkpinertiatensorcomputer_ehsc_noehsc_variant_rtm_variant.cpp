@@ -167,7 +167,7 @@ struct S00cec3d0_Base
     float m_fComponent5;
     float m_fComponent6;
 
-    __declspec(noinline) void InternalInertiaTensorComputer_compProjectionIntegrals(const float* v);
+    void InternalInertiaTensorComputer_compProjectionIntegrals(const float* v);
 };
 }
 struct S00cec3d0_Face : S00cec3d0_Base
@@ -266,7 +266,7 @@ void caller();
 
 extern const double DAT_010cbf40;
 // src: XBOX_PDB 0x00ceba60
-static __declspec(noinline) void __cdecl hkpInertiaTensorComputer_computeSphereVolumeMassProperties(float a, float b, hkpMassProperties* out)
+static void __cdecl hkpInertiaTensorComputer_computeSphereVolumeMassProperties(float a, float b, hkpMassProperties* out)
 {
     out->m_centerOfMass.m_vComponents = _mm_setzero_ps();
     out->m_volume = a * b;
@@ -274,7 +274,7 @@ static __declspec(noinline) void __cdecl hkpInertiaTensorComputer_computeSphereV
 }
 void(__cdecl* g_S00ceccf0_fp)(float, float, hkpMassProperties*) = &hkpInertiaTensorComputer_computeSphereVolumeMassProperties;
 // src: XBOX_PDB 0x00cebfd0
-static __declspec(noinline) void hkMatrix3_mul(hkpMassProperties* out, float value)
+static void hkMatrix3_mul(hkpMassProperties* out, float value)
 {
     out->m_volume *= value;
     out->m_mass *= value;
@@ -415,7 +415,6 @@ inline __m128 scalarVector(float x)
     return result;
 }
 extern "C" __m128 _mm_load_ss(const float*);
-extern "C" void _ReadWriteBarrier();
 int __cdecl hkpInertiaTensorComputer_computeConvexHullMassProperties(void* vertices, float radius, Receiver2* result);
 
 
@@ -426,7 +425,6 @@ static __forceinline float S_Max(float a, float b)
 static __forceinline void S_SetZero(hkMatrix3* m)
 {
     __m128 z = _mm_setzero_ps();
-    _ReadWriteBarrier();
     _mm_store_ps(&m->m_kColumn0.x, z);
     _mm_store_ps(&m->m_kColumn1.x, z);
     _mm_store_ps(&m->m_kColumn2.x, z);
@@ -977,7 +975,7 @@ template <typename T> static __forceinline void inertiaCopy(hkArray<T>& dst, con
 }
 
 // src: HAVOK_LIB 0x00cebe80
-__declspec(noinline) void __cdecl hkpInertiaTensorComputer_shiftInertiaToCom(const hkVector4& shift, hkReal mass, hkMatrix3& inertia)
+void __cdecl hkpInertiaTensorComputer_shiftInertiaToCom(const hkVector4& shift, hkReal mass, hkMatrix3& inertia)
 {
     inertia(0, 0) -= mass * (shift(1) * shift(1) + shift(2) * shift(2));
     inertia(1, 1) -= mass * (shift(2) * shift(2) + shift(0) * shift(0));
@@ -1422,7 +1420,7 @@ static __forceinline CapsuleMassQuad capsuleMassCross(CapsuleMassQuad a, Capsule
 // pdb: hkpInertiaTensorComputer::computeCapsuleVolumeMassProperties | hkpInertiaTensorComputer.obj | retail, upstream name already matches, high
 // pdb params: startAxis, endAxis, radius, mass, result
 // pdb locals: capsuleToLocal, elements, massOfCylinder, assertBuf, ostr, rotAxis, q, cylinderElement, pos, capElement, sphereResult
-__declspec(noinline) int __cdecl hkpInertiaTensorComputer_computeCapsuleVolumeMassProperties(const CapsuleMassVector* startAxis, const CapsuleMassVector* endAxis,
+int __cdecl hkpInertiaTensorComputer_computeCapsuleVolumeMassProperties(const CapsuleMassVector* startAxis, const CapsuleMassVector* endAxis,
                                               float radius, float mass, Receiver* result)
 {
     if (mass <= 0.0f)

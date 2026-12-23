@@ -166,7 +166,7 @@ template <typename T> inline T min2E347(T a, T b)
 // Computes the block index for a frame, clamps it, and outputs the block-local time and its quantized value.
 // Keep the original out-of-line calls from GetDataChunks and the pose sampler.
 // @fnv 0x00e34720
-__declspec(noinline) void hkaSplineCompressedAnimation::GetBlockAndTime(unsigned int frame, float delta, int& blockOut,
+void hkaSplineCompressedAnimation::GetBlockAndTime(unsigned int frame, float delta, int& blockOut,
                                                        float& blockTimeOut, unsigned char& quantizedTimeOut) const
     throw()
 {
@@ -218,7 +218,7 @@ void __cdecl BlendVector4(unsigned char mask, const hkVector4& a, const hkVector
         out.w = b.w;
 }
 
-__declspec(noinline) int __cdecl FindKeyInterval(int n, int p, int u, const hkUint8* knots)
+int __cdecl FindKeyInterval(int n, int p, int u, const hkUint8* knots)
 {
     hkUint8 value = (hkUint8)u;
     if (value >= knots[n + 1])

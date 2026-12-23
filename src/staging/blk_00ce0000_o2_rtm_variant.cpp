@@ -830,8 +830,7 @@ __forceinline void CE0020TimerMark(const char* pTag)
     if (pEvent < pBuffer->m_pRecordEnd)
     {
         pEvent->m_pTag = pTag;
-        _ReadWriteBarrier();
-        volatile unsigned int uiStamp = (unsigned int)__rdtsc();
+        unsigned int uiStamp = (unsigned int)__rdtsc();
         pEvent->m_uiEventId = uiStamp;
         pBuffer->m_pHead = pEvent + 1;
     }

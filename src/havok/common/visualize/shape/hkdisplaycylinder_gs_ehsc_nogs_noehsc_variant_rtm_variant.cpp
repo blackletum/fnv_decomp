@@ -214,11 +214,11 @@ struct __declspec(align(16)) Quaternion
     {
         hkQuaternion_setAxisAngle(axis, theta);
     }
-    __declspec(noinline) void hkQuaternion_setAxisAngle(const MathVector& axis, float angle);
-    __declspec(noinline) void setMul(const Quaternion& a, const Quaternion& b);
+    void hkQuaternion_setAxisAngle(const MathVector& axis, float angle);
+    void setMul(const Quaternion& a, const Quaternion& b);
 };
 // src: XBOX_PDB 0x00cb2450
-__declspec(noinline) void Quaternion::hkQuaternion_setAxisAngle(const MathVector& axis, float angle)
+void Quaternion::hkQuaternion_setAxisAngle(const MathVector& axis, float angle)
 {
     float h = (float)(angle * 0.5);
     float sn = (float)sin(h);
@@ -226,7 +226,7 @@ __declspec(noinline) void Quaternion::hkQuaternion_setAxisAngle(const MathVector
     w = (float)cos(h);
 }
 // src: COMMUNITY 0x00c66320
-__declspec(noinline) void Quaternion::setMul(const Quaternion& av, const Quaternion& bv)
+void Quaternion::setMul(const Quaternion& av, const Quaternion& bv)
 {
     __m128 a = ((const MathVector*)&av)->raw();
     __m128 b = ((const MathVector*)&bv)->raw();
@@ -341,7 +341,7 @@ struct CachePair
 // src: HAVOK_SRC 0x00d58590
 // pdb: hkDisplayCylinder::buildGeometry | hkDisplayCylinder.obj | retail, upstream name already matches, high
 // pdb locals: stepQuat, unitAxis, currQuat
-__declspec(noinline) void __fastcall hkDisplayCylinder_buildGeometry(CylinderMeshBuilder* self)
+void __fastcall hkDisplayCylinder_buildGeometry(CylinderMeshBuilder* self)
 {
     const int& heights = self->m_88;
     const int& sectors = self->m_84;

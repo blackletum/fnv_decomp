@@ -42,7 +42,7 @@ struct S00e3fb60_Anim : public hkaInterleavedUncompressedAnimation
     void hkaInterleavedUncompressedAnimation_sampleIndividualFloatTracks(float time, const short* tracks, int numTracks, float* floatTracksOut);
 };
 // src: HAVOK_LIB 0x00e2f7c0
-__declspec(noinline) void S00e3fb60_Anim::hkaAnimation_getFrameAndDelta(float time, int& frameOut, float& deltaOut) const
+void S00e3fb60_Anim::hkaAnimation_getFrameAndDelta(float time, int& frameOut, float& deltaOut) const
 {
     unsigned int numPoses = m_transforms.m_iElementCount / m_iNumTransformTracks;
     float f = (time / m_duration) * (float)(numPoses - 1);

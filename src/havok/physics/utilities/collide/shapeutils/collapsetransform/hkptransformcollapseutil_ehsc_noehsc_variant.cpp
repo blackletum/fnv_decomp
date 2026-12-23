@@ -163,7 +163,7 @@ struct EntryD738
 };
 
 // src: XBOX_RETAIL_PDB 0x00d737d0
-static __declspec(noinline) void _getShapeChildren(hkpShape* shape, hkArray<hkpShape*>* childrenOut)
+static void _getShapeChildren(hkpShape* shape, hkArray<hkpShape*>* childrenOut)
 {
     switch (shape->getType())
     {

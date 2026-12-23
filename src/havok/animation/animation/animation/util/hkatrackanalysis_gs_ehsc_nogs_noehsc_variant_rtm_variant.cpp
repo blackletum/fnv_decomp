@@ -127,12 +127,12 @@ struct StatsB0
     unsigned int m_iWordAt00, m_iWordAt04, m_8, m_iThirdValue, m_10, m_14, m_18, m_1c, m_20, m_24, m_28, m_2c, m_30;
     float m_34;
 };
-__declspec(noinline) void __cdecl Analyze(const unsigned short* p, unsigned int count, StatsB0* s)
+void __cdecl Analyze(const unsigned short* p, unsigned int count, StatsB0* s)
 {
     for (unsigned int i = 0; i < count; i++)
         s->m_1c += p[i] & 3;
 }
-__declspec(noinline) void __cdecl CountTail(const unsigned short* staticMaskT, void* staticMaskF, unsigned int numTracksT, unsigned int numTracksF,
+void __cdecl CountTail(const unsigned short* staticMaskT, void* staticMaskF, unsigned int numTracksT, unsigned int numTracksF,
                                             StatsB0* out)
 {
     Analyze(staticMaskT, numTracksT, out);

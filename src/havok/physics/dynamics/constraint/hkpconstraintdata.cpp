@@ -29,7 +29,6 @@ int __stdcall hkpConstraintData_GetA(int a)
     return a;
 }
 
-extern "C" void _ReadWriteBarrier(void);
 struct GenericConstraintAtomScheme
 {
     int maxSizeOfSchema, sizeOfSchemas, numSolverResults, numSolverElemTemps;
@@ -41,7 +40,6 @@ inline void addSolverSchema(GenericConstraintAtomScheme* info, int schema, int r
     info->sizeOfSchemas += schema;
     info->numSolverResults += results;
     info->numSolverElemTemps += temps;
-    _ReadWriteBarrier();
 }
 extern "C" void _ReadBarrier();
 extern "C" void _WriteBarrier();
@@ -185,13 +183,11 @@ void __cdecl hkpConstraintData_getConstraintInfoUtil(const hkpConstraintAtom* at
         if (tempsDelta == 3)
         {
             infoOut->numSolverElemTemps += 3;
-            _ReadWriteBarrier();
             cursor += 16;
         }
         else
         {
             infoOut->numSolverElemTemps += 9;
-            _ReadWriteBarrier();
             cursor += 80;
         }
     }

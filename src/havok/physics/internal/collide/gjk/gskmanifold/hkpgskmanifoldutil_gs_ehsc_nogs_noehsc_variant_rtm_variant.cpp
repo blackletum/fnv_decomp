@@ -234,7 +234,7 @@ static void __fastcall hkGskManifold_garbageCollect(int, ContactManifold* set);
 int hkGskManifold_addPoint(ContactManifold* manifold, void* bodyA, void* bodyB, void* input, ContactContext* output, S_00dad4d0_Key* newPoint,
                  ContactRecord* newCdPointInResultArray, ContactCache* resultPointArray, ContactManager* mgr, int mgrHandling);
 // src: COMMUNITY 0x00dae220
-static __declspec(noinline) void __fastcall hkGskManifold_garbageCollect(int, ContactManifold* set)
+static void __fastcall hkGskManifold_garbageCollect(int, ContactManifold* set)
 {
     __declspec(align(16)) unsigned int usedWords[4];
     _mm_store_ps(reinterpret_cast<float*>(usedWords), _mm_setzero_ps());
@@ -810,7 +810,7 @@ __forceinline void downshift(Manifold& manifold, int oldCount, int newCount)
         *dst++ = *src++;
 }
 // src: COMMUNITY 0x00dae220
-static __declspec(noinline) void hkGskManifold_garbageCollect(Manifold* manifold)
+static void hkGskManifold_garbageCollect(Manifold* manifold)
 {
     unsigned char used[16] = {0};
     unsigned int pointCount = manifold->count;

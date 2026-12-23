@@ -101,7 +101,7 @@ struct S00dbb260_Result
 // pdb: hkNativeDataObjectImplCreate | hkDataObjectNative.obj | retail, upstream name already matches, high
 // pdb params: v, w
 // pdb locals: assertBuf, ostr
-static __declspec(noinline) S00dbb260_Result* hkNativeDataObjectImplCreate(Pair* v, S00dbb260_World* w)
+static S00dbb260_Result* hkNativeDataObjectImplCreate(Pair* v, S00dbb260_World* w)
 {
     if (!!v->b)
     {
@@ -178,7 +178,7 @@ struct ResultDBC
     hkClass* type;
 };
 // src: XBOX_PDB 0x00dbb140
-static __declspec(noinline) ResultDBC getVariantWithMostDerivedClass(hkClass* klass, void* object, ClassLookupDBC* vtable, WorldDBC* classReg)
+static ResultDBC getVariantWithMostDerivedClass(hkClass* klass, void* object, ClassLookupDBC* vtable, WorldDBC* classReg)
 {
     ResultDBC result = {0, 0};
     if (klass && object)
@@ -217,7 +217,7 @@ class NativeDBC : public hkReferencedObject
     }
 };
 // src: XBOX_PDB 0x00dbb260
-static __declspec(noinline) NativeDBC* hkNativeDataObjectImplCreate(WorldDBC* v, Pair* w)
+static NativeDBC* hkNativeDataObjectImplCreate(WorldDBC* v, Pair* w)
 {
     if (w->b)
     {

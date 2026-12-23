@@ -131,6 +131,6 @@ void ShapeD1E850::hkpBoxMotion_getInertiaInvWorld(int inertiaInv)
     kScaled.m_kColumn2.Vector4f() =
         _mm_mul_ps(_mm_shuffle_ps(QuadD1E850(m_inertiaAndMassInv), QuadD1E850(m_inertiaAndMassInv), 0xaa),
                    QuadD1E850(m_kMotionState.m_transform.m_rotation.m_kColumn2));
-    (reinterpret_cast<PairOutD1E850*>(*(volatile int*)&inertiaInv))
+    (reinterpret_cast<PairOutD1E850*>(*(int*)&inertiaInv))
         ->FUN_00cd5610(&kScaled, &m_kMotionState.m_transform.m_rotation.m_kColumn0);
 }

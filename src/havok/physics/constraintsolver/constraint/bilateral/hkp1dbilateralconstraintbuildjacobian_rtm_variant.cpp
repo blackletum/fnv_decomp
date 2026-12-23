@@ -260,7 +260,7 @@ struct Src
 struct Cfg
 {
     int unk00;
-    volatile float unk04;
+    float unk04;
     float unk08;
     int unk0c, unk10, unk14, unk18, unk1c, unk20, unk24, unk28, unk2c;
     S_00dcf100_Body* A;

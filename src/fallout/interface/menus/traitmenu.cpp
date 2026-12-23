@@ -37,7 +37,7 @@ class NiNodeBooleanState_traitmenu
 public:
     NiPointer<NiNode> pData;
 
-    __declspec(noinline) bool QReadyToLevelUp();
+    bool QReadyToLevelUp();
     void CharacterProgression_FinishLevelUp();
 };
 

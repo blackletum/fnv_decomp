@@ -45,7 +45,6 @@ inline bool NiPoint3::operator==(const NiPoint3& other) const
 #include "../../include/TESObjectLAND.h"
 #include "../../include/TESObjectREFR.h"
 #include "../../include/TESWorldSpace.h"
-#pragma optimize("",off)
 int TruncateFloatToInt(float value);
 // Scoped memcpy intrinsics preserve trivial vector copies under /Od; the shared
 // copy operations would otherwise emit calls. Raw float buffers retain uninitialized storage.

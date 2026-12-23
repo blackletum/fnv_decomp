@@ -126,7 +126,7 @@ void __cdecl hkpWorldOperationUtil_removeConstraintImmediately(void*, void*, int
 
 // @fnv 0x00cfd720
 // pdb: hkpSimpleConstraintContactMgr::~hkpSimpleConstraintContactMgr | hkpSimpleConstraintContactMgr.obj | retail, object-file run extension, low
-__declspec(noinline) void __fastcall DestroySimpleContactManager(hkpSimpleConstraintContactMgr* mgr) {
+void __fastcall DestroySimpleContactManager(hkpSimpleConstraintContactMgr* mgr) {
     *(void**)mgr = (void*)&DAT_010cc984;
     if (mgr->m_kSimpleContactConstraintData.m_atom->m_numContactPoints != 0) {
         hkpWorldOperationUtil_removeConstraintImmediately(mgr->m_pOwningWorld, &mgr->m_pHavokConstraint, 1);

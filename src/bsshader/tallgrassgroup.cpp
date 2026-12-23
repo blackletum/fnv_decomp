@@ -141,7 +141,7 @@ struct RefObject
 
     virtual void DeleteThis();
 
-    volatile long refCount;
+    long refCount;
 
     void Release()
     {

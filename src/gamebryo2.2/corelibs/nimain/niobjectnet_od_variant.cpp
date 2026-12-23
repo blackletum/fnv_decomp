@@ -3,12 +3,6 @@
 // produce (ebp frame in an /O2 unit). Declarations copied from that unit's skeleton; move the functions to their real unit once identified.
 
 #include "niobjectnet_decls.h"
-#pragma optimize("", off)
-#pragma optimize("", on)
-#pragma optimize("", off)
-#pragma optimize("", on)
-#pragma optimize("", off)
-#pragma optimize("", on)
 
 struct FUN_007408d0_Class
 {

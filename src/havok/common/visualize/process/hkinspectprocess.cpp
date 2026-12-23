@@ -529,7 +529,7 @@ static __forceinline int nextIndex(const hkPathArray* path, int i)
 // src: HAVOK_LIB 0x00ddb450
 // pdb: _FindMemberItem | hkInspectProcess.obj | retail, upstream name already matches, high
 // pdb params: memberPtr, memberPath, curMemberIndex, t, subType, member
-static __declspec(noinline) void* __cdecl _FindMemberItem(const hkClassMember* member, char* data, const hkPathArray* path,
+static void* __cdecl _FindMemberItem(const hkClassMember* member, char* data, const hkPathArray* path,
                                                        int type, int aiIndex)
 {
     char* p = data;

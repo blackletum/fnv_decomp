@@ -336,7 +336,7 @@ extern "C" Vec4* __cdecl D6GetArray(void);
 
 // @fnv 0x00d6c030
 // src: GUESS 0x00d6c030 (confidence: low)
-static __declspec(noinline) void Runtime_UpdateState_00d6c030(D6Owner* a, Vec4* b, D6Idx* c, void* d, void* e)
+static void Runtime_UpdateState_00d6c030(D6Owner* a, Vec4* b, D6Idx* c, void* d, void* e)
 {
     D6Vec3 s;
     *(__m128*)&s.ax = *(__m128*)&a->f30;
@@ -350,7 +350,7 @@ volatile D6Idx* g_d6Idx;
 volatile void* g_d6D;
 volatile void* g_d6E;
 
-extern "C" __declspec(noinline) void d6c030_dummy_caller(void)
+extern "C" void d6c030_dummy_caller(void)
 {
     Runtime_UpdateState_00d6c030((D6Owner*)g_d6Owner, D6GetArray(), (D6Idx*)g_d6Idx, (void*)g_d6D, (void*)g_d6E);
 }

@@ -230,7 +230,7 @@ void FUN_00d07910_cls::NotifyElements()
 // File-static helper with a compiler-chosen register convention.
 // @fnv 0x00d10ab0
 // src: GUESS 0x00d10ab0 (confidence: low)
-static __declspec(noinline) unsigned int Runtime_EvaluateValue_00d10ab0(unsigned int uiValue)
+static unsigned int Runtime_EvaluateValue_00d10ab0(unsigned int uiValue)
 {
     if (uiValue != 0xffff)
         uiValue++;
@@ -1185,7 +1185,7 @@ struct D10E90Obj
 
 // @fnv 0x00d10e90
 // src: GUESS 0x00d10e90 (confidence: low)
-static __declspec(noinline) unsigned short Runtime_EvaluateValue_00d10e90(D10E90Obj* obj)
+static unsigned short Runtime_EvaluateValue_00d10e90(D10E90Obj* obj)
 {
     return obj->unk00;
 }
@@ -1348,7 +1348,6 @@ struct D01B40_Sub
     virtual int GetValueV();
     int GetValue()
     {
-        _ReadWriteBarrier();
         return GetValueV();
     }
 };

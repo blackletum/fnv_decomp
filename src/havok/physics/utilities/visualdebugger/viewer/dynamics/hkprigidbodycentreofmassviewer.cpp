@@ -927,7 +927,7 @@ struct Vec4Clamp
 // Clamps the vector in v to maxLen by scaling it down when its squared length exceeds maxLen squared.
 // @fnv 0x00d6b330
 // src: GUESS 0x00d6b330 (confidence: high)
-static __declspec(noinline) void __cdecl Hkprigidbodycentreofmassviewer_ClampVectorLength(Vec4Clamp* apVec, float maxLen)
+static void __cdecl Hkprigidbodycentreofmassviewer_ClampVectorLength(Vec4Clamp* apVec, float maxLen)
 {
     LocalM128 vComponents = apVec->m_vComponents;
     LocalM128 vSquared = _mm_mul_ps(vComponents, vComponents);
@@ -944,7 +944,7 @@ static __declspec(noinline) void __cdecl Hkprigidbodycentreofmassviewer_ClampVec
     }
 }
 
-volatile float g_clampLen;
+float g_clampLen;
 Vec4Clamp* volatile g_clampVec;
 void CallClamp_d6b330()
 {

@@ -524,7 +524,7 @@ template <class T> static __forceinline void PushBackD737(hkArray<T>* a, const T
 // pdb: _getShapeChildren | hkpTransformCollapseUtil.obj | retail, call graph, high
 // pdb params: shape, childrenOut
 // pdb locals: listChildShape
-static __declspec(noinline) void _getShapeChildren(const hkpShape* shape, hkArray<const hkpShape*>* childrenOut)
+static void _getShapeChildren(const hkpShape* shape, hkArray<const hkpShape*>* childrenOut)
 {
     switch (shape->getType())
     {

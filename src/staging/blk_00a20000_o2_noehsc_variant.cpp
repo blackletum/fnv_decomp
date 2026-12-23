@@ -2049,7 +2049,7 @@ struct Key
     float e;
 };
 // src: GAMEBRYO_LIB 0x00a2c6a0
-__declspec(noinline) void __cdecl NiTCBFloatKey_CalculateDVals(Key* result, float fValSub1, float fValPlus1, float fPreLen, float fNextLen)
+void __cdecl NiTCBFloatKey_CalculateDVals(Key* result, float fValSub1, float fValPlus1, float fPreLen, float fNextLen)
 {
     result->a = fValSub1 * fPreLen;
     result->b = fValPlus1 * fNextLen;
@@ -2316,7 +2316,7 @@ struct FNVRefObject
 {
     virtual void UnusedVirtual();
     virtual void DeleteThis();
-    volatile long referenceCount;
+    long referenceCount;
 };
 struct FNVHolder
 {
@@ -2715,7 +2715,7 @@ struct S_a3dd40_Obj
 {
     virtual ~S_a3dd40_Obj();
     virtual void DeleteThis() throw();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     void DecRefCount() throw()
     {
         if (!InterlockedDecrement(&m_uiRefCount))

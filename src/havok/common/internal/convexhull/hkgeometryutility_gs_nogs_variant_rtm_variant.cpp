@@ -435,7 +435,7 @@ template <typename T> inline T* S00d5ae60_addByteOffset(T* base, long offset)
 
 // @fnv 0x00d5ae60
 // src: GUESS 0x00d5ae60 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d5ae60(const float* verts, int numVerts, int striding,
+static void Object_ProcessEntries_00d5ae60(const float* verts, int numVerts, int striding,
                                               S00d5ae60_Vector4& halfExtents, const S00d5ae60_Vector4* axes,
                                               S00d5ae60_Vector4& center)
 {

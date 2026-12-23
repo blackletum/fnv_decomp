@@ -3810,7 +3810,6 @@ __forceinline float Blend(float original, float target, float factor)
     return original + (target - original) * factor;
 }
 extern "C" void* __cdecl memcpy(void*, const void*, unsigned int);
-#pragma intrinsic(memcpy)
 
 // @fnv 0x00b30800
 // src: COMMUNITY 0x00b30800

@@ -206,7 +206,7 @@ struct PlanePoint
 };
 int __cdecl Object_ProcessAndReturnValue_00dd6380(VecArr_00dd6c10* vectors, int first, int second, int third, PlanePoint* point);
 // src: GUESS 0x00dd6510 (confidence: low)
-__declspec(noinline) int __cdecl hkVector4_ProcessEntries_00dd6510(const LocalM128* normal, VecArr_00dd6c10* vectors, int first, int second,
+int __cdecl hkVector4_ProcessEntries_00dd6510(const LocalM128* normal, VecArr_00dd6c10* vectors, int first, int second,
                                               PlanePoint* lower, PlanePoint* upper)
 {
     lower->plane0 = lower->plane1 = lower->plane2 = -1;
@@ -257,7 +257,6 @@ __declspec(noinline) int __cdecl hkVector4_ProcessEntries_00dd6510(const LocalM1
 int __cdecl hkVector4q_ProcessEntries_00dd6c10(VecArr_00dd6c10* vectors, int* first, int* second, PlanePoint* q, PlanePoint* p);
 
 extern "C" double __cdecl fabs(double);
-#pragma intrinsic(fabs)
 inline float fabsf(float x)
 {
     return (float)fabs((double)x);

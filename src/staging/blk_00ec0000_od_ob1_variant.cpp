@@ -401,7 +401,7 @@ extern BEC16D0Setting g_kEC16D0PrioritySetting;
 extern int g_iEC16D0DefaultSetting;
 struct BEC16D0Semaphore
 {
-    volatile long m_lCount;
+    long m_lCount;
     void* m_pSemaphore;
 };
 class BEC16D0MoviePlayerThread

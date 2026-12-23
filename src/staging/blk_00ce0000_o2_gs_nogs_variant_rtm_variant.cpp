@@ -718,7 +718,6 @@ extern char DAT_010cb81c[];
 extern char DAT_010c41f8[];
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long);
 extern "C" unsigned __int64 __rdtsc(void);
-extern "C" void _ReadWriteBarrier(void);
 __forceinline void CE0020TimerMark(const char* pTag)
 {
     CE0020Buffer* pBuffer = (CE0020Buffer*)TlsGetValue(DAT_0126835c);
@@ -726,8 +725,7 @@ __forceinline void CE0020TimerMark(const char* pTag)
     if (pEvent < pBuffer->m_pRecordEnd)
     {
         pEvent->m_pTag = pTag;
-        _ReadWriteBarrier();
-        volatile unsigned int uiStamp = (unsigned int)__rdtsc();
+        unsigned int uiStamp = (unsigned int)__rdtsc();
         pEvent->m_uiEventId = uiStamp;
         pBuffer->m_pHead = pEvent + 1;
     }
@@ -805,7 +803,6 @@ public:
 // bhkVelocityConstraintMotor ctor (hkpVelocityConstraintMotor chain):
 // vptr(0), memSizeAndFlags(4), referenceCount(6), motor type(8), min/max force, tau, damping, velocity-clamp bool.
 const void* DAT_010cc0ec[];
-extern "C" void _ReadWriteBarrier();
 class FUN_00cf43b0 {
 public:
     const void** m_vftable;              // 0x00
@@ -1071,7 +1068,7 @@ static __forceinline __m128 reciprocalRootX(__m128 a) {
     return _mm_mul_ps(_mm_mul_ps(_mm_set1_ps(0.5f),r),_mm_sub_ps(_mm_set1_ps(3.0f),_mm_mul_ps(_mm_mul_ps(r,a),r)));
 }
 // src: GUESS 0x00cd9d10 (confidence: low)
-__declspec(noinline) void RotationX::ComputeValues_00cd9d10(const hkVector4& from,const hkVector4& to) throw() {
+void RotationX::ComputeValues_00cd9d10(const hkVector4& from,const hkVector4& to) throw() {
     __m128 dp=from.dot3(to).broadcast();
     __m128 nearOne=_mm_set1_ps(1.0f-1e-5f);
     __m128 nearNegative=_mm_set1_ps(-(1.0f-1e-3f));
@@ -1223,7 +1220,7 @@ template<class T> struct BufferX {
     __forceinline ~BufferX() throw() { *(T**)hkMemoryRouter_getInstance()=data.get(); }
 };
 // src: GUESS 0x00ce2a50 (confidence: low)
-static __declspec(noinline) void hkVector4_ComputeValues_00ce2a50(hkVector4& a,hkVector4& b) throw() {
+static void hkVector4_ComputeValues_00ce2a50(hkVector4& a,hkVector4& b) throw() {
     hkVector4 al; al.getQuad()=a.dot3(a).broadcast();
     hkVector4 bl; bl.getQuad()=b.dot3(b).broadcast();
     hkVector4 packed;

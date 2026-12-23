@@ -275,7 +275,7 @@ struct QuaternionProduct
     __m128 quad;
 };
 // src: COMMUNITY 0x00c66320
-__declspec(noinline) void PoseQuaternion::setMul(const PoseQuaternion& a, const PoseQuaternion& b)
+void PoseQuaternion::setMul(const PoseQuaternion& a, const PoseQuaternion& b)
 {
     unsigned int cookie = __security_cookie;
     PoseVector cross;
@@ -2153,7 +2153,7 @@ struct Shape : RefCountedObject
 {
     const void** volatile methods;
     unsigned short size;
-    volatile unsigned short state;
+    unsigned short state;
     unsigned int unk08, unk0c;
     __m128 dimensions;
     unsigned int material;
@@ -2182,7 +2182,7 @@ struct FUN_00cc9d00 : RefCountedObject
 {
     unsigned int unk00;
     unsigned short size;
-    volatile unsigned short state;
+    unsigned short state;
     unsigned int unk08, unk0c;
     __m128 dimensions;
     unsigned int unk20, unk24, unk28, unk2c, unk30, unk34, unk38, unk3c, unk40, unk44, unk48, unk4c;
@@ -2979,7 +2979,7 @@ struct ExtendedMeshBuilder
     void bhkExtendedMeshShape_Init_00ccc980(ExtendedMeshInput*);
 };
 void* __cdecl NiMalloc(unsigned);
-__declspec(noinline) void IndexArray::Resize(unsigned requested)
+void IndexArray::Resize(unsigned requested)
 {
 
     if (requested == capacity)

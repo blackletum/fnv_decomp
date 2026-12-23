@@ -17,7 +17,7 @@ class FUN_005611c0_t
 static float g_sink2550;
 extern "C" double cb2550_clobber(double x);
 // src: COMMUNITY 0x00cb2550
-static __declspec(noinline) void quaternionFromRotatation(FUN_005611c0_t* quatOut, float* r)
+static void quaternionFromRotatation(FUN_005611c0_t* quatOut, float* r)
 {
     float s = r[0] * r[1];
     s = (float)cb2550_clobber(s);

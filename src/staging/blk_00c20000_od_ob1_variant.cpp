@@ -707,7 +707,7 @@ struct RefObject
 {
     void* vtable;
     long unk04;
-    volatile long refCount;
+    long refCount;
 };
 struct Array
 {
@@ -1154,7 +1154,7 @@ struct TextureObject
 {
     virtual void v0();
     virtual void DeleteThis();
-    volatile long refs;
+    long refs;
     __forceinline void IncRefCount()
     {
         InterlockedIncrement(&refs);
@@ -3512,7 +3512,7 @@ inline void Dead9()
 {
     int a[9];
 }
-extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long volatile*);
+extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long*);
 extern "C" __declspec(dllimport) long __stdcall InterlockedCompareExchange(long volatile*, long, long);
 struct RefPtr
 {
@@ -3954,7 +3954,7 @@ inline void Dead19()
 {
     int a[19];
 }
-extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long volatile*);
+extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long*);
 extern unsigned DAT_01202800;
 extern unsigned char DAT_01202dd8;
 extern float DAT_011ac39c;
@@ -4139,7 +4139,7 @@ void IOManager::LoadQueuedPriority(int aePriority)
 
 extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long volatile*);
 
-extern long __cdecl FinishScriptRunLock(volatile long*);
+extern long __cdecl FinishScriptRunLock(long*);
 
 struct RefObj_c3e1b0
 {
@@ -4922,7 +4922,7 @@ struct AtomicC3
     }
     inline bool Compare(unsigned int desired, unsigned int expected)
     {
-        bool success = InterlockedCompareExchange((long volatile*)this, desired, expected) == expected;
+        bool success = InterlockedCompareExchange((long*)this, desired, expected) == expected;
         return success;
     }
 };
@@ -5095,7 +5095,7 @@ struct RefObj_c3d4
     unsigned int m_uiRefCount;
     void IncRefCount()
     {
-        InterlockedIncrement((long volatile*)&m_uiRefCount);
+        InterlockedIncrement((long*)&m_uiRefCount);
     }
     void DecRefCount()
     {

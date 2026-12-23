@@ -986,7 +986,7 @@ struct ControllerOwner : ControllerPrefix, ParticleController
     const ParticleVectorLocal_00c6f500* bhkCharacterProxy_GethkLinearVelocity() const;
 };
 extern const float DAT_01267bcc;
-__declspec(noinline) void Particle::UpdateMaxVelocity(NiPoint3* direction, float timeStep)
+void Particle::UpdateMaxVelocity(NiPoint3* direction, float timeStep)
 {
     ParticleVectorLocal_00c6f500 proposed;
     proposed.At(0) = direction->x * DAT_01267bcc;
@@ -1001,7 +1001,7 @@ __declspec(noinline) void Particle::UpdateMaxVelocity(NiPoint3* direction, float
     }
 }
 float __cdecl HK2NI(float);
-__declspec(noinline) void __cdecl FUN_00458620(NiPoint3* result, const ParticleVectorLocal_00c6f500* value)
+void __cdecl FUN_00458620(NiPoint3* result, const ParticleVectorLocal_00c6f500* value)
 {
     result->x = HK2NI(float(ScalarValue((_mm_load_ss)(&value->At(0)))));
     result->y = HK2NI(float(ScalarValue((_mm_load_ss)(&value->At(1)))));
@@ -1012,7 +1012,7 @@ __declspec(noinline) void __cdecl FUN_00458620(NiPoint3* result, const ParticleV
 // pdb: bhkCharacterController::characterInteractionCallback | bhkCharacterController.obj | retail, vtable slot, high
 // pdb params: __formal, apOtherProxy, arContact
 // pdb locals: mod, pcc, ip, isizeType, vel, flen, normal, velocity, fdor, toContact, freduce, headOnCheck, fheadOn, curDirection, fspeed, fscale, sideTest
-__declspec(noinline) void __fastcall bhkCharacterListener_characterInteractionCallback_0(ParticleController* self, void*, unsigned int mode, Source* source,
+void __fastcall bhkCharacterListener_characterInteractionCallback_0(ParticleController* self, void*, unsigned int mode, Source* source,
                                                   const ParticleVectorLocal_00c6f500* transform)
 {
     ControllerOwner* owner;

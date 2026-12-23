@@ -84,7 +84,6 @@ struct LocalWheelResults : hkArrayBase<WheelResult> {
  }
  void resize(int size) {
   Allocator& allocator = hkMemoryRouter_getInstance()->heap();
-  _ReadWriteBarrier();
   int capacity = m_iCapacityState & 0x3fffffff;
   if (capacity < size) {
    int grown = capacity * 2;

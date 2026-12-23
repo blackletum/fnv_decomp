@@ -274,7 +274,7 @@ struct Ca39f0RefObject
 {
     virtual ~Ca39f0RefObject();
     virtual void DeleteThis();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     void IncRefCount()
     {
         InterlockedIncrement(&m_uiRefCount);
@@ -388,7 +388,7 @@ class RefObject_ca3b
   public:
     virtual ~RefObject_ca3b();
     virtual void DeleteThis();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     void IncRefCount()
     {
         InterlockedIncrement(&m_uiRefCount);
@@ -778,7 +778,7 @@ class Ca5580Ref
   public:
     virtual ~Ca5580Ref();
     virtual void DeleteThis();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
     void IncRefCount()
     {
         InterlockedIncrement(&m_uiRefCount);
@@ -1129,7 +1129,7 @@ struct F7_Shape
     static void operator delete(void*);
 };
 // src: COMMUNITY 0x00cbd9e0
-static __declspec(noinline) void __cdecl hkHingeConstraintCinfo_ApplyScale(float s, F7_Shape* d)
+static void __cdecl hkHingeConstraintCinfo_ApplyScale(float s, F7_Shape* d)
 {
     __m128 k = _mm_set1_ps(s);
     hkVector4* p = &d->v20;

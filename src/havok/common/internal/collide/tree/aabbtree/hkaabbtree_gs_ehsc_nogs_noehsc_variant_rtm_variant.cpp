@@ -413,8 +413,8 @@ template<class B, class I> struct CurrentTree {
     struct Pool {
         Node* nodes;
         int count, capacity;
-        __declspec(noinline) Node* GetEntryOffset(I i);
-        __declspec(noinline) const Node* GetEntryOffset(I i) const;
+        Node* GetEntryOffset(I i);
+        const Node* GetEntryOffset(I i) const;
         Node* get(I i) { return i != Node::mask ? GetEntryOffset(i) : 0; }
     };
     int m00,m04,m08,m0c;
@@ -558,7 +558,7 @@ extern float DAT_0104da48, DAT_0104e148, DAT_01016248;
 extern "C" {
 void _ReadWriteBarrier();
 }
-__forceinline void copyCount840(int* a,const int* b){_ReadWriteBarrier();*a=*b;}
+__forceinline void copyCount840(int* a,const int* b){*a=*b;}
 struct Source840 {
  unsigned short minimum[3],maximum[3];
  __forceinline void center(Vec4& result) const {
@@ -928,7 +928,6 @@ struct BuildArrayLocalForm
 };
 
 extern "C" void* __cdecl memcpy(void*, const void*, unsigned int);
-#pragma intrinsic(memcpy)
 
 struct BuildWorkItem
 {

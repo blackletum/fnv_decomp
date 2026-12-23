@@ -45,7 +45,7 @@ struct Face {
     int flags;
     int unk48;
     int unk4c;
-    __declspec(noinline) Vertex* ComputePlane();
+    Vertex* ComputePlane();
 };
 extern float DAT_01011d78;
 extern float DAT_01017718;
@@ -64,7 +64,6 @@ Vertex* Face::ComputePlane() {
     LocalM128 scale = _mm_mul_ss(_mm_mul_ss(_mm_set_ss(DAT_01016248),inv), _mm_sub_ss(_mm_set_ss(DAT_01017718), _mm_mul_ss(_mm_mul_ss(len,inv),inv)));
     scale = _mm_andnot_ps(_mm_cmpeq_ss(len,_mm_set_ss(DAT_01011d78)), scale);
     normal = n;
-    _ReadWriteBarrier();
     normal = _mm_mul_ps(n,_mm_shuffle_ps(scale,scale,0));
     float d;
     _mm_store_ss(&d,dot3(normal,first->position));
@@ -193,7 +192,6 @@ LocalM128* Object_ProcessAndReturnValue_00e2ab00(LocalM128* src, LocalM128* out1
     out2[2] = src[7];
 
     LocalM128 d0 = src[9];
-    _ReadWriteBarrier();
     LocalM128 a2 = out1[2];
     LocalM128 a0 = out1[0];
     LocalM128 d1 = src[10];

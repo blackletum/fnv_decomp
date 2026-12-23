@@ -958,11 +958,11 @@ extern "C" const Vec4da0* da0_eax_src(void);  // undefined: return in eax at cal
 
 const Vec4da0* volatile g_da0_pb;
 const Vec4da0* volatile g_da0_pc;
-volatile float g_da0_sink;
+float g_da0_sink;
 
 // @fnv 0x00da0bd0
 // src: GUESS 0x00da0bd0 (confidence: low)
-static __declspec(noinline) float Runtime_ComputeValues_00da0bd0(const Vec4da0* pC, const Vec4da0* pA, const Vec4da0* pB)
+static float Runtime_ComputeValues_00da0bd0(const Vec4da0* pC, const Vec4da0* pA, const Vec4da0* pB)
 {
     __m128 a = _mm_load_ps(&pA->x);
     __m128 b = _mm_load_ps(&pB->x);
@@ -992,7 +992,7 @@ extern "C"
 {
 // @fnv 0x00da82e0
 // src: GUESS 0x00da82e0 (confidence: low)
-    static __declspec(noinline) float Object_ProcessAndReturnValue_00da82e0(const float* weights, const __m128* other, const __m128* value)
+    static float Object_ProcessAndReturnValue_00da82e0(const float* weights, const __m128* other, const __m128* value)
     {
         float sum;
         __m128 difference = _mm_sub_ps(*other, *value);
@@ -1008,7 +1008,7 @@ extern "C"
 extern "C" const __m128* nextValue();
 extern "C" const __m128* nextOther();
 extern "C" const float* nextWeights();
-volatile float dotResult;
+float dotResult;
 void dotCaller()
 {
     dotResult = Object_ProcessAndReturnValue_00da82e0(nextWeights(), nextOther(), nextValue());

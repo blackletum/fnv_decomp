@@ -306,7 +306,7 @@ struct OwnerMap : public FixedStringMap
     MapItem* NiTMapIterator_GetFirstPos();
     void GetNextEntry(MapItem*& pos, NiFixedString& key, NiObjPtr& val);
 };
-__declspec(noinline) void OwnerMap::GetNextEntry(MapItem*& pos, NiFixedString& key, NiObjPtr& val)
+void OwnerMap::GetNextEntry(MapItem*& pos, NiFixedString& key, NiObjPtr& val)
 {
     MapItem* item = pos;
     key = item->m_key;

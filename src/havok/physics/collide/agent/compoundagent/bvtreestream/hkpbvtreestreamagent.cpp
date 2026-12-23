@@ -37,7 +37,7 @@ __declspec(noinline) void hkpBvTreeStreamAgent::getClosestPoints(const hkpCdBody
 void __cdecl hkpBvTreeAgent_staticLinearCast(void*, void*, void*, void*, void*);
 // Forwards all five arguments to FUN_00d30f50.
 // @fnv 0x00d2dd70
-__declspec(noinline) void hkpBvTreeStreamAgent::linearCast(const hkpCdBody& a, const hkpCdBody& b, const ShapeSweepParameters& c, hkpCdPointCollector& d, hkpCdPointCollector* e)
+void hkpBvTreeStreamAgent::linearCast(const hkpCdBody& a, const hkpCdBody& b, const ShapeSweepParameters& c, hkpCdPointCollector& d, hkpCdPointCollector* e)
 {
     hkpBvTreeAgent_staticLinearCast((void*)&a, (void*)&b, (void*)&c, &d, e);
 }

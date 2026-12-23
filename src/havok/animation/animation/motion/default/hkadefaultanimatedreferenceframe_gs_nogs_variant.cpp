@@ -91,7 +91,7 @@ struct FUN_00e41090
 
 
 // src: COMMUNITY 0x00c74ac0
-__declspec(noinline) void hkQuaternion::setMulInverse(const void* q0, const void* q1) throw()
+void hkQuaternion::setMulInverse(const void* q0, const void* q1) throw()
 {
     const __m128 a = *(const __m128*)q0;
     const __m128 b = *(const __m128*)q1;
@@ -193,7 +193,7 @@ static __forceinline __m128 projectAxis(__m128 value, __m128 axis)
     return _mm_mul_ps(_mm_shuffle_ps(sum, sum, 0), axis);
 }
 // src: XBOX_PDB 0x00e41220
-extern "C" __declspec(noinline) void __cdecl hkaDefaultAnimatedReferenceFrame_project(const Config* options, const void* transform, void* previousProjection,
+extern "C" void __cdecl hkaDefaultAnimatedReferenceFrame_project(const Config* options, const void* transform, void* previousProjection,
                                                           const void* projectionOut) throw()
 {
     const hkQsTransform* pose = (const hkQsTransform*)transform;

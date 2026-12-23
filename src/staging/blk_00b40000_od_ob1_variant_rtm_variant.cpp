@@ -1834,7 +1834,7 @@ template <class I> inline void fill_outer(I _First, I _Last, const FUN_00b42980&
 }
 FUN_00b42980* __cdecl RobertdaviesRandom_ProcessEntries_00b43230(const FUN_00b42980*, const FUN_00b42980*, FUN_00b42980*, void*, ValueTag, RangeTag);
 // src: GUESS 0x00b431e0 (confidence: low)
-__declspec(noinline) inline FUN_00b42980* __cdecl Object_ProcessAndReturnValue_00b431e0(const FUN_00b42980* _First, const FUN_00b42980* _Last,
+inline FUN_00b42980* __cdecl Object_ProcessAndReturnValue_00b431e0(const FUN_00b42980* _First, const FUN_00b42980* _Last,
                                                                FUN_00b42980* _Dest, void* _Al)
 {
     return RobertdaviesRandom_ProcessEntries_00b43230(checked_base(_First), checked_base(_Last), _Dest, _Al, value_tag(_First, _Dest), RangeTag());

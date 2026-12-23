@@ -123,7 +123,7 @@ struct S00cbc000_Stats
 // src: HAVOK_LIB 0x00cbc000
 // pdb: printDetailedStatistics | hkMemorySystem.obj | retail, upstream name already matches, high
 // pdb params: what, ostr, u, softLimit
-static __declspec(noinline) void printDetailedStatistics(S00cbc000_Stats* what, unsigned int ostr, int u,
+static void printDetailedStatistics(S00cbc000_Stats* what, unsigned int ostr, int u,
                                               const char* softLimit)
 {
     unsigned int total = S00cbc000_max(what->unk00, what->unk04);
@@ -219,7 +219,7 @@ template <typename T> inline T min2(T x, T y)
 }
 
 // src: HAVOK_LIB 0x00cbc000
-static __declspec(noinline) void printDetailedStatistics(hkOstream* what, const char* ostr, const SixUnsignedValueRecord& u,
+static void printDetailedStatistics(hkOstream* what, const char* ostr, const SixUnsignedValueRecord& u,
                                               unsigned int softLimit)
 {
     unsigned int total = MathUtilities::max2(u.m_uiFirstValue, u.m_pAllocationMap);

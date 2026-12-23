@@ -82,7 +82,7 @@ __forceinline hkSimdReal operator+(hkSimdRealParameter r, hkSimdRealParameter s)
 __forceinline hkSimdReal operator-(hkSimdRealParameter r) { return _mm_sub_ss(DAT_010c7160, r.getQuad()); }
 hkSimdReal __cdecl SubtractScalarFloat(hkSimdRealParameter r, hkSimdRealParameter s);
 hkSimdReal __cdecl Object_ProcessAndReturnValue_00891060(hkSimdRealParameter r, hkSimdRealParameter s);
-__declspec(noinline) hkSimdReal __cdecl AddScalarFloat(hkSimdRealParameter r, hkSimdRealParameter s) { return _mm_add_ss(r.getQuad(),s.getQuad()); }
+hkSimdReal __cdecl AddScalarFloat(hkSimdRealParameter r, hkSimdRealParameter s) { return _mm_add_ss(r.getQuad(),s.getQuad()); }
 // Solver adapter: getSimdAtE(2) supplies zero rather than the vector's third lane.
 class SolverVector4
 {
@@ -2094,7 +2094,7 @@ __forceinline ConstraintStepScalar operator+(ConstraintStepScalarParameter r, Co
 __forceinline ConstraintStepScalar operator-(ConstraintStepScalarParameter r) { return _mm_sub_ss(DAT_010c7160, r.getQuad()); }
 ConstraintStepScalar __cdecl SubtractScalarFloat(ConstraintStepScalarParameter r, ConstraintStepScalarParameter s);
 ConstraintStepScalar __cdecl Object_ProcessAndReturnValue_00891060(ConstraintStepScalarParameter r, ConstraintStepScalarParameter s);
-__declspec(noinline) ConstraintStepScalar __cdecl AddScalarFloat(ConstraintStepScalarParameter r, ConstraintStepScalarParameter s) { return _mm_add_ss(r.getQuad(),s.getQuad()); }
+ConstraintStepScalar __cdecl AddScalarFloat(ConstraintStepScalarParameter r, ConstraintStepScalarParameter s) { return _mm_add_ss(r.getQuad(),s.getQuad()); }
 class ConstraintStepVector
 {
 public:

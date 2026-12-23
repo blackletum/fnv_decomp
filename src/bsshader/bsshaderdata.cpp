@@ -132,12 +132,12 @@ extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long volati
 extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long volatile*);
 inline void NiD3DPixelShader::IncRefCount()
 {
-    InterlockedIncrement(reinterpret_cast<long volatile*>(&m_uiRefCount));
+    InterlockedIncrement(reinterpret_cast<long*>(&m_uiRefCount));
 }
 
 inline void NiD3DPixelShader::DecRefCount()
 {
-    if (InterlockedDecrement(reinterpret_cast<long volatile*>(&m_uiRefCount)) == 0)
+    if (InterlockedDecrement(reinterpret_cast<long*>(&m_uiRefCount)) == 0)
         DeleteThis();
 }
 template <class T> struct ShaderPtr
@@ -193,12 +193,12 @@ void __fastcall PrecipitationShader_LoadPixelShaders(BSShader* shader, void*)
 
 inline void NiD3DVertexShader::IncRefCount()
 {
-    InterlockedIncrement(reinterpret_cast<long volatile*>(&m_uiRefCount));
+    InterlockedIncrement(reinterpret_cast<long*>(&m_uiRefCount));
 }
 
 inline void NiD3DVertexShader::DecRefCount()
 {
-    if (InterlockedDecrement(reinterpret_cast<long volatile*>(&m_uiRefCount)) == 0)
+    if (InterlockedDecrement(reinterpret_cast<long*>(&m_uiRefCount)) == 0)
         DeleteThis();
 }
 extern ShaderPtr<NiD3DVertexShader> DAT_012005d0[4];

@@ -6145,7 +6145,7 @@ void Owner7320::hkDataWorldDict_renameClass(const ClassInfo7320* klass, const ch
 
 // @fnv 0x00dc73e0
 // src: GUESS 0x00dc73e0 (confidence: low)
-static __declspec(noinline) unsigned int Object_ComputeValue_00dc73e0(unsigned int value)
+static unsigned int Object_ComputeValue_00dc73e0(unsigned int value)
 {
     return (value >> 2) + 3;
 }
@@ -9232,7 +9232,6 @@ void hkDataWorldDictTrackerDCA::hkDataWorldDict_ObjectTracker_removeClassContent
             kObjects.pushBack(m_kChildrenByIndex.getValue(iIndex));
         }
         int j;
-        _ReadBarrier();
         for (j = 0; j < kObjects.GetLogicalSize(); j++)
         {
             if (m_pParent == kObjects[j])
@@ -9251,7 +9250,6 @@ void hkDataWorldDictTrackerDCA::hkDataWorldDict_ObjectTracker_removeClassContent
             }
             kObjects[j]->clearMembers();
         }
-        _ReadBarrier();
         for (j = 0; j < kObjects.GetLogicalSize(); j++)
         {
             kObjects[j]->removeReference();

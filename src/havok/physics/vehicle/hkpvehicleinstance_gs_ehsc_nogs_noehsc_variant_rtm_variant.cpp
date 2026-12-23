@@ -96,7 +96,7 @@ class S00e384e0_hkQuaternionE38
   public:
     S00e384e0_hkVector4E38 m_vec;
 
-    __declspec(noinline) void SetAxisAngle(const S00e384e0_hkVector4E38& axis, float angle)
+    void SetAxisAngle(const S00e384e0_hkVector4E38& axis, float angle)
     {
         float fHalf = (float)(angle * 0.5);
         float fSin = (float)sin(fHalf);
@@ -108,7 +108,7 @@ class S00e384e0_hkQuaternionE38
     {
         m_vec.m_vComponents = _mm_xor_ps(DAT_010c4c00, q.m_vec.m_vComponents);
     }
-    __declspec(noinline) void SetProduct(const S00e384e0_hkQuaternionE38& q0, const S00e384e0_hkQuaternionE38& q1)
+    void SetProduct(const S00e384e0_hkQuaternionE38& q0, const S00e384e0_hkQuaternionE38& q1)
     {
         __m128 a = q0.m_vec.m_vComponents;
         __m128 b = q1.m_vec.m_vComponents;

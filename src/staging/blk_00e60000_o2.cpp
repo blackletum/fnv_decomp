@@ -1194,7 +1194,7 @@ struct E65000Entry
 // File-static helper with a compiler-chosen register convention.
 // @fnv 0x00e65000
 // src: HAVOK_LIB 0x00e65000
-static __declspec(noinline) float shiftDopLow(E65000Entry* pkEntries, int iIndex, float fValue)
+static float shiftDopLow(E65000Entry* pkEntries, int iIndex, float fValue)
 {
     float fOld = pkEntries[iIndex].m_fValue;
     pkEntries[iIndex].m_fValue = fValue;
@@ -3249,7 +3249,7 @@ struct CreatedTexture
 {
     virtual void v0();
     virtual void DeleteThis();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
 };
 struct TextureBuilder
 {
@@ -6015,7 +6015,7 @@ struct Node
 };
 
 // src: GAMEBRYO_LIB 0x00e7acb0
-__declspec(noinline) int __cdecl NiDX9SystemDesc_GetBPPFromFormat(int key)
+int __cdecl NiDX9SystemDesc_GetBPPFromFormat(int key)
 {
     switch (key)
     {
@@ -6959,7 +6959,7 @@ extern "C" double DAT_010229b8;
 
 // @fnv 0x00e62ac0
 // src: HAVOK_LIB 0x00e62ac0
-static __declspec(noinline) float rand01_00e62ac0(unsigned seed)
+static float rand01_00e62ac0(unsigned seed)
 {
     int result = 0x3039 - (int)(seed * 0x3e39b193u);
     result &= 0x7fffffff;
@@ -6967,8 +6967,8 @@ static __declspec(noinline) float rand01_00e62ac0(unsigned seed)
     return (float)result * DAT_010229b8;
 }
 
-volatile unsigned g_e62ac0_seed = 12345u;
-volatile float g_e62ac0_sink;
+unsigned g_e62ac0_seed = 12345u;
+float g_e62ac0_sink;
 
 void e62ac0_probe_caller(void)
 {
@@ -7020,7 +7020,7 @@ void FUN_dummycaller()
 }
 
 // @fnv 0x00e64fe0
-static __declspec(noinline) void SwapFloatPair(float* apFloats, int aiIndex, float* apOutSecond, float afFirst,
+static void SwapFloatPair(float* apFloats, int aiIndex, float* apOutSecond, float afFirst,
                                                float afSecond, unsigned __int64 outA)
 {
     *(float*)(unsigned __int64)outA = apFloats[aiIndex * 2];
@@ -7050,7 +7050,7 @@ struct E65020Entry
 
 // @fnv 0x00e65020
 // src: HAVOK_LIB 0x00e65020
-__declspec(noinline) static float shiftDopHigh(E65020Entry* pkEntries, int iIndex, float fValue)
+static float shiftDopHigh(E65020Entry* pkEntries, int iIndex, float fValue)
 {
     float f = pkEntries[iIndex].m_fValue;
     pkEntries[iIndex].m_fValue = fValue;

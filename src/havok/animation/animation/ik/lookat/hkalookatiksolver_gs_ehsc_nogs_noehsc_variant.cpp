@@ -15,7 +15,7 @@ extern float DAT_01011d78;
 // pdb params: sphericalInCartesianOut
 void __cdecl HkalookatiksolverGsEhscNogsNoehsc_UpdateState_00ce0110(float* v)
 {
-    volatile float x = v[0];
+    float x = v[0];
     float y = v[1];
     float z = v[2];
     float a = (float)cos((double)z) * x;

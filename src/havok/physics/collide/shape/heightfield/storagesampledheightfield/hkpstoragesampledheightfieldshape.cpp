@@ -360,14 +360,14 @@ struct HeightFieldSource
 {
     HeightFieldVtable* vtable;
     unsigned short m_usMemSizeAndFlags;
-    volatile short m_sReferenceCount;
-    volatile unsigned int m_ulUserData;
-    volatile unsigned int m_type;
+    short m_sReferenceCount;
+    unsigned int m_ulUserData;
+    unsigned int m_type;
     int m_iXResolution;
     int m_iZResolution;
     float m_fHeightScale;
     unsigned char m_bUseProjectionBasedHeight;
-    volatile unsigned char m_ucHeightFieldType;
+    unsigned char m_ucHeightFieldType;
     unsigned short m_stitchingMode;
     LocalM128 m_kHeightScaleVector;
     LocalM128 m_kInverseScale;
@@ -378,14 +378,14 @@ struct FUN_00d49750
 {
     int* volatile vtable;
     unsigned short m_usMemSizeAndFlags;
-    volatile short m_sReferenceCount;
+    short m_sReferenceCount;
     volatile unsigned int m_ulUserData;
     volatile unsigned int m_type;
     int m_iXResolution;
     int m_iZResolution;
     float m_fHeightScale;
     unsigned char m_bUseProjectionBasedHeight;
-    volatile unsigned char m_ucHeightFieldType;
+    unsigned char m_ucHeightFieldType;
     unsigned short m_stitchingMode;
     LocalM128 m_kHeightScaleVector;
     LocalM128 m_kInverseScale;

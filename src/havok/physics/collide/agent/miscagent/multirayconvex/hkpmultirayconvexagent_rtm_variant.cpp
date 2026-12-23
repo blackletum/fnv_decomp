@@ -137,7 +137,7 @@ void __stdcall hkpMultiRayConvexAgent_getClosestPoints(const hkpCdBody* a, const
 
     union
     {
-        volatile unsigned ticks;
+        unsigned ticks;
         int remaining;
     } counter;
 

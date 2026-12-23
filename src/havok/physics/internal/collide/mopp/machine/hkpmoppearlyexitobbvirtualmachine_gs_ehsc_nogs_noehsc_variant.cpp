@@ -23,7 +23,6 @@ struct S_00e647e0 {
 #include "fnv_asm_helpers.h"   // project x87 helpers (fnv_SinCos, fnv_FloatToInt), kept last so earlier code is unchanged
 
 #include <xmmintrin.h>
-extern "C" void _ReadWriteBarrier();
 
 extern const __m128 DAT_01017d10;
 extern const __m128 DAT_010c44d0;
@@ -105,7 +104,6 @@ void BoundsWorker::ComputeValues_00e645b0(const void* a, PointerArg b, const voi
     this->unk14 = S_00e645b0_Cell(mxv[1], ((S_00e645b0_Input*)this->m_pRayCastInput)->origin_y, ((S_00e645b0_Input*)this->m_pRayCastInput)->invCellSize) + 1;
     this->unk28 = S_00e645b0_Cell(mn[2], ((S_00e645b0_Input*)this->m_pRayCastInput)->origin_z, ((S_00e645b0_Input*)this->m_pRayCastInput)->invCellSize) - 1;
     S_00e645b0_Input* lastInput = (S_00e645b0_Input*)this->m_pRayCastInput;
-    _ReadWriteBarrier();
     this->unk18 = S_00e645b0_Cell(mxv[2], lastInput->origin_z, lastInput->invCellSize) + 1;
 
     this->unk30 = (this->unk20 + this->unk10) >> 1;

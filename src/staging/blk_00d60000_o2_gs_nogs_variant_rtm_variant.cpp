@@ -694,7 +694,7 @@ struct FUN_00d608a0
 int __cdecl hkString_strCmp(int, int);
 struct R
 {
-    volatile char value;
+    char value;
     R(bool b) : value(b)
     {}
 };
@@ -735,7 +735,7 @@ struct Z0
     void UpdateFields_00d73400();
 };
 // src: GUESS 0x00d73400 (confidence: low)
-__declspec(noinline) void Z0::UpdateFields_00d73400()
+void Z0::UpdateFields_00d73400()
 {
     m_iUnk00 = 0;
     m_iUnk04 = 0;
@@ -816,7 +816,7 @@ extern "C" void __cdecl hk1dLinearBilateralConstraintBuildJacobianWithCustomRhs(
 
 // @fnv 0x00d6bf60
 // src: GUESS 0x00d6bf60 (confidence: low)
-static __declspec(noinline) void Object_UpdateFields_00d6bf60(StiffSpringBodyBF60* oa, StiffSpringBodyBF60* ob, StiffSpringAtomBF60* ps,
+static void Object_UpdateFields_00d6bf60(StiffSpringBodyBF60* oa, StiffSpringBodyBF60* ob, StiffSpringAtomBF60* ps,
                                               void* p4, int p5)
 {
     StiffSpringSegmentBF60 v;
@@ -839,14 +839,13 @@ static __declspec(noinline) void Object_UpdateFields_00d6bf60(StiffSpringBodyBF6
     {
         float inv = 1.0f / dist;
         v.dir = d;
-        _ReadWriteBarrier();
         LocalM128 s = _mm_load_ss(&inv);
         v.dir = _mm_mul_ps(d, _mm_shuffle_ps(s, s, 0));
     }
     hk1dLinearBilateralConstraintBuildJacobianWithCustomRhs(&v, p4, p5, ps->value - scale);
 }
 
-__declspec(noinline) void InvokeStiffSpringBF60(StiffSpringBodyBF60* a, StiffSpringBodyBF60* b, StiffSpringAtomBF60* s,
+void InvokeStiffSpringBF60(StiffSpringBodyBF60* a, StiffSpringBodyBF60* b, StiffSpringAtomBF60* s,
                                                 void* p4, int p5)
 {
     Object_UpdateFields_00d6bf60(a, b, s, p4, p5);
@@ -920,7 +919,7 @@ static LocalM128 cross4(LocalM128 a, LocalM128 b)
 
 // @fnv 0x00d6c080
 // src: GUESS 0x00d6c080 (confidence: low)
-static __declspec(noinline) void Object_UpdateFields_00d6c080(Obj4* firstObject, F4* second, F4* first, Obj4* secondObject,
+static void Object_UpdateFields_00d6c080(Obj4* firstObject, F4* second, F4* first, Obj4* secondObject,
                                               float divisor, float multiplier, F4* out)
 {
     float scale = (1.0f / divisor) * multiplier;

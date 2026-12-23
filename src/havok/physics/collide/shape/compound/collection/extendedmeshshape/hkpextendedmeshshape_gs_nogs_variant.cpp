@@ -687,7 +687,7 @@ struct S00d55950_MeshChild
     virtual void getAabb(const S00d55950_MeshTransform& transform, float tolerance, S00d55950_hkAabb& out);
 };
 // src: XBOX_PDB 0x00d558b0
-static __declspec(noinline) void calcAabbExtents_00d558b0(const S_00d56880_Elem* part, S00d55950_hkAabb* out)
+static void calcAabbExtents_00d558b0(const S_00d56880_Elem* part, S00d55950_hkAabb* out)
 {
     out->m_kMinimumCorner = _mm_load_ps1(&DAT_0104da48);
     out->m_kMaximumCorner = _mm_xor_ps(out->m_kMinimumCorner, DAT_010c44d0);

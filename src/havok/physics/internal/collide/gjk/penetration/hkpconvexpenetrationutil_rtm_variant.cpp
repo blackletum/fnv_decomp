@@ -178,7 +178,6 @@ struct S00dfa940_Solver
     int ComputeValues_00df9c90(S00dfa940_Simplex* o, int idx, S00dfa940_Entry* e, int* out);
     void ProcessEntries_00df9d90(S00dfa940_Simplex* o, int idx, int a1);
 };
-extern "C" void _ReadWriteBarrier(void);
 extern "C" unsigned __int64 __rdtsc(void);
 #include <windows.h>
 extern DWORD DAT_0126835c;
@@ -189,7 +188,7 @@ struct S_00dfaac0_TimerCommand
     unsigned int m_uiEndTicks;
     void setTime()
     {
-        volatile unsigned int t = (unsigned int)__rdtsc();
+        unsigned int t = (unsigned int)__rdtsc();
         m_uiStartTicks = t;
     }
 };
@@ -213,7 +212,6 @@ struct S_00dfaac0_MonitorStream
         {
             S_00dfaac0_TimerCommand* h = (S_00dfaac0_TimerCommand*)m_kRayEnd;
             h->m_pCommandName = name;
-            _ReadWriteBarrier();
             h->setTime();
             m_kRayEnd = (char*)(h + 1);
         }

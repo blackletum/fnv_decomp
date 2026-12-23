@@ -18,7 +18,6 @@ extern "C" LocalM128 _mm_sqrt_ss(LocalM128 a);
 extern "C" LocalM128 _mm_shuffle_ps(LocalM128 a, LocalM128 b, unsigned int imm);
 extern "C" void _mm_store_ss(float* p, LocalM128 a);
 extern "C" void _ReadWriteBarrier();
-#pragma intrinsic(_ReadWriteBarrier)
 
 #include "../../../../../../../include/hkArray.h"
 #include "../../../../../../../include/hkBaseObject.h"

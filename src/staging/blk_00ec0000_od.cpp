@@ -870,7 +870,7 @@ extern int g_iEC16D0DefaultSetting;
 
 struct BEC16D0Semaphore
 {
-    volatile long m_lCount;
+    long m_lCount;
     void* m_pSemaphore;
 };
 

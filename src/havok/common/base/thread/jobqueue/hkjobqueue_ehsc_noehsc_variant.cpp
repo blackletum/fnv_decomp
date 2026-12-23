@@ -940,7 +940,7 @@ struct FUN_00d05490 : D05490Base
     int m_i54;
     SubObj m_sub;
     int m_i70;
-    volatile unsigned char m_b74;
+    unsigned char m_b74;
     unsigned char m_b75;
     unsigned char m_b76;
     unsigned char m_b77;

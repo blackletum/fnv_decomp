@@ -968,7 +968,7 @@ struct HkMotionParams
 
 struct HkMapperParams
 {
-    __declspec(noinline) HkMapperParams(const HkMapperParams& other) throw()
+    HkMapperParams(const HkMapperParams& other) throw()
         : m_pSkeletonA(other.m_pSkeletonA), m_pSkeletonB(other.m_pSkeletonB), m_kBoneNameCompareFunction(other.m_kBoneNameCompareFunction),
           m_fFirstMappingTolerance(other.m_fFirstMappingTolerance),
           m_fSecondMappingTolerance(other.m_fSecondMappingTolerance), m_bFirstMappingOption(other.m_bFirstMappingOption),
@@ -979,7 +979,7 @@ struct HkMapperParams
         m_kFirstUserMappingList = other.m_kFirstUserMappingList;
         m_kSecondUserMappingList = other.m_kSecondUserMappingList;
     }
-    __declspec(noinline) ~HkMapperParams() throw()
+    ~HkMapperParams() throw()
     {}
     const HkSkeleton* m_pSkeletonA;
     const HkSkeleton* m_pSkeletonB;
@@ -2013,7 +2013,7 @@ __forceinline float HkVec::length3() const
 }
 
 // src: COMMUNITY 0x00c66320
-__declspec(noinline) void HkQuat::setMul(const HkQuat& a, const HkQuat& b) throw()
+void HkQuat::setMul(const HkQuat& a, const HkQuat& b) throw()
 {
     LocalM128 av = a.v.m, bv = b.v.m;
     LocalM128 ax = _mm_shuffle_ps(av, av, 0), ay = _mm_shuffle_ps(av, av, 0x55);

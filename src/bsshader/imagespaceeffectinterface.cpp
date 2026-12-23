@@ -15,7 +15,7 @@ void __cdecl PipboyFree(void* pvMem);
 // The original inlines the atomic release and the virtual DeleteThis call.
 inline void NiTexture::DecRefCount()
 {
-    if (InterlockedDecrement(reinterpret_cast<long volatile*>(&m_uiRefCount)) == 0)
+    if (InterlockedDecrement(reinterpret_cast<long*>(&m_uiRefCount)) == 0)
         DeleteThis();
 }
 
@@ -152,7 +152,7 @@ template <class T> struct PipboyArray
 
     void FUN_00a90180(unsigned int uiSize);
 
-    __declspec(noinline) void FUN_00ba3aa0(unsigned int uiIndex, T const& kElem)
+    void FUN_00ba3aa0(unsigned int uiIndex, T const& kElem)
     {
         if (uiIndex >= m_usSize)
         {

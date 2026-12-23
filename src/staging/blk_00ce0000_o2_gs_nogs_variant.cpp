@@ -962,7 +962,6 @@ extern char DAT_010cb81c[];
 extern char DAT_010c41f8[];
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long);
 extern "C" unsigned __int64 __rdtsc(void);
-extern "C" void _ReadWriteBarrier(void);
 __forceinline void CE0020TimerMark(const char* pTag)
 {
     CE0020Buffer* pBuffer = (CE0020Buffer*)TlsGetValue(DAT_0126835c);
@@ -970,8 +969,7 @@ __forceinline void CE0020TimerMark(const char* pTag)
     if (pEvent < pBuffer->m_pRecordEnd)
     {
         pEvent->m_pTag = pTag;
-        _ReadWriteBarrier();
-        volatile unsigned int uiStamp = (unsigned int)__rdtsc();
+        unsigned int uiStamp = (unsigned int)__rdtsc();
         pEvent->m_uiEventId = uiStamp;
         pBuffer->m_pHead = pEvent + 1;
     }
@@ -1055,7 +1053,6 @@ class SerializableCF42
 // bhkVelocityConstraintMotor ctor (hkpVelocityConstraintMotor chain):
 // vptr(0), memSizeAndFlags(4), referenceCount(6), motor type(8), min/max force, tau, damping, velocity-clamp bool.
 const void* DAT_010cc0ec[];
-extern "C" void _ReadWriteBarrier();
 class FUN_00cf43b0
 {
   public:
@@ -1190,7 +1187,7 @@ __forceinline void hkVector4::setSqrtInverse4(const hkVector4& v)
 
 // @fnv 0x00ce2a50
 // src: GUESS 0x00ce2a50 (confidence: low)
-static __declspec(noinline) void hkVector4_ComputeValues_00ce2a50(hkVector4* a, hkVector4* b)
+static void hkVector4_ComputeValues_00ce2a50(hkVector4* a, hkVector4* b)
 {
     hkVector4 len2;
     SimdReal la = a->lengthSquared3SimdCall();
@@ -1301,7 +1298,7 @@ extern "C" __m128* cf8b60_quat(void);
 // src: XBOX_RETAIL_PDB 0x00cf8b60
 // pdb: setRotationAroundCentreOfMass | hkpSimulation.obj | retail, object-file gap fill, high
 // pdb params: rb, newRotation
-static __declspec(noinline) void setRotationAroundCentreOfMass(TransformOwner* rb, __m128* newRotation)
+static void setRotationAroundCentreOfMass(TransformOwner* rb, __m128* newRotation)
 {
     SubMatrix* m = &rb->m_matrix;
     m->hkRotation_set((const float*)newRotation);

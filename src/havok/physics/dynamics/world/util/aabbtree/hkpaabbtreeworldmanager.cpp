@@ -2222,7 +2222,7 @@ static __forceinline void mark12(hkMonitorStream* buf, char* name, volatile unsi
 // pdb locals: collidables
 void __thiscall EntListSelf::hkpAabbTreeWorldManager_fullBuild(void* jobQueue, void* jobThreadPool)
 {
-    volatile unsigned int stamp;
+    unsigned int stamp;
     hkMonitorStream* (__stdcall *getBuf)(int) = (hkMonitorStream* (__stdcall *)(int))DAT_00fdf044;
     hkArrayBase<int*> arr;
 
@@ -2251,7 +2251,7 @@ void __thiscall EntListSelf::hkpAabbTreeWorldManager_fullBuild(void* jobQueue, v
         m_0c->UpdateState_00d9bed0();
         mark12(getBuf(DAT_0126835c), &DAT_010cd140, &stamp);
         ((D09020Cls*)this)->hkpAabbTreeWorldManager_buildInactiveTree((int*)&arr, jobQueue, jobThreadPool);
-        mark12(getBuf(DAT_0126835c), &DAT_01076f38, (volatile unsigned int*)&jobThreadPool);
+        mark12(getBuf(DAT_0126835c), &DAT_01076f38, (unsigned int*)&jobThreadPool);
     }
 
     ((TreeCleanMarker*)this)->hkpAabbTreeWorldManager_setTreeIsClean();

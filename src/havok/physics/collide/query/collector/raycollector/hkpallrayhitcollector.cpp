@@ -28,7 +28,7 @@ void FUN_00c855f0_cls::hknpAllHitsCollector_sortHits()
 {
     union
     {
-        volatile unsigned char b;
+        unsigned char b;
         int i;
     } flag;
     flag.b = 0;

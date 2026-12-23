@@ -82,7 +82,7 @@ static __forceinline __m128 transform(const hkVector4& a, const hkVector4& b, co
                       _mm_mul_ps(_mm_shuffle_ps(v, v, 0xaa), d.m_vComponents));
 }
 // src: GUESS 0x00df5d20 (confidence: low)
-__declspec(noinline) void __cdecl Object_ProcessAndReturnValue_00df5d20(ContactConstraint* c, hkVector4* impulse, void* bodyA, void* bodyB)
+void __cdecl Object_ProcessAndReturnValue_00df5d20(ContactConstraint* c, hkVector4* impulse, void* bodyA, void* bodyB)
 {
     ContactBody* a = static_cast<ContactBody*>(bodyA);
     ContactBody* b = static_cast<ContactBody*>(bodyB);

@@ -15,7 +15,7 @@ struct S00dcc240_Stream
     virtual void Mark(int n);
     virtual void Restore();
 };
-static __declspec(noinline) void SkipWhitespace(S00dcc240_Stream* stream)
+static void SkipWhitespace(S00dcc240_Stream* stream)
 {
     int storage[16];
     char* buffer = (char*)storage;
@@ -50,7 +50,7 @@ static __declspec(noinline) void SkipWhitespace(S00dcc240_Stream* stream)
 // pdb: readInteger64 | hkIStream.obj | retail, upstream name already matches, high
 // pdb params: reader, negOut
 // pdb locals: storage
-static __declspec(noinline) unsigned __int64 readInteger64(S00dcc240_Stream* stream, bool* negative)
+static unsigned __int64 readInteger64(S00dcc240_Stream* stream, bool* negative)
 {
     int storage[64];
 

@@ -1014,7 +1014,7 @@ struct Cache
 
     unsigned int size;
 
-    __declspec(noinline) bool FUN_00e92760(void*, Ref<Resource>*);
+    bool FUN_00e92760(void*, Ref<Resource>*);
 
     void InsertOrAssign(void*, Ref<Resource>);
 };

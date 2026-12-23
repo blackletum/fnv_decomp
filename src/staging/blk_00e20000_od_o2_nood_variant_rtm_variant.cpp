@@ -45,7 +45,7 @@ struct Face {
     int flags;
     int unk48;
     int unk4c;
-    __declspec(noinline) Vertex* ComputePlane();
+    Vertex* ComputePlane();
 };
 extern float DAT_01011d78;
 extern float DAT_01017718;
@@ -64,7 +64,6 @@ Vertex* Face::ComputePlane() {
     LocalM128 scale = _mm_mul_ss(_mm_mul_ss(_mm_set_ss(DAT_01016248),inv), _mm_sub_ss(_mm_set_ss(DAT_01017718), _mm_mul_ss(_mm_mul_ss(len,inv),inv)));
     scale = _mm_andnot_ps(_mm_cmpeq_ss(len,_mm_set_ss(DAT_01011d78)), scale);
     normal = n;
-    _ReadWriteBarrier();
     normal = _mm_mul_ps(n,_mm_shuffle_ps(scale,scale,0));
     float d;
     _mm_store_ss(&d,dot3(normal,first->position));
@@ -612,7 +611,7 @@ static __forceinline void S2db70_calculatePerpendicularVector(const S2db70_Vecto
 }
 
 // src: GUESS 0x00e2da40 (confidence: low)
-static __declspec(noinline) void hkTransform_UpdateFields_00e2da40(const S2db70_Shape* shapeA, const S2db70_Shape* shapeB, const S2db70_Transform& aTb, const S2db70_Vector4& dir, S2db70_Sample& sample)
+static void hkTransform_UpdateFields_00e2da40(const S2db70_Shape* shapeA, const S2db70_Shape* shapeB, const S2db70_Transform& aTb, const S2db70_Vector4& dir, S2db70_Sample& sample)
 {
     S2db70_Vector4 negDir; negDir.setNeg4(dir);
     S2db70_Vector4 dirInB;

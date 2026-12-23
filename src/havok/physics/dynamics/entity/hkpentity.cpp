@@ -523,7 +523,7 @@ hkpKeyframedRigidMotion* __fastcall finishKeyframedMotion(hkpKeyframedRigidMotio
     *reinterpret_cast<int* volatile*>(self) = &DAT_010c59f4;
     if (enabled != 0)
     {
-        *reinterpret_cast<volatile float*>(&enabled) = 1.0f;
+        *reinterpret_cast<float*>(&enabled) = 1.0f;
         self->m_gravityFactor.m_value = static_cast<short>(enabled >> 16);
     }
     *reinterpret_cast<int* volatile*>(self) = &DAT_010c6bec;
@@ -809,7 +809,7 @@ void S00c92a80_cls::hkpWorld_findInitialContactPoints(int entities, int numEntit
 
 // @fnv 0x00c9bfd0
 // src: HAVOK_LIB 0x00c9bfd0
-static __declspec(noinline) unsigned char* hkEntity_isActive(hkpEntity* self, unsigned char* out)
+static unsigned char* hkEntity_isActive(hkpEntity* self, unsigned char* out)
 {
     hkpSimulationIsland* p = self->m_simulationIsland;
     if (!p)

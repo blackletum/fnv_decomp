@@ -51,7 +51,7 @@ struct PlaneArray
 // pdb: _addBoundingPlanes | hkpConvexRadiusBuilder.obj | retail, object-file gap fill, high
 // pdb params: s, extraRadius, planes
 // pdb locals: aabb
-static __declspec(noinline) void _addBoundingPlanes(Shape* s, PlaneArray* planes, float radius)
+static void _addBoundingPlanes(Shape* s, PlaneArray* planes, float radius)
 {
     // getBounds fills uninitialized output storage; do not invoke hkAabb::hkAabb().
     __m128 boundsStorage[sizeof(hkAabb) / sizeof(__m128)];

@@ -260,8 +260,8 @@ NiScreenTexture* __cdecl NiScreenTexture_CreateObject()
         ::new (p) NiObject;
         *reinterpret_cast<void* volatile*>(p) = (void*)&DAT_010a048c;
         *(RendererDataRecord* volatile*)&p->m_kScreenRects = 0;
-        *(volatile unsigned int*)&p->m_uiElementCount = 0;
-        *(volatile unsigned int*)&p->m_uiAllocatedCapacity = 0;
+        *(unsigned int*)&p->m_uiElementCount = 0;
+        *(unsigned int*)&p->m_uiAllocatedCapacity = 0;
         *(NiTexturingProperty* volatile*)&p->m_spTexProp = 0;
         *(void* volatile*)&p->m_pkBuffData = 0;
         p->m_usDirtyFlags = 0;
@@ -395,7 +395,7 @@ bool NiScreenTexture::IsEqual(NiObject* pkObject) const
     return reinterpret_cast<CompareProperty>((*reinterpret_cast<void***>(pSelfProp))[23])(pSelfProp, pOtherProp);
 }
 
-__declspec(noinline) bool NiColorA::operator!=(const NiColorA& other) const
+bool NiColorA::operator!=(const NiColorA& other) const
 {
     return !(r == other.r && g == other.g && b == other.b && a == other.a);
 }

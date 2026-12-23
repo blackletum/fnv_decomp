@@ -3770,7 +3770,7 @@ struct Node
     Item* m_item;
 };
 // src: GAMEBRYO_LIB 0x00e7acb0
-__declspec(noinline) int __cdecl NiDX9SystemDesc_GetBPPFromFormat(int key)
+int __cdecl NiDX9SystemDesc_GetBPPFromFormat(int key)
 {
     switch (key)
     {
@@ -4221,7 +4221,7 @@ void e62ac0_probe_caller(void);
 //   ret
 extern int g_cn;
 extern int g_c2;
-extern float __declspec(noinline) helper()
+extern float helper()
 {
     g_cn = (g_cn * 3) << (g_c2 & 31);
     return 1.0f;

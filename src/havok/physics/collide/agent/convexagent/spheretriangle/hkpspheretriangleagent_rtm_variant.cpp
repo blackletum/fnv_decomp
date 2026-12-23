@@ -408,7 +408,6 @@ public:
     void hkpSphereTriangleAgent_getClosestPoints(S00d3d6b0_BodyHolderB* bodyA, S00d3d6b0_BodyHolderB* bodyB, S00d3d6b0_Input* input, S00d3d6b0_Sink* collector);
 };
 extern "C" void* __cdecl memcpy(void* dst, const void* src, unsigned int size);
-#pragma intrinsic(memcpy)
 
 static __forceinline void copyVector(PacketCallLocal_00d3dd90& out, const PacketCallLocal_00d3dd90& in) {
     memcpy(&out, &in, sizeof(out));
@@ -657,7 +656,6 @@ void TargetAgent_Cand::hkpSphereTriangleAgent_processCollision(const CdBody* bod
     if (cur < (MonitorRecord*)stream->m_capacityMinus16.m_storage) {
         cur->name = DAT_010cf0d4;
         unsigned int ticks;
-        _ReadWriteBarrier();
         __asm {
             rdtsc
             mov dword ptr[ticks], eax
@@ -709,7 +707,6 @@ void TargetAgent_Cand::hkpSphereTriangleAgent_processCollision(const CdBody* bod
     if (curEnd < (MonitorRecord*)streamEnd->m_capacityMinus16.m_storage) {
         curEnd->name = DAT_010c41f8;
         unsigned int ticks;
-        _ReadWriteBarrier();
         __asm {
             rdtsc
             mov dword ptr[ticks], eax

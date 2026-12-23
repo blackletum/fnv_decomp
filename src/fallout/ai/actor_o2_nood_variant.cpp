@@ -2892,7 +2892,7 @@ extern const LocalM128 DAT_010c71b0;
 struct RefTarget {
     virtual void unused();
     virtual void destroy();
-    volatile long refs;
+    long refs;
 };
 struct RefSlot {
     RefTarget* object;
@@ -3202,7 +3202,7 @@ void InversePositionVector::hkVector4_setTransformedInversePos_00c7f840(const Ve
 }
 
 // src: COMMUNITY 0x00c66320
-inline __declspec(noinline) void ActorQuaternionLocal_00ce3a00::setMul(const ActorQuaternionLocal_00ce3a00& q0, const ActorQuaternionLocal_00ce3a00& q1) {
+inline void ActorQuaternionLocal_00ce3a00::setMul(const ActorQuaternionLocal_00ce3a00& q0, const ActorQuaternionLocal_00ce3a00& q1) {
     ActorVectorLocal_00ce3a00 vec;
     vec.setCross(q0.getImag(), q1.getImag());
     vec.addMul4(q0.m_vec.getSimdAt(3), q1.getImag());
@@ -3368,7 +3368,7 @@ __forceinline void hkMonitorStream::TimerCommand::setTime() {
 }
 
 // src: GUESS 0x00ce2a50 (confidence: low)
-static __declspec(noinline) void hkVector4_ComputeValues_00ce2a50(ActorVectorLocal_00ce3a00& a, ActorVectorLocal_00ce3a00& b) {
+static void hkVector4_ComputeValues_00ce2a50(ActorVectorLocal_00ce3a00& a, ActorVectorLocal_00ce3a00& b) {
     ActorVectorLocal_00ce3a00 aLen; aLen.SetAllComponents(a.lengthSquared3());
     ActorVectorLocal_00ce3a00 bLen; bLen.SetAllComponents(b.lengthSquared3());
     ActorVectorLocal_00ce3a00 lens; lens.setXYZW(aLen, bLen);

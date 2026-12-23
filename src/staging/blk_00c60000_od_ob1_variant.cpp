@@ -2605,7 +2605,7 @@ struct RefC62
 {
     virtual void v00();
     virtual void v04();
-    volatile long m_04;
+    long m_04;
     void Inc()
     {
         InterlockedIncrement(&m_04);

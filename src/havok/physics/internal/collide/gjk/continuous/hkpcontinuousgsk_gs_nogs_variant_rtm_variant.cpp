@@ -1105,7 +1105,7 @@ static __forceinline hkReal hk4dGskCalcPointVelocity(const hkMotionState* msA, c
 }
 
 // src: GUESS 0x00db49b0 (confidence: low)
-static __declspec(noinline) hkReal HkpcontinuousgskGsEhscNogsNoehsc_ComputeValues_00db49b0(const hkMotionState* msA, const hkMotionState* msB,
+static hkReal HkpcontinuousgskGsEhscNogsNoehsc_ComputeValues_00db49b0(const hkMotionState* msA, const hkMotionState* msB,
                                                 const hkVector4& separatingPoint, const hkVector4& separatingNormal,
                                                 const hkVector4& linearTimInfo, const hkVector4* deltaAngles, hkTime t)
 {
@@ -1369,7 +1369,7 @@ static __forceinline void UpdateConvexShapePairCache(const AgentSubtypeMarker& i
 // pdb: hk4dGskCollideCalcToi | hkpContinuousGsk.obj | retail, upstream name already matches, high
 // pdb params: in3, allowedPenetrationDepth, minSeparation, toiSeparation, gskCache, separatingNormal, out
 // pdb locals: collPInput, tol, assertBuf, ostr, gsk, collidePointsOut, tA, tB
-__declspec(noinline) void __cdecl hk4dGskCollideCalcToi(const AgentSubtypeMarker& in3, const hkReal allowedPenetrationDepth,
+void __cdecl hk4dGskCollideCalcToi(const AgentSubtypeMarker& in3, const hkReal allowedPenetrationDepth,
                                                const hkReal minSeparation, const hkReal toiSeparation,
                                                ConvexFeaturePairCache& gskCache, hkVector4& separatingNormal,
                                                WorldOperationEntry& out)

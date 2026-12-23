@@ -111,7 +111,7 @@ template <class T> class MyList
         unsigned int count;
         NiTListItem<T>* NiGeometry_AddProperty();
     } allocator;
-    __declspec(noinline) void FUN_00a5a310(const T& value)
+    void FUN_00a5a310(const T& value)
     {
         NiTListItem<T>* node = allocator.NiGeometry_AddProperty();
         node->m_element = value;
@@ -140,7 +140,7 @@ class B5Owner
 {
   public:
     void ShadowSceneNode_RemoveLight(unsigned int key);
-    __declspec(noinline) void AddBound(const NiPointer<B5Item>& ptr);
+    void AddBound(const NiPointer<B5Item>& ptr);
     int unk000;
     int unk004;
     int unk008;

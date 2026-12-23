@@ -275,7 +275,7 @@ __declspec(noinline) void __cdecl GetClosestLinePoints(const S00d22760_Vec& A, c
     distSquared = result.m_fValue;
 }
 // src: XBOX_PDB 0x00d224c0
-__declspec(noinline) void __cdecl hkpCapsuleShape_closestPointLineSeg(const S00d22760_Vec& A, const S00d22760_Vec& B, const S00d22760_Vec& B2, S00d22760_Vec& pt)
+void __cdecl hkpCapsuleShape_closestPointLineSeg(const S00d22760_Vec& A, const S00d22760_Vec& B, const S00d22760_Vec& B2, S00d22760_Vec& pt)
 {
     S00d22760_Vec d12;
     d12.setSub4(B, A);
@@ -300,7 +300,7 @@ public:
     enum { HIT_CAP0 = 0, HIT_CAP1 = 1, HIT_BODY = 2 };
     __forceinline const S00d22760_Vec* GetIndexedVertices() const { return &m_kVertexA; }
     __forceinline const S00d22760_Vec& getVertex(int i) const { return GetIndexedVertices()[i]; }
-    __declspec(noinline) S00d22760_Bool hkpCapsuleShape_castRayImpl(const S00d22760_Input& input, S00d22760_Output& results) const;
+    S00d22760_Bool hkpCapsuleShape_castRayImpl(const S00d22760_Input& input, S00d22760_Output& results) const;
     int unk14;
     int unk18;
     int unk1c;

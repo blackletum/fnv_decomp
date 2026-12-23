@@ -4141,7 +4141,7 @@ struct FUN_00aea770 : ListenerBase
 {
     IDSBufStub* listener;
 // @fnv 0x00aea770
-    virtual __declspec(noinline) ~FUN_00aea770()
+    virtual ~FUN_00aea770()
     {
         if (listener)
         {

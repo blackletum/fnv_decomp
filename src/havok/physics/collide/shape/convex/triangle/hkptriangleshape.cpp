@@ -83,7 +83,7 @@ int hkpTriangleShape::GetNumCollisionSpheres() const
 // edge is a triangle edge index (0, 1, or 2).
 // @fnv 0x00d1fef0
 // src: HAVOK_LIB 0x00d1fef0
-static __declspec(noinline) int __cdecl getSingleEdgeBitcode(unsigned short weldingInfo, int edge)
+static int __cdecl getSingleEdgeBitcode(unsigned short weldingInfo, int edge)
 {
     char shift = edge * 5;
     return (weldingInfo >> shift) & 31;
@@ -127,7 +127,7 @@ extern const float DAT_01016248;
 // Computes the normalized cross product of two edge vectors and writes the result to out.
 // @fnv 0x00d1ff80
 // src: GUESS 0x00d1ff80 (confidence: medium)
-static __declspec(noinline) void Object_ComputeNormalizedCrossProduct(const LocalM128* apVertexA, const LocalM128* apVertexB, const LocalM128* apVertexC, LocalM128* apNormal)
+static void Object_ComputeNormalizedCrossProduct(const LocalM128* apVertexA, const LocalM128* apVertexB, const LocalM128* apVertexC, LocalM128* apNormal)
 {
     LocalM128 vb = *apVertexB;
     LocalM128 va = *apVertexA;
@@ -933,7 +933,7 @@ public:
 
 // @fnv 0x00d201a0
 // src: GUESS 0x00d201a0 (confidence: low)
-static __declspec(noinline) void Object_UpdateFields_00d201a0(const LaneVector& first,const LaneVector& second,const LaneVector* rows,const LaneVector& weight,LaneVector& output)
+static void Object_UpdateFields_00d201a0(const LaneVector& first,const LaneVector& second,const LaneVector* rows,const LaneVector& weight,LaneVector& output)
 {
     LaneVector left[3];
     LaneVector right[3];

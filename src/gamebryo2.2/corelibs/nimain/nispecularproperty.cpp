@@ -61,9 +61,9 @@ void __fastcall NiSpecularProperty_GetViewerStrings(NiSpecularProperty* property
 
     unsigned char ucSpecFlag = (unsigned char)property->m_uFlags;
     ucSpecFlag &= 1;
-    *(volatile unsigned char*)&item = ucSpecFlag;
-    unsigned int result = NiGetViewerString("m_bSpec", *(volatile unsigned int*)&item);
-    *(volatile unsigned int*)&item = result;
+    *(unsigned char*)&item = ucSpecFlag;
+    unsigned int result = NiGetViewerString("m_bSpec", *(unsigned int*)&item);
+    *(unsigned int*)&item = result;
 
     count = list->m_0a;
     if (count >= list->m_08)

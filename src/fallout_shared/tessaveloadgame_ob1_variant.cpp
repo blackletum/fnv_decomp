@@ -126,14 +126,14 @@ struct C006c6fe0
             if (cur == tail)
             {
                 expected = 0;
-                result = InterlockedCompareExchange((long volatile*)&ops->tail, (long)node, expected);
+                result = InterlockedCompareExchange((long*)&ops->tail, (long)node, expected);
                 if (result != 0)
                     continue;
                 continue;
             }
             current = (long)cur;
             compare = (long)tail;
-            outcome = InterlockedCompareExchange((long volatile*)&cur->next, current, compare);
+            outcome = InterlockedCompareExchange((long*)&cur->next, current, compare);
             ok = outcome == current;
             if (!ok)
                 continue;

@@ -1902,7 +1902,7 @@ struct World_c6b
 {
     virtual void v00();
     virtual void DeleteThis();
-    volatile long m_lRefCount;
+    long m_lRefCount;
     HkWorld_c6b* m_pkWorld;
     void Lock();
     void Unlock();

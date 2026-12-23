@@ -2366,7 +2366,7 @@ extern const LocalM128 DAT_010c71b0;
 struct RefTarget {
     virtual void unused();
     virtual void destroy();
-    volatile long refs;
+    long refs;
 };
 struct RefSlot {
     RefTarget* object;
@@ -2683,7 +2683,7 @@ __forceinline hkQuaternion::hkQuaternion() {}
 __forceinline const hkVector4& hkQuaternion::getImag() const { return *(const hkVector4*)this; }
 __forceinline void hkQuaternion::operator=(const hkQuaternion& q) { *(hkVector4*)this = *(const hkVector4*)&q; }
 // src: COMMUNITY 0x00c66320
-inline __declspec(noinline) void hkQuaternion::setMul(const hkQuaternion& q0, const hkQuaternion& q1) {
+inline void hkQuaternion::setMul(const hkQuaternion& q0, const hkQuaternion& q1) {
     hkVector4 vec;
     vec.setCross(q0.getImag(), q1.getImag());
     vec.addMul4(q0.getImag().getSimdAt(3), q1.getImag());
@@ -2812,7 +2812,7 @@ __forceinline void hkMonitorStream::TimerCommand::setTime() {
     m_time0 = ticks;
 }
 // src: GUESS 0x00ce2a50 (confidence: low)
-static __declspec(noinline) void hkVector4_ComputeValues_00ce2a50(hkVector4& a, hkVector4& b) {
+static void hkVector4_ComputeValues_00ce2a50(hkVector4& a, hkVector4& b) {
     hkVector4 aLen; aLen.SetAllComponents(a.lengthSquared3());
     hkVector4 bLen; bLen.SetAllComponents(b.lengthSquared3());
     hkVector4 lens; lens.setXYZW(aLen, bLen);
@@ -3362,7 +3362,7 @@ extern "C++" float DAT_01267c20;
 extern "C" float DAT_01267c20;
 #endif
 // src: COMMUNITY 0x00c74dd0
-__declspec(noinline) PoseTransform* NI2HK_00c74dd0(void* ptr,NiTransform* source) {
+PoseTransform* NI2HK_00c74dd0(void* ptr,NiTransform* source) {
  PoseTransform* output=static_cast<PoseTransform*>(ptr);
  MatrixQuaternion matrixQ; matrixQ.FUN_00a6df40((const MatrixNine*)&source->m_Rotate);
  Quat q;
@@ -3818,7 +3818,6 @@ void ReviewedContext::bhkRagdollController_CreateSGSkeletonRec(ReviewedNode* apO
     }
 }
 
-extern "C" void _ReadWriteBarrier();
 using ::_mm_load_ps;
 using ::_mm_load_ss;
 using ::_mm_mul_ps;
@@ -4200,7 +4199,6 @@ void FNVAnimationController::bhkRagdollController_UpdateDebugLines(int aeSkeleto
     FNVFrameArray array(frameCount);
     owner->source->hkaRagdollInstance_getPoseModelSpace(array.data, &owner->unk10);
     FNVFrameArray* transform = aeSkeleton == 1 ? &array : (FNVFrameArray*) owner->alternate->hkaPose_accessSyncedPoseModelSpace();
-    _ReadWriteBarrier();
     unsigned int nodeIndex = 0;
     for (unsigned int i = 0; i < frameCount; ++i) {
         if (descriptors->mapping[i] == -1) continue;

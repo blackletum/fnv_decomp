@@ -48,7 +48,6 @@ struct FUN_00e42fe0_impl
 
     int __thiscall GetTotalVehicleCount();
 };
-extern "C" void _ReadWriteBarrier(void);
 extern "C" unsigned __int64 __rdtsc(void);
 typedef unsigned long DWORD;
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long);
@@ -147,7 +146,6 @@ static __forceinline void S00e43320_timerB(const char *name, volatile DWORD &tic
 	if (reinterpret_cast<char*>(pRec) < pBuf->m_capacityMinus16.m_storage)
 	{
 		pRec->m_commandAndMonitor = name;
-		_ReadWriteBarrier();
 		tick = (DWORD)__rdtsc();
 		pRec->m_time0 = tick;
 		pBuf->m_end.m_storage = reinterpret_cast<char*>(pRec + 1);
@@ -160,7 +158,6 @@ static __forceinline void S00e43320_timer(const char *name)
 	if (reinterpret_cast<char*>(pRec) < pBuf->m_capacityMinus16.m_storage)
 	{
 		pRec->m_commandAndMonitor = name;
-		_ReadWriteBarrier();
 		volatile DWORD tick = (DWORD)__rdtsc();
 		pRec->m_time0 = tick;
 		pBuf->m_end.m_storage = reinterpret_cast<char*>(pRec + 1);
@@ -190,7 +187,6 @@ struct S00e43320_Mgr
 
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long);
 extern "C" unsigned __int64 __rdtsc(void);
-extern "C" void _ReadWriteBarrier(void);
 extern float DAT_0104da4c;
 extern float DAT_01013ea4;
 

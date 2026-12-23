@@ -75,7 +75,7 @@ struct MonitorChildren
     int size;
     int capacity;
     void Search(void* heap, int index, MonitorNode** value, int count);
-    __declspec(noinline) void CallWithFlag(void* heap, int index, MonitorNode** value)
+    void CallWithFlag(void* heap, int index, MonitorNode** value)
     {
         Search(heap, index, value, 1);
     }
@@ -115,7 +115,7 @@ struct MonitorStrings
 };
 extern "C" int __cdecl hkString_strCmp(const char* a, const char* b);
 // src: HAVOK_LIB 0x00ddf070
-static __declspec(noinline) MonitorNode* _newNode(const char* name, MonitorStrings* strings, MonitorNode* parent,
+static MonitorNode* _newNode(const char* name, MonitorStrings* strings, MonitorNode* parent,
                                                       int allocSize, int stringTable)
 {
     if (!name)

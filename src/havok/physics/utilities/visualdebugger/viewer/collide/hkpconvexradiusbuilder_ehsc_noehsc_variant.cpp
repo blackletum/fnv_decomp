@@ -123,7 +123,7 @@ void __cdecl InitAndSetB(const FloatArrayDescriptor& vertices, hkGeometry& geome
 // pdb: _createConvexDisplayFromPlanes | hkpConvexRadiusBuilder.obj | retail, upstream name already matches, high
 // pdb params: planeEqs, transform
 // pdb locals: transformedVerts, stridedVerts, verts
-static __declspec(noinline) hkpShape* _createConvexDisplayFromPlanes(const VertexSource* planeEqs, const hkTransform& transform)
+static hkpShape* _createConvexDisplayFromPlanes(const VertexSource* planeEqs, const hkTransform& transform)
 {
     hkArray<hkVector4, VertexArrayPolicy> localVertices;
     hkGeometryUtility_createVerticesFromPlaneEquations(planeEqs, reinterpret_cast<hkArray<hkVector4>*>(&localVertices));

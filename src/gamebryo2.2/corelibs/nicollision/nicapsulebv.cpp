@@ -68,7 +68,7 @@ extern int DAT_010f17d0;
 // pdb: NiCapsuleBV::NiCapsuleBV | NiCapsuleBV.obj | retail, object-file gap fill, medium
 // pdb note: debug build links it to NiSegment::NiSegment
 // pdb params: fRadius, fExtent, kCenter, kAxis
-__declspec(noinline) NiCapsuleBV* NiCapsuleBV::CopyConstruct(const NiCapsuleBV& source)
+NiCapsuleBV* NiCapsuleBV::CopyConstruct(const NiCapsuleBV& source)
 {
     *(void**)this = &DAT_010f17d0;
     reinterpret_cast<unsigned int&>(m_kCenter.x) = reinterpret_cast<const unsigned int&>(source.m_kCenter.x);
@@ -150,7 +150,7 @@ inline S_00e9f1b0_P3 operator-(const S_00e9f1b0_P3& a, const S_00e9f1b0_P3& b)
 // @fnv 0x00e9f1b0
 // pdb: NiCapsuleBV::NiCapsuleBV | NiCapsuleBV.obj | debug, object-file run extension, low
 // pdb params: fRadius, fExtent, kCenter, kAxis
-__declspec(noinline) void NiCapsuleBV::UpdateSegment()
+void NiCapsuleBV::UpdateSegment()
 {
     const S_00e9f1b0_P3& center = reinterpret_cast<const S_00e9f1b0_P3&>(m_kCenter);
     const S_00e9f1b0_P3& axis = reinterpret_cast<const S_00e9f1b0_P3&>(m_kAxis);
@@ -1163,7 +1163,7 @@ struct CapsuleTriangleQuery
     void SetVtbl();
 };
 __declspec(noalias) float __cdecl NiSqrDistance_Compute_00eb1d20(const CapsuleSegment*, const CollisionTriangle*, float*, float*, float*);
-__declspec(noinline) NiPoint3 __cdecl FUN_004a3760(float s, const NiPoint3& v)
+NiPoint3 __cdecl FUN_004a3760(float s, const NiPoint3& v)
 {
     return NiPoint3(s * v.x, s * v.y, s * v.z);
 }

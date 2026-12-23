@@ -2506,7 +2506,7 @@ void __cdecl Runtime_ReleaseReference_00c61990()
         }
         else
         {
-            temp = (volatile long*)(mgr->vt - 8);
+            temp = (long*)(mgr->vt - 8);
             InterlockedDecrement(temp);
         }
         if ((1, 1) & 1)

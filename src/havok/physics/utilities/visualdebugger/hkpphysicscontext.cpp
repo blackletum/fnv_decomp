@@ -401,7 +401,7 @@ hkProcessContext::~hkProcessContext() throw()
     Holder* holder = (Holder*)fnv_00cd27f0::hkMemoryRouter_getInstance();
     Device* device = holder->device;
     int count = m_monitorStreamEnds.capacityAndFlags;
-    *(volatile int*)&m_monitorStreamEnds.size = 0;
+    *(int*)&m_monitorStreamEnds.size = 0;
     if ((unsigned int)count & 0x80000000)
         goto skipFirstRelease;
     {

@@ -1174,7 +1174,7 @@ static __forceinline float Dot(const NiPoint3& a, const NiPoint3& b)
 }
 static __forceinline float DotSecond(const NiPoint3& a, const NiPoint3& b)
 {
-    volatile float rounded = b.y * a.y + b.x * a.x + b.z * a.z;
+    float rounded = b.y * a.y + b.x * a.x + b.z * a.z;
     return rounded;
 }
 static __forceinline float DotSecondF(const NiPoint3& a, float bx, float by, float bz)

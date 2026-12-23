@@ -506,7 +506,7 @@ extern NiAllocator DAT_011f6238;
 struct RefObject
 {
     int unk00;
-    volatile long referenceCount;
+    long referenceCount;
 };
 struct RefNode
 {
@@ -3872,7 +3872,7 @@ struct RefCountedEntry
 {
     virtual void UnusedVirtual();
     virtual void Release();
-    volatile long referenceCount;
+    long referenceCount;
 };
 struct Record
 {
@@ -9877,13 +9877,13 @@ struct S00c90090_Ptr
     S00c90090_Ptr(S00c90090_Obj* q) : p(q)
     {
         if (p)
-            InterlockedIncrement((long volatile*)&p->m_ref);
+            InterlockedIncrement((long*)&p->m_ref);
     }
     ~S00c90090_Ptr()
     {
         if (p)
         {
-            if (!InterlockedDecrement((long volatile*)&p->m_ref))
+            if (!InterlockedDecrement((long*)&p->m_ref))
                 p->S00c90090_v1();
         }
     }
@@ -10017,9 +10017,9 @@ struct FUN_00d065e0_class
     void* FUN_00d065e0();
 };
 // src: HAVOK_LIB 0x00c927c0
-static __declspec(noinline) void enumerateAllEntitiesInWorld(void* p, void* sys)
+static void enumerateAllEntitiesInWorld(void* p, void* sys)
 {
-    volatile int sink = 0;
+    int sink = 0;
     char* s = (char*)hkMemoryRouter_getInstance();
     if (p)
         sink = 1;
@@ -10034,9 +10034,9 @@ static __declspec(noinline) void enumerateAllEntitiesInWorld(void* p, void* sys)
     if (p)
         sink = 5;
 }
-static __declspec(noinline) void enumerateAllConstraintsInWorld(void* a, void* sys) // src: XBOX_RETAIL_PDB 0x00c92860
+static void enumerateAllConstraintsInWorld(void* a, void* sys) // src: XBOX_RETAIL_PDB 0x00c92860
 {
-    volatile int sink = 0;
+    int sink = 0;
     if (a)
         sink = 1;
     clobber_c929e0(2.0);
@@ -10054,7 +10054,7 @@ struct RefObjectC9
 {
     virtual void Unknown();
     virtual void Destroy();
-    volatile long refs;
+    long refs;
     void IncRefCount()
     {
         InterlockedIncrement(&refs);
@@ -10103,7 +10103,7 @@ struct ListC9
     ListC9(const SmartC9& p) : item(p), next(0)
     {}
 // src: XBOX_PDB 0x00631540
-    __declspec(noinline) void BSSimpleList_NiPointer_bhkAction_AddHead(const SmartC9& p)
+    void BSSimpleList_NiPointer_bhkAction_AddHead(const SmartC9& p)
     {
         if (!p.pointer)
             return;
@@ -10225,7 +10225,7 @@ void __cdecl Object_ComputeValue_00c9e3e0(void);
 struct C00624070
 {
     unsigned int value;
-    __declspec(noinline) bool CFilter_QBipLayer();
+    bool CFilter_QBipLayer();
 };
 extern unsigned __int64 selected_target_masks[];
 extern unsigned int DAT_01268078[];
@@ -10235,7 +10235,7 @@ __forceinline bool Mask135(unsigned int a, unsigned int b)
 }
 bool bhkCollisionFilter_IsCollisionEnabled(unsigned int aInfoA, unsigned int aInfoB);
 // src: XBOX_PDB 0x00624070
-__declspec(noinline) bool C00624070::CFilter_QBipLayer()
+bool C00624070::CFilter_QBipLayer()
 {
     unsigned int layer = value & 127;
     return layer == 8 || layer == 29;
@@ -10976,7 +10976,7 @@ struct S00c89ec0_cls
     int unk08;
     bool bhkConstraint_Remove();
 };
-__declspec(noinline) int __stdcall bhkShape_CanShare(void* arCloneData);
+int __stdcall bhkShape_CanShare(void* arCloneData);
 struct ShareChildShape
 {
     virtual void V0();

@@ -1121,7 +1121,7 @@ struct FUN_00a81ba0_cls
     unsigned int m_18;
     unsigned int unk1c;
     unsigned short unk20;
-    volatile unsigned short m_22;
+    unsigned short m_22;
     unsigned int unk24;
     unsigned int m_28;
 
@@ -2607,7 +2607,7 @@ FNVObj* FNVObj::NiMaterialLibrary_NiMaterialLibrary(const ReferenceHandle& kName
     references = 0;
     InterlockedIncrement(&DAT_011f4400);
     vft = &DAT_0109f7f4;
-    handle.value = (volatile long*)DAT_0109b220;
+    handle.value = (long*)DAT_0109b220;
     handle = kName;
     unsigned int capacity = DAT_011f5e48;
     if (DAT_011f5e4c == capacity) {

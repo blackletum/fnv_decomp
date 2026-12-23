@@ -59,7 +59,7 @@ extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long volati
 
 static __forceinline void ReleaseRendererObject(NiObject* object) throw()
 {
-    if (object && InterlockedDecrement(reinterpret_cast<long volatile*>(&object->m_uiRefCount)) == 0)
+    if (object && InterlockedDecrement(reinterpret_cast<long*>(&object->m_uiRefCount)) == 0)
         object->DeleteThis();
 }
 

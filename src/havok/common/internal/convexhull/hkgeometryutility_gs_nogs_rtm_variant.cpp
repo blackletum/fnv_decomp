@@ -178,7 +178,7 @@ struct MyPoint
     __m128 v;
 };
 // src: GUESS 0x00d5bb10 (confidence: low)
-static __declspec(noinline) Vec4* Hkgeometryutilityfull_UpdateState_00d5bb10(Vec4* res, Vec4* p0, Vec4* p1, float t)
+static Vec4* Hkgeometryutilityfull_UpdateState_00d5bb10(Vec4* res, Vec4* p0, Vec4* p1, float t)
 {
     res->x = 0.0f;
     Vec4 a = *p0;
@@ -187,7 +187,7 @@ static __declspec(noinline) Vec4* Hkgeometryutilityfull_UpdateState_00d5bb10(Vec
     return res;
 }
 // src: GUESS 0x00d5bb80 (confidence: low)
-static __declspec(noinline) Vec4* Object_ProcessAndReturnValue_00d5bb80(Vec4* res, Vec4* p0, Vec4* p1, Vec4* p2, float t)
+static Vec4* Object_ProcessAndReturnValue_00d5bb80(Vec4* res, Vec4* p0, Vec4* p1, Vec4* p2, float t)
 {
     res->x = 0.0f;
     Vec4 a = *p0;
@@ -196,7 +196,7 @@ static __declspec(noinline) Vec4* Object_ProcessAndReturnValue_00d5bb80(Vec4* re
     return res;
 }
 // src: GUESS 0x00d5bce0 (confidence: low)
-static __declspec(noinline) Vec4* Object_ComputeValue_00d5bce0(Vec4* res, Vec4* p0, Vec4* p1, Vec4* p2, Vec4* p3, float t)
+static Vec4* Object_ComputeValue_00d5bce0(Vec4* res, Vec4* p0, Vec4* p1, Vec4* p2, Vec4* p3, float t)
 {
     res->x = 0.0f;
     Vec4 a = *p0;
@@ -304,7 +304,7 @@ struct ObbWord
 };
 extern "C" int obbMix(int);
 // src: GUESS 0x00d5ae60 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d5ae60(const float* verts, int count, int stride, ObbWord ext,
+static void Object_ProcessEntries_00d5ae60(const float* verts, int count, int stride, ObbWord ext,
                                               const ObbAxis* axes, ObbWord pos)
 {
     int triangles = count / 3;
@@ -321,7 +321,7 @@ static __declspec(noinline) void Object_ProcessEntries_00d5ae60(const float* ver
     ((ObbAxis*)pos.v)->operator()(0) = (float)stride;
 }
 // src: GUESS 0x00d5b0c0 (confidence: low)
-static __declspec(noinline) float Object_ProcessAndReturnValue_00d5b0c0(const float* verts, int count, int stride, const ObbAxis* axes)
+static float Object_ProcessAndReturnValue_00d5b0c0(const float* verts, int count, int stride, const ObbAxis* axes)
 {
     ObbAxis tmp[3];
     tmp[0] = axes[0];
@@ -337,7 +337,7 @@ static __declspec(noinline) float Object_ProcessAndReturnValue_00d5b0c0(const fl
     return extents(1) * extents(0) * extents(2);
 }
 // src: GUESS 0x00d5b440 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d5b440(const ObbAxis* axes, ObbAxis* direction, float step, ObbAxis* out)
+static void Object_ProcessEntries_00d5b440(const ObbAxis* axes, ObbAxis* direction, float step, ObbAxis* out)
 {
     for (int i = 0; i < 2; ++i)
     {
@@ -496,7 +496,7 @@ __forceinline float axisInvSqrt(float f)
     return 1.0f / axisSqrt(f);
 }
 // src: GUESS 0x00d5ae60 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d5ae60(const float* data, int count, int stride, Axis& size, const Axis* axes,
+static void Object_ProcessEntries_00d5ae60(const float* data, int count, int stride, Axis& size, const Axis* axes,
                                               Axis& center)
 {
     Axis lower;
@@ -548,7 +548,7 @@ static __declspec(noinline) void Object_ProcessEntries_00d5ae60(const float* dat
     center.addMul4(midpoint(2), axes[2]);
 }
 // src: GUESS 0x00d5b0c0 (confidence: low)
-static __declspec(noinline) float Object_ProcessAndReturnValue_00d5b0c0(const float* data, int count, int stride, const Axis* axes)
+static float Object_ProcessAndReturnValue_00d5b0c0(const float* data, int count, int stride, const Axis* axes)
 {
     Axis adjusted[3];
     adjusted[0] = axes[0];
@@ -565,7 +565,7 @@ static __declspec(noinline) float Object_ProcessAndReturnValue_00d5b0c0(const fl
     return size(0) * size(1) * size(2);
 }
 // src: GUESS 0x00d5b2a0 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d5b2a0(const float* data, int count, int stride, const Axis* axes, float delta,
+static void Object_ProcessEntries_00d5b2a0(const float* data, int count, int stride, const Axis* axes, float delta,
                                               Axis* direction)
 {
     Axis changed[3];
@@ -593,7 +593,7 @@ static __declspec(noinline) void Object_ProcessEntries_00d5b2a0(const float* dat
     }
 }
 // src: GUESS 0x00d5b440 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d5b440(const Axis* input, Axis* direction, float step, Axis* output)
+static void Object_ProcessEntries_00d5b440(const Axis* input, Axis* direction, float step, Axis* output)
 {
     for (int axis = 0; axis < 2; ++axis)
     {
@@ -608,7 +608,7 @@ static __declspec(noinline) void Object_ProcessEntries_00d5b440(const Axis* inpu
     output[2].normalize3();
 }
 // src: GUESS 0x00d5b640 (confidence: low)
-static __declspec(noinline) float Object_ProcessEntries_00d5b640(const float* data, int count, int stride, const Axis* axes, float start,
+static float Object_ProcessEntries_00d5b640(const float* data, int count, int stride, const Axis* axes, float start,
                                                Axis* direction, int limit)
 {
     float fb = 0, fc = 0;
@@ -748,7 +748,6 @@ extern "C"
     void _mm_store_ss(float*, __m128);
 }
 
-extern "C" void _ReadWriteBarrier();
 
 struct BoundsVector
 {
@@ -835,7 +834,7 @@ static __forceinline void IncludeBoundsPoint(const BoundsVector* axes, const cha
 }
 
 // src: GUESS 0x00d5ae60 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d5ae60(const BoundsVector* axes, const char* vertices, int count, int stride,
+static void Object_ProcessEntries_00d5ae60(const BoundsVector* axes, const char* vertices, int count, int stride,
 
                                               BoundsVector* halfExtents, BoundsVector* center)
 {
@@ -846,7 +845,7 @@ static __declspec(noinline) void Object_ProcessEntries_00d5ae60(const BoundsVect
 
     maximum.packed = _mm_set_ps1(DAT_010d1010);
 
-    volatile int triangles = count / 3;
+    int triangles = count / 3;
 
     if (triangles > 0)
         do
@@ -876,7 +875,7 @@ static __declspec(noinline) void Object_ProcessEntries_00d5ae60(const BoundsVect
 }
 
 // src: GUESS 0x00d5b0c0 (confidence: low)
-static __declspec(noinline) float Object_ProcessAndReturnValue_00d5b0c0(const BoundsVector* input, int stride, const char* vertices, int count)
+static float Object_ProcessAndReturnValue_00d5b0c0(const BoundsVector* input, int stride, const char* vertices, int count)
 {
 
     // The zero comparison mask is dead when the bounds helper writes the extents.
@@ -898,11 +897,9 @@ static __declspec(noinline) float Object_ProcessAndReturnValue_00d5b0c0(const Bo
 
     // Keep the projection work ahead of the next normalization.
 
-    _ReadWriteBarrier();
 
     NormalizeThree<false>(axes[1], second, halfExtents.packed, three, half);
 
-    _ReadWriteBarrier();
 
     __m128 sourceSecond = input[1].packed;
 
@@ -964,7 +961,7 @@ __forceinline void hkVector4::mul4(const float& s)
 
 // @fnv 0x00d5b2a0
 // src: GUESS 0x00d5b2a0 (confidence: low)
-static __declspec(noinline) void Object_ProcessEntries_00d5b2a0(int a1, int a2, int a3, float d, int outI, const float* p)
+static void Object_ProcessEntries_00d5b2a0(int a1, int a2, int a3, float d, int outI, const float* p)
 
 {
 

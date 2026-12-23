@@ -149,7 +149,6 @@ void ArcSamples_de4af0::hkDisplaySemiCircle_generatePoints(VecArr_de4af0* points
     local.hkRotation_setAxisAngle(&m_v60, step);
     int n = m_i9c + 2;
     Holder_de4af0* h = hkMemoryRouter_getInstance();
-    _ReadWriteBarrier();
     void* alloc = h->m_pAllocator;
     unsigned int cap = points->m_uCap & 0x3fffffffu;
     if ((int)cap < n)

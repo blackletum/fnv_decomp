@@ -139,7 +139,7 @@ struct Result
 };
 // @fnv 0x00e625c0
 // src: GUESS 0x00e625c0 (confidence: low)
-static __declspec(noinline) void Object_UpdateFields_00e625c0(const Matrix* matrix, Shape* shape, Shape* other, const CvxDistVector4* normal,
+static void Object_UpdateFields_00e625c0(const Matrix* matrix, Shape* shape, Shape* other, const CvxDistVector4* normal,
                                               Result* result)
 {
     Result* output = result;

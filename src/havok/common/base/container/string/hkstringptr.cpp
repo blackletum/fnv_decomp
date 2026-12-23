@@ -50,8 +50,8 @@ static __declspec(noinline) void writeString(hkStreamWriter* sb, const char* s)
         sb->write("(null)", 6);
 }
 
-volatile int g_wcc0;
-volatile int g_scc0;
+int g_wcc0;
+int g_scc0;
 void CallTarget_cc0080()
 {
     hkStreamWriter* w = (hkStreamWriter*)g_wcc0;

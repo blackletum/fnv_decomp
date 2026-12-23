@@ -239,7 +239,6 @@ extern "C" void __cdecl hkpConvexListAgent_staticGetPenetrations(void* bodyA, vo
         hkMonitorStream::TimerCommand* pRec = (hkMonitorStream::TimerCommand*)pBuf->m_end.m_storage;
         pRec->m_commandAndMonitor = "LtCvxList";
         reinterpret_cast<hkMonitorStream::TimerBeginListCommand*>(pRec)->m_nameOfFirstSplit = "StcheckHull";
-        _ReadWriteBarrier();
         tick = (DWORD)__rdtsc();
         pRec->m_time0 = tick;
         pBuf->m_end.m_storage = reinterpret_cast<char*>((hkMonitorStream::TimerCommand*)((char*)pRec + 0x10));
@@ -256,7 +255,6 @@ extern "C" void __cdecl hkpConvexListAgent_staticGetPenetrations(void* bodyA, vo
         {
             hkMonitorStream::TimerCommand* pRec = (hkMonitorStream::TimerCommand*)pBuf->m_end.m_storage;
             pRec->m_commandAndMonitor = "Stchildren";
-            _ReadWriteBarrier();
             tick = (DWORD)__rdtsc();
             pRec->m_time0 = tick;
             pBuf->m_end.m_storage = reinterpret_cast<char*>((hkMonitorStream::TimerCommand*)((char*)pRec + 0xc));
@@ -269,7 +267,6 @@ extern "C" void __cdecl hkpConvexListAgent_staticGetPenetrations(void* bodyA, vo
     {
         hkMonitorStream::TimerCommand* pRec = (hkMonitorStream::TimerCommand*)pBuf->m_end.m_storage;
         pRec->m_commandAndMonitor = "lt";
-        _ReadWriteBarrier();
         tick = (DWORD)__rdtsc();
         pRec->m_time0 = tick;
         pBuf->m_end.m_storage = reinterpret_cast<char*>((hkMonitorStream::TimerCommand*)((char*)pRec + 0xc));
@@ -306,8 +303,7 @@ extern "C" void __cdecl hkpConvexListAgent_QueryClosestPointsAfterHullTest(int a
         {
             *(const char**)p = "LtCvxList";
             *(const char**)(p + 12) = "StcheckHull";
-            _ReadWriteBarrier();
-            volatile unsigned int t = (unsigned int)__rdtsc();
+            unsigned int t = (unsigned int)__rdtsc();
             *(unsigned int*)(p + 4) = t;
             pForm->m_end.m_storage = p + 16;
         }
@@ -322,10 +318,8 @@ extern "C" void __cdecl hkpConvexListAgent_QueryClosestPointsAfterHullTest(int a
         if (p < pForm->m_capacityMinus16.m_storage)
         {
             *(const char**)p = "Stchildren";
-            _ReadWriteBarrier();
-            volatile unsigned int t = (unsigned int)__rdtsc();
+            unsigned int t = (unsigned int)__rdtsc();
             // Keep this timer read separate from the child-path timer read.
-            _ReadWriteBarrier();
             *(unsigned int*)(p + 4) = t;
             pForm->m_end.m_storage = p + 12;
         }
@@ -354,8 +348,7 @@ extern "C" void __cdecl hkpConvexListAgent_QueryClosestPointsAfterHullTest(int a
         if (p < pForm->m_capacityMinus16.m_storage)
         {
             *(const char**)p = str_010cec28;
-            _ReadWriteBarrier();
-            volatile unsigned int t = (unsigned int)__rdtsc();
+            unsigned int t = (unsigned int)__rdtsc();
             *(unsigned int*)(p + 4) = t;
             pForm->m_end.m_storage = p + 12;
         }
@@ -368,8 +361,7 @@ timer_end: {
     if (p < pForm->m_capacityMinus16.m_storage)
     {
         *(const char**)p = str_01076f38;
-        _ReadWriteBarrier();
-        volatile unsigned int t = (unsigned int)__rdtsc();
+        unsigned int t = (unsigned int)__rdtsc();
         *(unsigned int*)(p + 4) = t;
         pForm->m_end.m_storage = p + 12;
     }

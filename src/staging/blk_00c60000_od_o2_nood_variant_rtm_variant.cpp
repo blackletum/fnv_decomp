@@ -1184,7 +1184,6 @@ struct PointLoader
 {
     void ReadPointsFromFile(unsigned int formID, int* value, AlignedOwnerNode* tmp, AlignedOwnerNode* owner);
 };
-extern "C" void _ReadWriteBarrier();
 extern float DAT_01267e30;
 __forceinline hkpRigidBody* hkGetRigidBody(const hkpCollidable* collidable)
 {
@@ -1589,13 +1588,12 @@ extern char str_010c41fc[], str_010c41f8[];
 extern int DAT_010c3bd4, DAT_010c3bb8;
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long);
 extern "C" unsigned __int64 __rdtsc();
-extern "C" void _ReadWriteBarrier();
 struct Result;
 union Scratch
 {
     float threshold;
     Result* result;
-    volatile unsigned int stamp;
+    unsigned int stamp;
 };
 struct TraceBool
 {
@@ -1616,7 +1614,7 @@ struct TraceEntry
     unsigned int extra;
     void SetTime()
     {
-        volatile unsigned int stamp = (unsigned int)__rdtsc();
+        unsigned int stamp = (unsigned int)__rdtsc();
         time = stamp;
     }
 };
@@ -1647,7 +1645,6 @@ inline void TraceBegin(const char* tag, Scratch& scratch)
     {
         TraceEntry* e = stream.Expand();
         e->tag = tag;
-        _ReadWriteBarrier();
         scratch.stamp = (unsigned int)__rdtsc();
         e->time = scratch.stamp;
         stream.current = e + 1;
@@ -1660,7 +1657,6 @@ inline void TraceEnd(const char* tag, Scratch& scratch)
     {
         TraceEntry* e = stream.Expand();
         e->tag = tag;
-        _ReadWriteBarrier();
         scratch.stamp = (unsigned int)__rdtsc();
         e->time = scratch.stamp;
         stream.current = e + 1;
@@ -2011,7 +2007,6 @@ __forceinline Vec4 DifferenceOfMid(const SceneObject* o)
     Vec4 v;
     LocalM128 a = _mm_setr_ps(o->origin.x, o->origin.y, o->origin.z, o->originW);
     LocalM128 b = _mm_setr_ps(o->end.x, o->end.y, o->end.z, o->endW);
-    _ReadWriteBarrier();
     v.m_vComponents = _mm_sub_ps(a, b);
     return v;
 }
@@ -2158,7 +2153,6 @@ DST* __cdecl HK2NI_00c74d50(DST* dst, const SRC* src)
     dst->m_30 = a.s;
     return dst;
 }
-extern "C" void _ReadWriteBarrier();
 inline NiPoint3 NiPoint3::operator*(float scale) const
 {
     return NiPoint3(x * scale, y * scale, z * scale);
@@ -2426,7 +2420,6 @@ __forceinline AuxInfo::AuxInfo(ShapeInput* input, NodeBounds*& nodeOut, unsigned
     FUN_0056e0b0();
     unsigned int f = input->GetFlags() & 0xffffff80;
     nodeOut = input->node;
-    _ReadWriteBarrier();
     flagsOut = f | 0x20;
 }
 struct ShapeOwner
@@ -2873,9 +2866,9 @@ struct P064Quaternion
 {
     P064Quad value;
 
-    __declspec(noinline) void setMul(const P064Quaternion*, const P064Quaternion*);
+    void setMul(const P064Quaternion*, const P064Quaternion*);
     P064Bool hkQuaternion_isOk();
-    __declspec(noinline) void setMulInverse(const P064Quaternion*, const P064Quaternion*);
+    void setMulInverse(const P064Quaternion*, const P064Quaternion*);
     float GetAngle();
     void hkQuaternion_getAxis(P064Quad*);
     void hkQuaternion_setAxisAngle(const P064Quad*, float);
@@ -3137,7 +3130,7 @@ struct P064Controller
     P064Slot slots[2];
     bool constrained;
     int activeSlot;
-    __declspec(noinline) float bhkRagdollController_LimitBoneRot(int, P064Quaternion*);
+    float bhkRagdollController_LimitBoneRot(int, P064Quaternion*);
     bool bhkRagdollController_BoneTrack(int, const P064Point*);
 };
 struct P064Scalar
@@ -3151,7 +3144,7 @@ struct P064Scalar
     {}
 };
 // src: COMMUNITY 0x00c66320
-__declspec(noinline) void P064Quaternion::setMul(const P064Quaternion* first, const P064Quaternion* second)
+void P064Quaternion::setMul(const P064Quaternion* first, const P064Quaternion* second)
 {
     P064Quad left = first->value;
     P064Quad right = second->value;
@@ -3176,7 +3169,7 @@ __declspec(noinline) void P064Quaternion::setMul(const P064Quaternion* first, co
     *this = result;
 }
 // src: COMMUNITY 0x00c74ac0
-__declspec(noinline) void P064Quaternion::setMulInverse(const P064Quaternion* a, const P064Quaternion* b)
+void P064Quaternion::setMulInverse(const P064Quaternion* a, const P064Quaternion* b)
 {
     P064Quad x = a->value, y = b->value;
     P064Quad cross = P064Cross(y, x);
@@ -3195,7 +3188,7 @@ __declspec(noinline) void P064Quaternion::setMulInverse(const P064Quaternion* a,
     *this = result;
 }
 // src: XBOX_PDB 0x00c755e0
-__declspec(noinline) float P064Controller::bhkRagdollController_LimitBoneRot(int aeBone, P064Quaternion* arIKBoneRotLS)
+float P064Controller::bhkRagdollController_LimitBoneRot(int aeBone, P064Quaternion* arIKBoneRotLS)
 {
     float angle = 0.0f;
     P064Slot& slot = slots[aeBone];
@@ -5169,7 +5162,7 @@ void QueueManager::bhkWorld_Add_00c6b0a0(IntegerMapEntry* entry)
 }
 
 // src: COMMUNITY 0x00560e10
-__declspec(noinline) P064Quad* __fastcall bhkRigidBody_GetAngularVelocity(bhkWorldObject* body)
+P064Quad* __fastcall bhkRigidBody_GetAngularVelocity(bhkWorldObject* body)
 {
     P064Quad a0 = probe_vectors[0];
     P064Quad a1 = probe_vectors[1];
@@ -6747,7 +6740,7 @@ struct ComponentSourceC
     ComponentC hkVector4_getSimdAt(int) const;
 };
 float HK2NI(float);
-__declspec(noinline) Vec3C* FUN_00458620(Vec3C* output, const void* input)
+Vec3C* FUN_00458620(Vec3C* output, const void* input)
 {
     const ComponentSourceC* src = reinterpret_cast<const ComponentSourceC*>(input);
     output->x = HK2NI(src->hkVector4_getSimdAt(0).EvaluateValue_004586d0());
@@ -9481,7 +9474,6 @@ void Controller::bhkRagdollController_DoFootIK(const FootIKQsTransformLocal_00c7
         height *= DAT_010217d8;
         frames++;
         int frameCount = frames;
-        _ReadWriteBarrier();
         if (DAT_01267dcc == frameCount)
         {
             fullGain = false;
@@ -9495,7 +9487,6 @@ void Controller::bhkRagdollController_DoFootIK(const FootIKQsTransformLocal_00c7
     }
     else
     {
-        _ReadWriteBarrier();
         fullGain = false;
     }
 }

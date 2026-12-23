@@ -502,7 +502,6 @@ struct Phantom_d65f : Base_d65f, Listener_d65f, Watch2_d65f
     void hkpShapeDisplayViewer_removeAllGeometries(int worldIndex);
     void hkpShapeDisplayViewer_removeWorld(int i);
 };
-extern "C" void _ReadWriteBarrier(void);
 extern "C" unsigned __int64 __rdtsc(void);
 struct TtShapeDisplayBase : FUN_00d652a0_cls
 {
@@ -561,8 +560,7 @@ static void __forceinline TtPushEvent(const char* name)
     if (rec < data->m_kRayEnd)
     {
         rec->m_name = name;
-        _ReadWriteBarrier();
-        volatile unsigned int t = (unsigned int)__rdtsc();
+        unsigned int t = (unsigned int)__rdtsc();
         rec->m_uiCommandId = t;
         data->m_cur = rec + 1;
     }
@@ -1073,7 +1071,7 @@ extern const char str_010d196c[];
 extern const char str_010d1b18[];
 
 // src: HAVOK_LIB 0x00d652c0
-static __declspec(noinline) void* _getProxyShape(S65_Param* entity, bool forLocal, unsigned char* ignoreWholeObject)
+static void* _getProxyShape(S65_Param* entity, bool forLocal, unsigned char* ignoreWholeObject)
 {
     void* base = entity->pointerProperty(0x1135);
     void* alt = entity->pointerProperty(0x1235);

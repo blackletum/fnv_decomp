@@ -203,7 +203,6 @@ static inline void timerCommand(const char* name, volatile unsigned int& ticks)
         h->m_pCommandName = name;
         _ReadWriteBarrier();
         ticks = (unsigned int)__rdtsc();
-        _ReadWriteBarrier();
         h->m_uiStartTicks = ticks;
         s->m_end.m_storage = (char*)(h + 1);
     }

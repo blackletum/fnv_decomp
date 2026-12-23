@@ -268,7 +268,7 @@ extern volatile D6Owner* g_d6Owner;
 extern volatile D6Idx* g_d6Idx;
 extern volatile void* g_d6D;
 extern volatile void* g_d6E;
-extern "C" __declspec(noinline) void d6c030_dummy_caller(void)
+extern "C" void d6c030_dummy_caller(void)
 {
     Runtime_UpdateState_00d6c030((D6Owner*)g_d6Owner, D6GetArray(), (D6Idx*)g_d6Idx, (void*)g_d6D, (void*)g_d6E);
 }
@@ -464,7 +464,7 @@ __forceinline SimdC::LocalM128 blendPosition(const PoseVector4& position, const 
 extern "C" unsigned int __security_cookie;
 extern "C" void __fastcall __security_check_cookie(unsigned int);
 // src: COMMUNITY 0x00c66320
-__declspec(noinline) void hkQuaternion::setMul(const hkQuaternion& a, const hkQuaternion& b)
+void hkQuaternion::setMul(const hkQuaternion& a, const hkQuaternion& b)
 {
     SimdC::LocalM128 av = reinterpret_cast<const PoseVector4&>(a).m_vComponents, bv = reinterpret_cast<const PoseVector4&>(b).m_vComponents;
     SimdC::LocalM128 cross =
@@ -489,7 +489,7 @@ __declspec(noinline) void hkQuaternion::setMul(const hkQuaternion& a, const hkQu
 // pdb: calcComPoseUsingHierarchy | hkaKeyFrameHierarchyUtility.obj | retail, object-file gap fill, high
 // pdb params: desiredPoseLocalSpace, bodydata, controlPalette, worldFromPose, mc
 // pdb locals: poseOrientation, hierarchyGain, parentT, desiredBasedOnParent
-static __declspec(noinline) void calcComPoseUsingHierarchy(Binding* desiredPoseLocalSpace, Weight* bodydata, const PoseQsTransform* root,
+static void calcComPoseUsingHierarchy(Binding* desiredPoseLocalSpace, Weight* bodydata, const PoseQsTransform* root,
                                               PoseQsTransform* worldFromPose, const PoseQsTransform* __restrict mc)
 {
     for (int i = 0; i < desiredPoseLocalSpace->count; ++i)

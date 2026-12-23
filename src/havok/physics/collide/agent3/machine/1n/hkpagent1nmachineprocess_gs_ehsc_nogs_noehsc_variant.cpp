@@ -66,7 +66,7 @@ extern char DAT_010c4c00;
 
 // @fnv 0x00da4920
 // src: XBOX_PDB 0x00da4920
-static __declspec(noinline) void hkAgent1nMachine_flipInput(S00da4920_Blob* src, S00da4920_Blob* dst)
+static void hkAgent1nMachine_flipInput(S00da4920_Blob* src, S00da4920_Blob* dst)
 {
     dst->unk00 = src->unk04;
     dst->unk04 = src->unk00;

@@ -278,14 +278,14 @@ struct FUN_00d02c80 : FUN_00d0d020
     ListenerA a;
     ListenerB b;
     ListenerC c;
-    volatile bool enabled;
+    bool enabled;
     Array first;
     FUN_00cf6da0 firstLock;
     Array second;
     FUN_00cf6da0 secondLock;
     FUN_00c90f30 counter;
     int unkB8, unkBC;
-    volatile int active;
+    int active;
     int unkC4;
     int unkC8;
     int unkCC;
@@ -851,8 +851,7 @@ static __forceinline void WriteTrace(const char* name)
     {
         TraceRecord* record = trace->next;
         record->name = name;
-        _ReadWriteBarrier();
-        volatile unsigned int t = static_cast<unsigned int>(__rdtsc());
+        unsigned int t = static_cast<unsigned int>(__rdtsc());
         record->counter = t;
         trace->next = record + 1;
     }
@@ -2192,7 +2191,7 @@ struct Stepper
 
     int f064;
 
-    volatile char enabled;
+    char enabled;
     char flag69, flag6a, flag6b;
 
     PairBuffer<StepPair> added;

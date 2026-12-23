@@ -34,7 +34,7 @@ static unsigned char* volatile g_out_slot;
 static unsigned int volatile g_val_slot;
 // @fnv 0x00da2eb0
 // src: HAVOK_LIB 0x00da2eb0
-static __declspec(noinline) unsigned char* hkIsDigit(unsigned char* out, unsigned int c)
+static unsigned char* hkIsDigit(unsigned char* out, unsigned int c)
 {
     *out = c >= 0x30u && c <= 0x39u;
     return out;

@@ -11,7 +11,6 @@
 extern char DAT_010c3aa0[];
 extern void __cdecl _hkErrorMessage(const char* message);
 extern int __cdecl Hksystemtime_Time64_Thunk();
-extern "C" void _ReadWriteBarrier(void);
 
 static int hexDigit(char c)
 {
@@ -30,7 +29,6 @@ static char* findDot(char* p)
     {
         if (!*p || *p == '.')
         {
-            _ReadWriteBarrier();
             break;
         }
         ++p;

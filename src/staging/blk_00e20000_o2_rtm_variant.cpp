@@ -1178,8 +1178,8 @@ struct Base_b4888
 {
     unsigned int unk00;
     unsigned short unk04;
-    volatile unsigned short m_06;
-    volatile unsigned int m_08;
+    unsigned short m_06;
+    unsigned int m_08;
 
     Base_b4888()
     {
@@ -1753,7 +1753,7 @@ struct FUN_00e39e50_cls
 extern float DAT_010d0c80;
 struct S3b010Links
 {
-    volatile unsigned short unk00;
+    unsigned short unk00;
     int unk04;
     int unk08;
 
@@ -1769,7 +1769,7 @@ struct S3b010Obj
     unsigned int unk18;
     unsigned int unk1c;
     unsigned int unk20;
-    volatile float unk24;
+    float unk24;
     float unk28;
     float unk2c;
 
@@ -1796,10 +1796,10 @@ struct FUN_00e3b5c0
 {
     int m_vtbl00;
     unsigned short unk04;
-    volatile unsigned short m_06;
-    volatile int m_08;
+    unsigned short m_06;
+    int m_08;
     int m_0c;
-    volatile unsigned short m_10;
+    unsigned short m_10;
     unsigned short unk12;
     int unk14;
     int unk18;

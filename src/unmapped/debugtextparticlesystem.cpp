@@ -285,7 +285,7 @@ struct Rotation
     }
 };
 // src: COMMUNITY 0x00c66320
-__declspec(noinline) void Rotation::setMul(const Rotation* left, const Rotation* right)
+void Rotation::setMul(const Rotation* left, const Rotation* right)
 {
     const __m128 a = left->value.value;
     const __m128 b = right->value.value;

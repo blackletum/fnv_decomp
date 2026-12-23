@@ -166,7 +166,7 @@ struct QuaternionValue
 {
     float x, y, z, w;
 // src: GUESS 0x00a2bcf0 (confidence: medium)
-    __declspec(noinline) QuaternionValue MultiplyQuaternion(const QuaternionValue& q) const
+    QuaternionValue MultiplyQuaternion(const QuaternionValue& q) const
     {
         QuaternionValue r;
         r.w = w * q.w - x * q.x - y * q.y - z * q.z;

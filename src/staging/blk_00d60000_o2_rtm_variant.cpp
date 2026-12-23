@@ -1068,7 +1068,7 @@ struct FUN_00d608a0
 int __cdecl hkString_strCmp(int, int);
 struct R
 {
-    volatile char value;
+    char value;
     R(bool b) : value(b)
     {}
 };
@@ -1220,7 +1220,7 @@ struct Z0
     void UpdateFields_00d73400();
 };
 // src: GUESS 0x00d73400 (confidence: low)
-__declspec(noinline) void Z0::UpdateFields_00d73400()
+void Z0::UpdateFields_00d73400()
 {
     m_iUnk00 = 0;
     m_iUnk04 = 0;
@@ -1911,7 +1911,7 @@ struct Output
 };
 
 // src: XBOX_RETAIL_PDB 0x00d6b510
-static __declspec(noinline) void calcComPoseUsingHierarchy(const hkQsTransform* desiredPoseLocalSpace, const IntegerTriple& bodydata,
+static void calcComPoseUsingHierarchy(const hkQsTransform* desiredPoseLocalSpace, const IntegerTriple& bodydata,
                                               const ControlData* controlPalette, const hkQsTransform& worldFromPose,
                                               BoneAndCenterOfMassPose* mc)
 {
@@ -1951,7 +1951,7 @@ static __declspec(noinline) void calcComPoseUsingHierarchy(const hkQsTransform* 
 }
 
 // src: GUESS 0x00d6b330 (confidence: high)
-static __declspec(noinline) void Hkprigidbodycentreofmassviewer_ClampVectorLength(hkReal maxLength, hkVector4& v)
+static void Hkprigidbodycentreofmassviewer_ClampVectorLength(hkReal maxLength, hkVector4& v)
 {
     const hkReal lengthSquared = v.lengthSquared3();
     const hkReal maxSquared = maxLength * maxLength;
@@ -1963,7 +1963,7 @@ static __declspec(noinline) void Hkprigidbodycentreofmassviewer_ClampVectorLengt
 }
 
 // src: GUESS 0x00d6b3c0 (confidence: low)
-static __declspec(noinline) hkReal Object_ProcessAndReturnValue_00d6b3c0(hkReal maxVelocity, hkReal maxDistance, hkVector4& v)
+static hkReal Object_ProcessAndReturnValue_00d6b3c0(hkReal maxVelocity, hkReal maxDistance, hkVector4& v)
 {
     const hkReal lengthSquared = v.lengthSquared3();
     const hkReal maxSquared = maxVelocity * maxVelocity;
@@ -1990,7 +1990,7 @@ static __declspec(noinline) hkReal Object_ProcessAndReturnValue_00d6b3c0(hkReal 
 // pdb: hkaKeyFrameHierarchyUtility::applyKeyFrame | hkaKeyFrameHierarchyUtility.obj | retail, upstream name already matches, high
 // pdb params: m_deltaTime, pose, bodydata, controlPalette, output
 // pdb locals: invDeltaTime, assertBuf, ostr, velocityGain, currentLinearVelocity, currentAngularVelocity, accelerationGain, positionGain, snapGain
-__declspec(noinline) void __cdecl hkaKeyFrameHierarchyUtility_applyKeyFrame(hkReal m_deltaTime, const TransformReferenceData& pose, const IntegerTriple& bodydata,
+void __cdecl hkaKeyFrameHierarchyUtility_applyKeyFrame(hkReal m_deltaTime, const TransformReferenceData& pose, const IntegerTriple& bodydata,
                                                const ControlData* controlPalette, Output* output)
 {
     HkDynamicArray<BoneAndCenterOfMassPose> matrixCache;
@@ -2422,7 +2422,7 @@ static __forceinline void buildRow(const BodyR2* a, const BodyR2* b, const Vecto
     float p = diff.dot3(axis);
     row.linear(3) = p * scale;
 }
-static __declspec(noinline) void Runtime_ProcessEntries_00d6c630(const VectorR2& pa, const VectorR2& pb, const QueryR2& ctx,
+static void Runtime_ProcessEntries_00d6c630(const VectorR2& pa, const VectorR2& pb, const QueryR2& ctx,
                                               OutputR2& cursor, float mode, float dt);
 const QueryR2* volatile ballSocketContext;
 VectorR2* volatile ballSocketPivotA;
@@ -2436,7 +2436,7 @@ void BuildBallSocketRows()
 }
 // @fnv 0x00d6c630
 // src: GUESS 0x00d6c630 (confidence: low)
-static __declspec(noinline) void Runtime_ProcessEntries_00d6c630(const VectorR2& pa, const VectorR2& pb, const QueryR2& ctx,
+static void Runtime_ProcessEntries_00d6c630(const VectorR2& pa, const VectorR2& pb, const QueryR2& ctx,
                                               OutputR2& cursor, float mode, float dt)
 {
     const BodyR2* a = ctx.m_pBodyA;
@@ -2448,7 +2448,7 @@ static __declspec(noinline) void Runtime_ProcessEntries_00d6c630(const VectorR2&
         (_mm_movemask_ps(_mm_sub_ss(ctx.m_fMaxConstraintViolationSquared.getQuad(), error.lengthSquared3().getQuad())) &
          1))
     {
-        unsigned idx = DAT_00fdf1ec((volatile long*)&ctx.m_pOpaqueData->m_uiConstraintCount, 1);
+        unsigned idx = DAT_00fdf1ec((long*)&ctx.m_pOpaqueData->m_uiConstraintCount, 1);
         if (idx < 128)
             ctx.m_pOpaqueData->m_ppConstraints[idx] = ctx.m_pConstraintChainInstance;
     }

@@ -219,7 +219,7 @@ static __forceinline void SamplingSetMulS_e62740(::CvxDistVector4& o, ::LocalM12
 }
 
 // src: GUESS 0x00e625c0 (confidence: low)
-static __declspec(noinline) void Object_UpdateFields_00e625c0(const Matrix* matrix, Shape* shape, Shape* other, CvxDistVector4* normal,
+static void Object_UpdateFields_00e625c0(const Matrix* matrix, Shape* shape, Shape* other, CvxDistVector4* normal,
                                               Result* result)
 {
     Result* output = result;
@@ -245,7 +245,7 @@ static __declspec(noinline) void Object_UpdateFields_00e625c0(const Matrix* matr
 
 // @fnv 0x00e62740
 // src: GUESS 0x00e62740 (confidence: low)
-__declspec(noinline) void Object_CopyData_00e62740(Shape* shape, Shape* other, const Matrix* matrix, ::CvxDistVector4* outA, ::CvxDistVector4* outB,
+void Object_CopyData_00e62740(Shape* shape, Shape* other, const Matrix* matrix, ::CvxDistVector4* outA, ::CvxDistVector4* outB,
                                        SamplingOutPair_e62740* outPair)
 
 {

@@ -279,7 +279,7 @@ struct RefObject
 {
     virtual void Acquire();
     virtual void ReleaseObject();
-    volatile long refCount;
+    long refCount;
 
     void DecRefCount()
     {
@@ -309,7 +309,6 @@ struct SharedRef
 extern int DAT_01098064;
 
 extern "C" void _ReadWriteBarrier();
-#pragma intrinsic(_ReadWriteBarrier)
 
 // @fnv 0x00a45b60
 // src: GUESS 0x00a45b60 (confidence: low)
@@ -345,7 +344,7 @@ struct UVControllerConstruction : NiUVController
         *(void**)this = &DAT_01098064;
         *(void* volatile*)&m_spUVData.m_pObject = 0;
         _ReadWriteBarrier();
-        *(unsigned short volatile*)&m_usTextureSet = 0;
+        *(unsigned short*)&m_usTextureSet = 0;
         m_uiLastUOffsetIdx = 0;
         m_uiLastVOffsetIdx = 0;
         m_uiLastUTilingIdx = 0;

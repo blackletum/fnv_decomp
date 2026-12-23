@@ -13,8 +13,6 @@
         input->m_uiStreamFlags += input->m_pfnRead(input, &(value), sizeof(value), &componentSize, 1);                 \
     } while (0)
 #undef FNV_READ_SCALAR
-#pragma optimize("", off)
-#pragma optimize("", on)
 
 struct FUN_0045c620
 {

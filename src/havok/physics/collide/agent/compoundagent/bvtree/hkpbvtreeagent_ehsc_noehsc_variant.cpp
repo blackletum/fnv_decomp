@@ -251,7 +251,6 @@ struct S312_Split
     DWORD unk08;
     void setTime()
     {
-        _ReadWriteBarrier();
         volatile DWORD t = (DWORD)__rdtsc();
         m_uiStartTicks = t;
     }

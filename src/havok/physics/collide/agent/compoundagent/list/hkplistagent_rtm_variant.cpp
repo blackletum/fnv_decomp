@@ -145,7 +145,7 @@ void hkpListAgent::vf03(const hkpCdBody& bodyA, const hkpCdBody& bodyB,
     *out = (unsigned int)dst + ((count * 4 + 0x83) & 0xffffff80);
     int n = 0;
     unsigned int mask = 1;
-    for (int i = 0; i < count; ++i, *(volatile unsigned int*)& mask = _rotl(*(volatile unsigned int*)&mask, 1))
+    for (int i = 0; i < count; ++i, *(unsigned int*)& mask = _rotl(*(unsigned int*)&mask, 1))
     {
         if (bits->enabled(i, mask))
             dst[n++] = i;

@@ -214,8 +214,8 @@ struct e2f910_Stream
 
 extern "C" e2f910_Cls* e2f910_obj(void);
 
-volatile int g_e2f910_a2 = 0;
-volatile int g_e2f910_a4 = 0;
+int g_e2f910_a2 = 0;
+int g_e2f910_a4 = 0;
 e2f910_Stream* volatile g_e2f910_stream = 0;
 
 // @fnv 0x00e2f910
@@ -320,7 +320,7 @@ void __cdecl hkInverseWaveletTransform(float* out, int nValues);
 // pdb: _decompress | hkaWaveletCompressedAnimation.obj | retail, call graph, high
 // pdb params: params, outputData
 // pdb locals: qDesc, bDesc
-static __declspec(noinline) void _decompress(float* params, WBlk outputData)
+static void _decompress(float* params, WBlk outputData)
 {
     int lv = 0;
 
@@ -487,7 +487,7 @@ float __cdecl hkaWaveletCompressedAnimation_SwapFloatByteOrder(float f)
 
 // @fnv 0x00e2f9d0
 // src: GUESS 0x00e2f9d0 (confidence: high)
-static __declspec(noinline) unsigned short hkaWaveletCompressedAnimation_SwapUnsignedShortByteOrder(unsigned short usValue)
+static unsigned short hkaWaveletCompressedAnimation_SwapUnsignedShortByteOrder(unsigned short usValue)
 {
     union U { unsigned short w; unsigned char b[2]; } u;
     u.b[0] = (unsigned char)(usValue >> 8);
@@ -559,7 +559,7 @@ inline unsigned short SwapShortE2(unsigned short v) {
     union { unsigned short s; unsigned int u; } value;
     value.s = v;
     struct { unsigned char first, second; } b;
-    b.first = (unsigned char)(*(volatile unsigned int*)&value >> 8);
+    b.first = (unsigned char)(*(unsigned int*)&value >> 8);
     b.second = (unsigned char)value.u;
     return *(unsigned short*)&b;
 }
@@ -1300,7 +1300,7 @@ public:
 };
 
 // src: XBOX_PDB 0x00e307b0
-static __declspec(noinline) float* retrieveFromCache(CacheCtrlE30** cache, e2f910_Cls* poseIdx, unsigned int frame, unsigned int numD)
+static float* retrieveFromCache(CacheCtrlE30** cache, e2f910_Cls* poseIdx, unsigned int frame, unsigned int numD)
 {
     MonSplitE30(DAT_010eb370);
     int key = poseIdx->vf40(frame);

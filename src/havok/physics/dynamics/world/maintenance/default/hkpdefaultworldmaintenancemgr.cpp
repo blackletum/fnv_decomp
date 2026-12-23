@@ -77,15 +77,15 @@ struct TraceBuffer
 };
 struct TraceEntry16
 {
-    volatile unsigned int type;
-    volatile unsigned int timestamp;
+    unsigned int type;
+    unsigned int timestamp;
     unsigned int unk08;
-    volatile unsigned int detail;
+    unsigned int detail;
 };
 struct TraceEntry12
 {
-    volatile unsigned int type;
-    volatile unsigned int timestamp;
+    unsigned int type;
+    unsigned int timestamp;
     unsigned int unk08;
 };
 struct FUN_00d0b280_cls

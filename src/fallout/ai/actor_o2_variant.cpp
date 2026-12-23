@@ -302,13 +302,13 @@ struct FixedStr
     FixedStr(const FixedStr& o)
     {
         if (o.h != EmptyFS)
-            InterlockedIncrement((long volatile*)(o.h - 8));
+            InterlockedIncrement((long*)(o.h - 8));
         h = o.h;
     }
     ~FixedStr()
     {
         if (h != EmptyFS)
-            InterlockedDecrement((long volatile*)(h - 8));
+            InterlockedDecrement((long*)(h - 8));
     }
     bool Equals(const char*) const;
 };
@@ -2352,7 +2352,7 @@ void RagdollCtl::bhkRagdollController_DisableRagdollAnim(bool abUpdateConstraint
 
 // @fnv 0x00c7f4a0
 // src: HAVOK_LIB 0x00c7f4a0
-static __declspec(noinline) unsigned char* hkVector4isOk(unsigned char* out, const float* src, int count)
+static unsigned char* hkVector4isOk(unsigned char* out, const float* src, int count)
 {
     int i = 0;
     if (count > 0)
@@ -2676,7 +2676,7 @@ extern int DAT_0109b220;
 inline bhkRagdollController::FixedStr9::~FixedStr9()
 {
     if (m_h != (char*)DAT_0109b220)
-        InterlockedDecrement((long volatile*)(m_h - 8));
+        InterlockedDecrement((long*)(m_h - 8));
 }
 inline bhkRagdollController::PolyArr::~PolyArr()
 {
@@ -3238,7 +3238,7 @@ typedef unsigned char u8;
 
 struct RagdollAnimationResetView
 {
-    __declspec(noinline) void hkaRagdollRigidBodyController_reinitialize();
+    void hkaRagdollRigidBodyController_reinitialize();
 };
 
 struct RagdollAnimBodyView

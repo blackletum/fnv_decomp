@@ -12,7 +12,7 @@
 #include "../../../../../../include/hkError.h"
 #include "../../../../../../include/hkOstream.h"
 
-__declspec(noinline) int __cdecl FindKeyInterval(int iLast, int iDegree, int iParam, const hkUint8* pKnots)
+int __cdecl FindKeyInterval(int iLast, int iDegree, int iParam, const hkUint8* pKnots)
 {
     hkUint8 ucParam = (hkUint8)iParam;
     if (ucParam >= pKnots[iLast + 1])

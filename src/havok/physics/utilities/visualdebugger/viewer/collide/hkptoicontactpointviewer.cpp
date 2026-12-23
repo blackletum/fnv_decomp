@@ -531,7 +531,7 @@ __forceinline LocalM128 splat(float s) {
 // pdb: hkToiContactPointViewer_displayArrow | hkpToiContactPointViewer.obj | retail, upstream name already matches, high
 // pdb params: handler, from, dir, color, id, tag
 // pdb locals: p1, p0, to, ort
-static __declspec(noinline) void hkToiContactPointViewer_displayArrow(Handler* handler, hkVector4* from, hkVector4* dir, int color, int id, int tag) {
+static void hkToiContactPointViewer_displayArrow(Handler* handler, hkVector4* from, hkVector4* dir, int color, int id, int tag) {
     float lenSq;
 
     _mm_store_ss(&lenSq, lengthSquared3(dir->v));

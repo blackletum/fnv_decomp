@@ -873,7 +873,6 @@ __forceinline void copyCount840(int* a,const int* b){_ReadWriteBarrier();*a=*b;}
 __forceinline hkAabb::hkAabb() {}
 __forceinline void hkAabb::assign(const hkAabb& other) throw() {
  reinterpret_cast<__m128&>(m_kMinimumCorner.x)=reinterpret_cast<const __m128&>(other.m_kMinimumCorner.x);
- _ReadWriteBarrier();
  reinterpret_cast<__m128&>(m_kMaximumCorner.x)=reinterpret_cast<const __m128&>(other.m_kMaximumCorner.x);
 }
 static __forceinline void setVector(Vec4& v, float x, float y, float z, float w = 0.0f) { quad(v) = _mm_setr_ps(x, y, z, w); }

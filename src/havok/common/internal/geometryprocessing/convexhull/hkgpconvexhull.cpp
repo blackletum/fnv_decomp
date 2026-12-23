@@ -1248,8 +1248,8 @@ class FUN_00d74d40_cls
 public:
     unsigned char m_00;
     float m_04;
-    volatile unsigned char m_08;
-    volatile unsigned char m_09;
+    unsigned char m_08;
+    unsigned char m_09;
     volatile unsigned char m_0a;
     volatile unsigned char m_0b;
     volatile unsigned char m_0c;
@@ -1287,7 +1287,7 @@ struct FUN_00d74d70_cls {
 // @fnv 0x00d74d70
 // src: HAVOK_LIB 0x00d74d70
 FUN_00d74d70_cls* FUN_00d74d70_cls::hkgpConvexHull_SimplifyConfig_SimplifyConfig() {
-    volatile int* p00 = (volatile int*)&m_00;
+    volatile int* p00 = (int*)&m_00;
     *p00 = -1;
     m_04 = 1;
     volatile float* p08 = &m_08;
@@ -2812,7 +2812,7 @@ S00d78b90_Node* hkgpConvexHull_volumeSimplify(S00d78b90_Store* hull, float thres
             }
             float v = ((S00d78b90_Node2*)node)->hkgpConvexHull_getVolume();
             float r = (v - f) / f;
-            volatile float fAbsRatio = (float)fabs(r);
+            float fAbsRatio = (float)fabs(r);
             if (fAbsRatio < threshold) {
                 S00d78b90_Node* old = best;
                 best = node;
@@ -3642,7 +3642,7 @@ struct SplitObject {
     ChildData* data;
     int hkgpConvexHull_getNumPlanes();
     const hkVec4& hkgpConvexHull_getPlane(int);
-    __declspec(noinline) int GetInnerField1A8();
+    int GetInnerField1A8();
     int ForwardCall_00d762f0();
     float hkgpConvexHull_getVolume();
 };

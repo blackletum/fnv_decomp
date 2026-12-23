@@ -258,7 +258,7 @@ struct S00d5bb80_hkSphere
 // pdb: lineMinimize | hkGeometryUtility.obj | debug, object-file run extension, low
 // pdb params: vertexArray, numVertices, striding, axes, stepIn, direction, maxIter
 // pdb locals: tempAxes
-static __declspec(noinline) S00d5bb80_hkSphere
+static S00d5bb80_hkSphere
     Object_ProcessAndReturnValue_00d5bb80(const S00d5bb80_hkVector4& a, const S00d5bb80_hkVector4& b, const S00d5bb80_hkVector4& c, float radius)
 {
     S00d5bb80_hkVector4 ab;
@@ -288,7 +288,7 @@ static __declspec(noinline) S00d5bb80_hkSphere
 S00d5bb80_hkVector4* volatile g_a;
 S00d5bb80_hkVector4* volatile g_b;
 S00d5bb80_hkVector4* volatile g_c;
-volatile float g_r;
+float g_r;
 S00d5bb80_hkSphere g_out;
 void CallTarget_d5bb80()
 {

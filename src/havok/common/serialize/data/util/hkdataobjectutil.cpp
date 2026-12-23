@@ -3906,7 +3906,6 @@ RetDC4430 DC4430_Class::Copier_findOrCopy(Arg1* obj, int owningReference) throw(
         ret = 0;
     }
 
-    _ReadWriteBarrier();
     result.second = 0;
     if (!obj->hkDataObject_isNull())
     {

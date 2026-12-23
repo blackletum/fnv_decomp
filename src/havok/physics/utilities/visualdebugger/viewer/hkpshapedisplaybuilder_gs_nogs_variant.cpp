@@ -76,7 +76,7 @@ struct Node
     int unk08;
     int unk0c;
     int unk10;
-    __declspec(noinline) void resetX();
+    void resetX();
     void applyX(void* shape, Mat4* transform, XfResult* displayGeometries);
     void hkpShapeDisplayBuilder_buildDisplayGeometries(void* shape, XfResult* displayGeometries);
 };

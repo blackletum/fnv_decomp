@@ -1068,7 +1068,7 @@ struct S_00c44d90_Cls {
     void (__cdecl *m_pfnWork)(int, int);
     int* m_pArg;
     unsigned int m_uiCount;
-    volatile long m_lIndex;
+    long m_lIndex;
 };
 void __cdecl RunWorkItems(S_00c44d90_Cls* pParam);
 class NiStream;
@@ -3447,7 +3447,7 @@ public:
     int unkA8;
     int unkAC;
 };
-struct Ref462f0 { void* vtable; volatile long references; };
+struct Ref462f0 { void* vtable; long references; };
 struct Slot462f0 { Ref462f0* p; Slot462f0& AssignRefCounted(const Slot462f0&); };
 extern Ref462f0* DAT_01202e14;
 extern unsigned int DAT_01202e18;
@@ -3742,7 +3742,7 @@ struct Lock5b
 struct RefObj {
     int unk00;
     int unk04;
-    volatile long m_iObjectReferenceCount;
+    long m_iObjectReferenceCount;
 };
 struct NodeKey {
     int a;
@@ -3880,7 +3880,7 @@ FUN_00c5fd30* Owner30::CreateMorphData(int kCloning)
 
 extern "C" __declspec(dllimport) unsigned long __stdcall WaitForSingleObject(void* hHandle, unsigned long dwMilliseconds);
 struct SemaphoreC44 {
-    volatile long m_lCount;
+    long m_lCount;
     void* m_pSemaphore;
 };
 struct WorkerC44 {
@@ -4674,7 +4674,7 @@ struct S00c5cd80_Scratch {
 struct Node_00c5e080 {
     virtual void vfunc00();
     virtual void DeleteThis();
-    volatile long m_uiRefCount; // offset 4
+    long m_uiRefCount; // offset 4
     char pad08[0x28];           // 0x08..0x2f
     unsigned int m_uiValue1;     // 0x30
 };

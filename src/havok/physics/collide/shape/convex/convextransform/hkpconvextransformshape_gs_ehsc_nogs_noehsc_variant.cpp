@@ -96,7 +96,6 @@ struct Cls_00d5d800
 extern "C" unsigned long DAT_0126835c;
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long);
 extern "C" unsigned __int64 __rdtsc(void);
-extern "C" void _ReadWriteBarrier(void);
 extern const char str_010d1074[];
 extern const char str_010c41f8[];
 struct hkVector4Rot : public hkVector4
@@ -171,8 +170,7 @@ static __forceinline void timer_begin(const char* name)
     if (ptr < stream->m_capacityMinus16.m_storage)
     {
         *(const char**)ptr = name;
-        _ReadWriteBarrier();
-        volatile unsigned int t = (unsigned int)__rdtsc();
+        unsigned int t = (unsigned int)__rdtsc();
         *(unsigned int*)(ptr + 4) = t;
         ptr += 12;
         stream->m_end.m_storage = ptr;

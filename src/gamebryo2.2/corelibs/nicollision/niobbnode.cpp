@@ -679,7 +679,6 @@ int OBBLeaf::NiOBBNode_BoxBoxCollision(OBBLeaf* pTestNode, int pkRoot0, int pkRo
     return 0;
 }
 
-extern "C" void _ReadWriteBarrier(void);
 struct Depth
 {
     int value;
@@ -764,7 +763,6 @@ int RayTree::Intersect(RayTree* pOther, void* a2, void* a3, void* a4, void* a5, 
             if (!child || !m_0x84)
             {
                 int result = NiOBBNode_BoxBoxCollision(pOther, a2, a3, a4, a5, a10);
-                _ReadWriteBarrier();
                 return result;
             }
             static_cast<volatile int&>(aiDepthA) = aiDepthA - 1;

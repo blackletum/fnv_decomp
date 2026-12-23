@@ -125,7 +125,7 @@ __declspec(align(16)) extern const float DAT_010c44d0[4];
 
 // @fnv 0x00e3b680
 // src: GUESS 0x00e3b680 (confidence: low)
-static __declspec(noinline) void Object_UpdateFields_00e3b680(const Vec4& b, const Vec4& a, Vec4& r)
+static void Object_UpdateFields_00e3b680(const Vec4& b, const Vec4& a, Vec4& r)
 {
     {
         __m128 v1 = reinterpret_cast<const __m128&>(a);

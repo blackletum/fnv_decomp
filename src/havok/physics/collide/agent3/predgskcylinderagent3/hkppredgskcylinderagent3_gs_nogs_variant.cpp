@@ -357,8 +357,7 @@ void profile(const char* label)
     if (cursor < t->end)
     {
         cursor[0] = (unsigned int)label;
-        _ReadWriteBarrier();
-        volatile unsigned int ticks = (unsigned int)__rdtsc();
+        unsigned int ticks = (unsigned int)__rdtsc();
         cursor[1] = ticks;
         cursor += 3;
         t->current = (unsigned int*)cursor;

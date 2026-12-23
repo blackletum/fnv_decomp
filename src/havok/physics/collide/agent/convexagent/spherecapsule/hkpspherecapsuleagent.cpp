@@ -176,7 +176,7 @@ extern char DAT_010ce81c;
 struct AgentDispatchDescriptor {
     const void* dispatchTable;
     unsigned char isFlipped;
-    volatile unsigned int tag;
+    unsigned int tag;
 };
 struct CollisionDispatcher {
     void hkpSphereCapsuleAgent_getPenetrations(void* bodyB, void* bodyA, void* input, AgentDispatchDescriptor* descriptor);
@@ -316,7 +316,7 @@ void hkpSphereCapsuleAgent_staticGetPenetrations(const S_00d3ef70_CdBody& bodyA,
         SphCap_Mon* mon = (SphCap_Mon*)TlsGetValue(DAT_0126835c);
         char* pos = mon->m_kRayEnd;
         if (pos < mon->m_capMinus16) {
-            volatile unsigned int ticks;
+            unsigned int ticks;
             SphCap_Timer* t = (SphCap_Timer*)pos;
             t->m_name = str_010cf158;
             { unsigned int ticks;
@@ -379,7 +379,7 @@ t->m_ticks = ticks; }
         SphCap_Mon* mon = (SphCap_Mon*)TlsGetValue(DAT_0126835c);
         char* pos = mon->m_kRayEnd;
         if (pos < mon->m_capMinus16) {
-            volatile unsigned int ticks;
+            unsigned int ticks;
             SphCap_Timer* t = (SphCap_Timer*)pos;
             t->m_name = str_010c41f8;
             { unsigned int ticks;

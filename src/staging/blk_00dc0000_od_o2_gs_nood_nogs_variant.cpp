@@ -135,7 +135,7 @@ extern __m128 DAT_010c44d0;
 
 // @fnv 0x00dd2fd0
 // src: GUESS 0x00dd2fd0 (confidence: low)
-static __declspec(noinline) void hkSimdReal_ComputeValues_00dd2fd0(hkSimdReal* self, __m128* out, __m128* a1, __m128* a2)
+static void hkSimdReal_ComputeValues_00dd2fd0(hkSimdReal* self, __m128* out, __m128* a1, __m128* a2)
 {
     __m128 d = _mm_sub_ps(*a1, self->m_vValue);
     __m128 r = _mm_rcp_ps(d);

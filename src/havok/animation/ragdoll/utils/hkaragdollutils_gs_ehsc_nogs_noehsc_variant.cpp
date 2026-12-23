@@ -132,7 +132,7 @@ struct Quaternion
     {
         return value;
     }
-    __declspec(noinline) void setMul(const Quaternion*, const Quaternion*) throw();
+    void setMul(const Quaternion*, const Quaternion*) throw();
 };
 
 extern unsigned int DAT_011c16bc;

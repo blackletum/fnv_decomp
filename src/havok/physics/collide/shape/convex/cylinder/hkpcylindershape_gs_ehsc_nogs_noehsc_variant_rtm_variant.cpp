@@ -40,7 +40,7 @@ extern char DAT_010305a8;
 extern char DAT_010d0f1c;
 extern float DAT_011b5be8;
 // src: HAVOK_LIB 0x00d571d0
-static __declspec(noinline) float minValueRoundedUpTo1()
+static float minValueRoundedUpTo1()
 {
     return 0.0f;
 }

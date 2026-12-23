@@ -423,7 +423,7 @@ void __thiscall Cls_00d21fc0::CopyData_00d21fc0(__m128* a, int b, int c, int d, 
     memcpy(&n, &m_uiValueCount, sizeof(n));
     __m128 nv = _mm_load_ps(&n(0));
     __m128 p = _mm_mul_ps(a[1], nv);
-    int iOut = *(volatile int*)&out;
+    int iOut = *(int*)&out;
     __m128 s = _mm_add_ss(_mm_shuffle_ps(p, p, 0x55), p);
     __m128 r = _mm_add_ss(_mm_shuffle_ps(p, p, 0xaa), s);
     __m128 t = _mm_sub_ps(nv, _mm_mul_ps(_mm_shuffle_ps(r, r, 0), nv));

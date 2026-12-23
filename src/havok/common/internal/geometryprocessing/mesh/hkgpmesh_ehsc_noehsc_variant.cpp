@@ -880,7 +880,7 @@ struct FUN_00e1b750
 {
     int* vtable;
     short unk04;
-    volatile short active06;
+    short active06;
     volatile int f08, f0c, f10, f14, f18;
     int unk1c;
     volatile int f20, f24, f28, f2c, f30;
@@ -897,7 +897,7 @@ struct FUN_00e1b750
     int unkf8;
     int unkfc;
     int unk100;
-    volatile float f104;
+    float f104;
     float f108, f10c;
     FUN_00e1b750();
     void ResetState();
@@ -1871,7 +1871,7 @@ class CC0280Stream
     virtual void Unk_00();
     virtual int Write(const void* pvData, int iSize);
 };
-static __declspec(noinline) void CC0280WriteString(CC0280Stream* sb, const char* s)
+static void CC0280WriteString(CC0280Stream* sb, const char* s)
 {
     int iLen = 0;
     while (s[iLen])
@@ -3079,10 +3079,10 @@ static __forceinline float SceneDot3(const SceneVec* a, const SceneVec* b)
 }
 static __forceinline void SceneCopyBone(volatile SceneVec* dst, const SceneBone* b)
 {
-    *(volatile unsigned int*)&dst->x = *(const unsigned int*)&b->m_10.x;
-    *(volatile unsigned int*)&dst->y = *(const unsigned int*)&b->m_10.y;
-    *(volatile unsigned int*)&dst->z = *(const unsigned int*)&b->m_10.z;
-    *(volatile unsigned int*)&dst->w = *(const unsigned int*)&b->m_10.w;
+    *(unsigned int*)&dst->x = *(const unsigned int*)&b->m_10.x;
+    *(unsigned int*)&dst->y = *(const unsigned int*)&b->m_10.y;
+    *(unsigned int*)&dst->z = *(const unsigned int*)&b->m_10.z;
+    *(unsigned int*)&dst->w = *(const unsigned int*)&b->m_10.w;
 }
 struct TriAreaGreater
 {

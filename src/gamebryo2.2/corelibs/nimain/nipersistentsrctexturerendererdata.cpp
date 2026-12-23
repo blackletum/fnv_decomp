@@ -65,11 +65,11 @@ void NiPersistentSrcTextureRendererData::LinkPalette(NiStream& kStream)
     NiPalette* pkOld = m_spPalette;
     if (pkOld != pkPalette)
     {
-        if (pkOld && InterlockedDecrement((long volatile*)&pkOld->m_uiRefCount) == 0)
+        if (pkOld && InterlockedDecrement((long*)&pkOld->m_uiRefCount) == 0)
             pkOld->DeleteThis();
         m_spPalette = pkPalette;
         if (pkPalette)
-            InterlockedIncrement((long volatile*)&pkPalette->m_uiRefCount);
+            InterlockedIncrement((long*)&pkPalette->m_uiRefCount);
     }
 }
 

@@ -162,7 +162,7 @@ struct SphereMeshBuilder
 // @fnv 0x00e0b360
 // src: HAVOK_SRC 0x00e0b360
 // pdb: hkDisplaySphere::buildGeometry | hkDisplaySphere.obj | retail, upstream name already matches, high
-__declspec(noinline) void SphereMeshBuilder::hkDisplaySphere_buildGeometry()
+void SphereMeshBuilder::hkDisplaySphere_buildGeometry()
 {
     SphereBuildMemory* holder = hkMemoryRouter_getInstance();
     SphereBuildGeometry* raw = (SphereBuildGeometry*)holder->m_10->Alloc(0x18);

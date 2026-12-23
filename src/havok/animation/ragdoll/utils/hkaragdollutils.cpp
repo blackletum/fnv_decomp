@@ -1038,7 +1038,7 @@ static __forceinline ErrorIface* GetError()
 // pdb: moveRigidBodyPivot | hkaRagdollUtils.obj | retail, upstream name already matches, high
 // pdb params: rigidBody, localFromBone
 // pdb locals: worldFromBone, boneFromLocal, originalCenterOfMassWS, worldFromLocal, wasEnabled, theTransform, options, results, newTransform, newCenterOfMassLS
-static __declspec(noinline) int moveRigidBodyPivot(const hkQsXform& rigidBody, Body* localFromBone)
+static int moveRigidBodyPivot(const hkQsXform& rigidBody, Body* localFromBone)
 {
     if (rigidBody.ProcessAndReturnValue_00ce5120(DAT_01268700, DAT_01017d00).m_cBooleanValue == 0)
     {
@@ -1081,9 +1081,9 @@ static __declspec(noinline) int moveRigidBodyPivot(const hkQsXform& rigidBody, B
     }
     return 0;
 }
-volatile int g_inT;
-volatile int g_inBody;
-volatile int g_out;
+int g_inT;
+int g_inBody;
+int g_out;
 void CallTarget_ce9880()
 {
     g_out = moveRigidBodyPivot(*(const hkQsXform*)g_inT, (Body*)g_inBody);

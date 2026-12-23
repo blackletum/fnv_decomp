@@ -306,7 +306,7 @@ static __forceinline FourFloats RefineReciprocal(__m128 difference) {
 }
 
 // src: XBOX_PDB 0x00dd3120
-static __declspec(noinline) int hkpProcessFlyingColors(const FourFloats* mask, const FourFloats* start, const FourFloats* end) {
+static int hkpProcessFlyingColors(const FourFloats* mask, const FourFloats* start, const FourFloats* end) {
 
     __m128 less=_mm_and_ps(_mm_cmpgt_ps(end->getQuad(),start->getQuad()),mask->getQuad());
 

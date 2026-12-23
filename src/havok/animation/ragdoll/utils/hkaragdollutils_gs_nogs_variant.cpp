@@ -167,7 +167,7 @@ struct Owner390
 // pdb: _accessConstraintPivotB | hkaRagdollUtils.obj | retail, upstream name already matches, high
 // pdb params: constraint
 // pdb locals: assertBuf, ostr
-static __declspec(noinline) void* _accessConstraintPivotB(Owner390* constraint)
+static void* _accessConstraintPivotB(Owner390* constraint)
 {
     Constraint390* data = constraint->data;
     switch (data->GetType())

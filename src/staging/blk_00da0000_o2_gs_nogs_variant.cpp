@@ -828,7 +828,7 @@ void* __cdecl hkLogger_nullLogger();
 
 // @fnv 0x00db0dc0
 // src: GUESS 0x00db0dc0 (confidence: low)
-static __declspec(noinline) void Object_UpdateFields_00db0dc0(float* pFirst, float* pSecond, int idxFirst, int idxSecond,
+static void Object_UpdateFields_00db0dc0(float* pFirst, float* pSecond, int idxFirst, int idxSecond,
                                               unsigned char* pOut)
 {
     __declspec(align(16)) Vec4 first;
@@ -853,11 +853,11 @@ static __declspec(noinline) void Object_UpdateFields_00db0dc0(float* pFirst, flo
     pOut[1] = (unsigned char)((((~maskSecond) & 7) << 4) + idxSecond);
 }
 
-volatile int gA;
-volatile int gB;
-volatile int gI;
-volatile int gJ;
-volatile int gO;
+int gA;
+int gB;
+int gI;
+int gJ;
+int gO;
 
 void drive_db0dc0(void)
 {
@@ -964,7 +964,7 @@ struct RowTable
 // pdb note: debug build links it to hkGskManifold_verify
 // pdb params: work, feature, out
 // pdb locals: dots
-static __declspec(noinline) int Object_ProcessAndReturnValue_00dad340(const dad340_quad* q, const RowTable* table, __m128* out)
+static int Object_ProcessAndReturnValue_00dad340(const dad340_quad* q, const RowTable* table, __m128* out)
 {
     const char* rows = (const char*)table;
     unsigned i0 = q->idx04;
@@ -1038,7 +1038,7 @@ static __declspec(noinline) int Object_ProcessAndReturnValue_00dad340(const dad3
 extern "C" const RowTable* get_rows();
 extern "C" dad340_quad* get_quad();
 extern "C" __m128* get_output();
-volatile int dad340_result;
+int dad340_result;
 void dad340_drive()
 {
     dad340_result = Object_ProcessAndReturnValue_00dad340(get_quad(), get_rows(), get_output());

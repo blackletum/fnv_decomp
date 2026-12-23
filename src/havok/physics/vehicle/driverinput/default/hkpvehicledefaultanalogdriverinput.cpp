@@ -122,7 +122,7 @@ float FUN_00e43540_cls::hkpVehicleDefaultAnalogDriverInput_calcAcceleratorInput(
     {
         return 0.0f;
     }
-    volatile float r = (float)(v * -1.0);
+    float r = (float)(v * -1.0);
     return r;
 }
 

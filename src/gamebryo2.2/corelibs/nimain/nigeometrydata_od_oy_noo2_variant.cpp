@@ -4,8 +4,6 @@
 // to their real unit once identified.
 
 #include "nigeometrydata_decls.h"
-#pragma optimize("", off)
-#pragma optimize("", on)
 
 namespace s4a5200 {
 

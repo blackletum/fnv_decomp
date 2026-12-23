@@ -1661,7 +1661,7 @@ struct T
 void T::bhkTriSampledHeightFieldBvTreeShape_SaveBinary(void* arStream)
 {
     char local;
-    volatile unsigned int* data = (volatile unsigned int*)Query(&local);
+    volatile unsigned int* data = (unsigned int*)Query(&local);
     unsigned char* context = (unsigned char*)arStream;
     if (context[0x1e4] != 1)
     {

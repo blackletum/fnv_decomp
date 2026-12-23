@@ -4,8 +4,8 @@
 
 
 extern char* _EmptyFS;
-extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long volatile*);
-extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long volatile*);
+extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long*);
+extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long*);
 struct PlaceHolder
 {
     char _pad[0x24];
@@ -23,9 +23,9 @@ void PlaceHolder::NiShaderConstantMapEntry_SetVariableName(char*& kHandle)
     if (m_h != pkSrc)
     {
         if (pkSrc != _EmptyFS)
-            InterlockedIncrement((long volatile*)(pkSrc - 8));
+            InterlockedIncrement((long*)(pkSrc - 8));
         if (m_h != _EmptyFS)
-            InterlockedDecrement((long volatile*)(m_h - 8));
+            InterlockedDecrement((long*)(m_h - 8));
         m_h = pkSrc;
     }
 }

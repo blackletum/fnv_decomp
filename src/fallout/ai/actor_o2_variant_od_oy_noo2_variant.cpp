@@ -179,13 +179,13 @@ struct FixedStr
     FixedStr(const FixedStr& o)
     {
         if (o.h != EmptyFS)
-            InterlockedIncrement((long volatile*)(o.h - 8));
+            InterlockedIncrement((long*)(o.h - 8));
         h = o.h;
     }
     ~FixedStr()
     {
         if (h != EmptyFS)
-            InterlockedDecrement((long volatile*)(h - 8));
+            InterlockedDecrement((long*)(h - 8));
     }
     bool Equals(const char*) const;
 };

@@ -36,8 +36,8 @@ void __cdecl hkpConstraintSolverSetup_subSolve(hkpConstraintSolverResources* s, 
         s->m_schemas[0].m_pValues = s->m_schemas[0].m_pRayStart;
         s->m_schemas[1].m_pValues = s->m_schemas[1].m_pRayStart;
     }
-    volatile float* p = reinterpret_cast<volatile float*>(s->m_schemas[2].m_pValues);
-    while (p < reinterpret_cast<volatile float*>(s->m_schemas[2].m_pTileTemplate))
+    volatile float* p = reinterpret_cast<float*>(s->m_schemas[2].m_pValues);
+    while (p < reinterpret_cast<float*>(s->m_schemas[2].m_pTileTemplate))
     {
         *p = 0.0f;
         ++p;

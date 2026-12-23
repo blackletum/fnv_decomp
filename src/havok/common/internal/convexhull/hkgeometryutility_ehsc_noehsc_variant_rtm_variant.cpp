@@ -171,7 +171,7 @@ extern "C" LocalM128 _mm_sqrt_ss(LocalM128);
 extern "C" LocalM128 _mm_sub_ps(LocalM128, LocalM128);
 extern const float DAT_01012054;
 // src: GUESS 0x00d5bb10 (confidence: low)
-static __declspec(noinline) Vec4* Hkgeometryutilityfull_UpdateState_00d5bb10(Vec4* res, Vec4* p0, Vec4* p1, float t)
+static Vec4* Hkgeometryutilityfull_UpdateState_00d5bb10(Vec4* res, Vec4* p0, Vec4* p1, float t)
 {
     res->x = 0.0f;
     Vec4 a = *p0;
@@ -180,7 +180,7 @@ static __declspec(noinline) Vec4* Hkgeometryutilityfull_UpdateState_00d5bb10(Vec
     return res;
 }
 // src: GUESS 0x00d5bb80 (confidence: low)
-static __declspec(noinline) Vec4* Object_ProcessAndReturnValue_00d5bb80(Vec4* res, Vec4* p0, Vec4* p1, Vec4* p2, float t)
+static Vec4* Object_ProcessAndReturnValue_00d5bb80(Vec4* res, Vec4* p0, Vec4* p1, Vec4* p2, float t)
 {
     res->x = 0.0f;
     Vec4 a = *p0;
@@ -189,7 +189,7 @@ static __declspec(noinline) Vec4* Object_ProcessAndReturnValue_00d5bb80(Vec4* re
     return res;
 }
 // src: GUESS 0x00d5bce0 (confidence: low)
-static __declspec(noinline) Vec4* Object_ComputeValue_00d5bce0(Vec4* res, Vec4* p0, Vec4* p1, Vec4* p2, Vec4* p3, float t)
+static Vec4* Object_ComputeValue_00d5bce0(Vec4* res, Vec4* p0, Vec4* p1, Vec4* p2, Vec4* p3, float t)
 {
     res->x = 0.0f;
     Vec4 a = *p0;
@@ -358,7 +358,7 @@ static __forceinline float MeanCovarea(LocalM128 e0, LocalM128 e1)
 // pdb: getMeanAndCovariance | hkGeometryUtility.obj | retail, upstream name already matches, high
 // pdb params: vertexArray, numVertices, striding, cov, mu, perturb
 // pdb locals: mbuffer, Ak, r, q, mh, p, randvec, prng
-extern "C" __declspec(noinline) void __cdecl getMeanAndCovariance(const void* vertexArray, int numVertices, MeanCovObbStride striding,
+extern "C" void __cdecl getMeanAndCovariance(const void* vertexArray, int numVertices, MeanCovObbStride striding,
                                                           MeanCovObbRot* cov, Vec4* mu,
                                                           MeanCovObbFlag perturb)
 {

@@ -196,7 +196,7 @@ struct Color
         return ((const float*)this)[index];
     }
 };
-static __declspec(noinline) unsigned int PackChannel(float value, bool adjust, unsigned char alpha)
+static unsigned int PackChannel(float value, bool adjust, unsigned char alpha)
 {
     if (adjust)
         value *= (float)(alpha / 255.0);

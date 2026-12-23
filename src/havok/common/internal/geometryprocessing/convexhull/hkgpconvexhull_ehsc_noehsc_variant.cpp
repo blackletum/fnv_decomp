@@ -912,12 +912,12 @@ class FUN_00d74d40_cls
   public:
     unsigned char m_00;
     float m_04;
-    volatile unsigned char m_08;
-    volatile unsigned char m_09;
-    volatile unsigned char m_0a;
-    volatile unsigned char m_0b;
-    volatile unsigned char m_0c;
-    volatile unsigned char m_0d;
+    unsigned char m_08;
+    unsigned char m_09;
+    unsigned char m_0a;
+    unsigned char m_0b;
+    unsigned char m_0c;
+    unsigned char m_0d;
 
     FUN_00d74d40_cls* hkgpConvexHull_BuildConfig_BuildConfig();
 };

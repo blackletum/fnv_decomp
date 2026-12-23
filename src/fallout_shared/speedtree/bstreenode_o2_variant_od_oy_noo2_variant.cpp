@@ -156,7 +156,7 @@ struct S_00c8c390
 struct S_00c8c810_A
 {
     int _0;
-    volatile long _ref;
+    long _ref;
 };
 struct S_00c8c810_B
 {

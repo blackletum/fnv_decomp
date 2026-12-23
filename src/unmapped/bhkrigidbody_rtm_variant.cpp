@@ -851,7 +851,7 @@ struct ScaledBody
     char unkD4;
     void Scale(float afScale);
 };
-__declspec(noinline) void ScaledBody::Scale(float afScale)
+void ScaledBody::Scale(float afScale)
 {
     float s2 = afScale * afScale;
     this->vA0[0] *= afScale;
@@ -1118,7 +1118,7 @@ ListItemC8E* __cdecl NewListItemC8E(NiObject* pkObject);
 class ObjectListC8E
 {
   public:
-    __declspec(noinline) void AddTail(const NiPointer<NiObject>& spRetainedObject)
+    void AddTail(const NiPointer<NiObject>& spRetainedObject)
     {
         ListItemC8E* pkItem = NewListItemC8E(spRetainedObject.m_pObject);
         pkItem->m_pkNext = 0;
@@ -2210,7 +2210,7 @@ struct MemScope
     int saved;
     MemScope()
     {
-        unsigned int index = *(volatile unsigned int*)&DAT_0126fd98;
+        unsigned int index = *(unsigned int*)&DAT_0126fd98;
         block = ((TlsBlock**)__readfsdword(0x2c))[index];
         saved = block->unk2b4;
         block->unk2b4 = 16;

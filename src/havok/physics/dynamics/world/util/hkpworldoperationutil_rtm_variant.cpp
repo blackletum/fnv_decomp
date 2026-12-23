@@ -3072,7 +3072,7 @@ struct S00cb5100_World
     };
 };
 void ProcessSceneCallbacks(S00cb5100_World* w, hkpSimulationIsland* b);
-static __declspec(noinline) hkpSimulationIsland* FindItemForThreshold(S00cb5100_World* w, S00cb5100_Arr* arr, int n,
+static hkpSimulationIsland* FindItemForThreshold(S00cb5100_World* w, S00cb5100_Arr* arr, int n,
                                                                  hkpSimulationIsland* b)
 {
     if (w->size38 == 0 || arr->m_iElementCount == 0)
@@ -3789,7 +3789,7 @@ struct ModeBool
     {}
     void set(bool b)
     {
-        static_cast<volatile bool&>(value) = b;
+        static_cast<bool&>(value) = b;
     }
     bool test() const
     {

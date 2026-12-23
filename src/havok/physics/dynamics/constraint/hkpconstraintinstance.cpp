@@ -278,7 +278,7 @@ static inline void hkDeallocate(void* p, int size) throw()
 // src: XBOX_RETAIL_PDB 0x00cf40b0
 // pdb: hkpConstraintInstance::~hkpConstraintInstance | hkpConstraintInstance.obj | retail, call graph (shared callers), high
 // pdb locals: assertBuf, ostr
-__declspec(noinline) void __fastcall hkpConstraintInstance_dtor(hkpConstraintInstance* self)
+void __fastcall hkpConstraintInstance_dtor(hkpConstraintInstance* self)
 {
     *(void**)self = &DAT_010cc040;
     hkpConstraintCallbackUtil_fireConstraintDeleted(self);

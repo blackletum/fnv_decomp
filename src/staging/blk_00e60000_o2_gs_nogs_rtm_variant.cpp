@@ -3780,7 +3780,7 @@ struct Node
     Item* m_item;
 };
 // src: GAMEBRYO_LIB 0x00e7acb0
-__declspec(noinline) int __cdecl NiDX9SystemDesc_GetBPPFromFormat(int key)
+int __cdecl NiDX9SystemDesc_GetBPPFromFormat(int key)
 {
     switch (key)
     {
@@ -4238,7 +4238,7 @@ void e62ac0_probe_caller(void);
 //   ret
 extern int g_cn;
 extern int g_c2;
-extern float __declspec(noinline) helper()
+extern float helper()
 {
     g_cn = (g_cn * 3) << (g_c2 & 31);
     return 1.0f;
@@ -6860,7 +6860,6 @@ extern "C" void _ReadBarrier();
 static __forceinline void CopySupport_e63770(::LocalM128*& out, int index, const ::LocalM128& source)
 {
     ::LocalM128 value = source;
-    _ReadBarrier();
     out[index] = value;
 }
 
@@ -7142,7 +7141,6 @@ int Solver::ProcessEntries_00e63770(E63Out* out)
                 CopySupport_e63770(m_60, 2, v2->m_10);
                 CopySupport_e63770(m_64, 2, v2->m_20);
 
-                _ReadBarrier();
 
                 m_6c = 3;
                 *(float*)&outEdge = (float)(double)bary.m128_f32[0];

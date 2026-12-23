@@ -2850,12 +2850,12 @@ struct StringTable {
     static void IncRefCount(char* pcHandle)
     {
         if (pcHandle != DAT_0109b220)
-            InterlockedIncrement((long volatile*)(pcHandle - 8));
+            InterlockedIncrement((long*)(pcHandle - 8));
     }
     static void DecRefCount(char* pcHandle)
     {
         if (pcHandle != DAT_0109b220)
-            InterlockedDecrement((long volatile*)(pcHandle - 8));
+            InterlockedDecrement((long*)(pcHandle - 8));
     }
 };
 class FixedStr {
@@ -2886,11 +2886,11 @@ public:
 };
 struct Ptr_e98cb0 {
     NiRefObject* m_p;
-    void Release() { NiRefObject* r = m_p; if (r && InterlockedDecrement((long volatile*)&r->m_uiRefCount) == 0) r->DeleteThis(); }
+    void Release() { NiRefObject* r = m_p; if (r && InterlockedDecrement((long*)&r->m_uiRefCount) == 0) r->DeleteThis(); }
     void Clear() {
         NiRefObject* r = m_p;
         if (r) {
-            if (InterlockedDecrement((long volatile*)&r->m_uiRefCount) == 0) r->DeleteThis();
+            if (InterlockedDecrement((long*)&r->m_uiRefCount) == 0) r->DeleteThis();
             m_p = 0;
         }
     }
@@ -3698,7 +3698,7 @@ extern "C" void* __cdecl memset(void*, int, unsigned int);
 extern "C" void _ReadWriteBarrier();
 void* Object_DispatchCommandFour(unsigned int size);
 struct S00e8fa80_Node {
-    volatile unsigned int key;
+    unsigned int key;
     unsigned char flag;
     void* buffers[5];
     void Initialize() {
@@ -4345,7 +4345,7 @@ struct DirectResource {
 struct TextureSurface {
     virtual void v0();
     virtual unsigned long Release();
-    volatile long references;
+    long references;
     void IncRefCount() { InterlockedIncrement(&references); }
     void DecRefCount() { if (!InterlockedDecrement(&references)) Release(); }
     TextureDescription description;
@@ -4924,7 +4924,7 @@ struct ShaderValidator093 {
 struct PixelComponentReader093 {
     char GetEntryData(int, int*, int*, char*, char*);
 };
-__declspec(noinline) char PixelComponentReader093::GetEntryData(int index, int* type, int* format, char* width, char* flag) {
+char PixelComponentReader093::GetEntryData(int index, int* type, int* format, char* width, char* flag) {
     ShaderRequest093* request = (ShaderRequest093*)this;
     *flag = request->components[index].flag;
     *width = request->components[index].width;

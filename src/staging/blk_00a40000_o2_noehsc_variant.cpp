@@ -1112,7 +1112,7 @@ struct Obj
     virtual void slot0() throw();
     virtual void DeleteThis() throw();
     virtual const NiRTTI* GetType() const throw();
-    volatile long refs;
+    long refs;
     const char* name;
     Obj* controller;
     Obj** extras;

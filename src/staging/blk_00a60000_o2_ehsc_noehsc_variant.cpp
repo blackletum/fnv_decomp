@@ -314,7 +314,7 @@ struct SlotObject
     int m_iObjectReferenceCount;  // +0x04
 };
 extern SlotObject* g_pendingTable[10];
-typedef long(__stdcall* FNV_INTERLOCKED_DECREMENT)(volatile long*);
+typedef long(__stdcall* FNV_INTERLOCKED_DECREMENT)(long*);
 void ReleasePendingTable();
 extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(long volatile* p);
 extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long volatile* p);
@@ -474,10 +474,10 @@ struct FUN_00a69b00
 {
     unsigned int originXBits, originYBits;
     float originZ, extentX, extentY, scaleX, scaleY;
-    volatile unsigned char enabled;
+    unsigned char enabled;
     unsigned char unk1D, unk1E, unk1F;
     int unk20, unk24, unk28, unk2C, unk30, unk34, unk38, unk3C, unk40;
-    volatile int mode;
+    int mode;
     FUN_00a69b00();
 };
 struct FUN_00a69b40_Class
@@ -1623,7 +1623,7 @@ struct FUN_00a7fb80_Class
     int m_18;
     int m_1C;
     int m_20;
-    volatile int m_24;
+    int m_24;
     int m_28;
     int m_2C;
     int m_30;

@@ -58,7 +58,6 @@ static float _getPlaneToSurfaceDistance(int dummy, D31Mgr* mgr);
 float __cdecl S00de3110_Entry();
 
 #include <xmmintrin.h>
-extern "C" void _ReadWriteBarrier();
 extern "C" void _ReadBarrier();
 extern "C" void _WriteBarrier();
 struct Shape;
@@ -349,7 +348,7 @@ static __forceinline void planeDistance(hkArrayBase<PlaneVector>& planes, int in
 extern const Transform DAT_01268370;
 
 // src: XBOX_PDB 0x00de3110
-static __declspec(noinline) float _getPlaneToSurfaceDistance(Shape* shape)
+static float _getPlaneToSurfaceDistance(Shape* shape)
 {
     hkArrayBase<PlaneVector>* source = shape->FUN_00d58d50();
     hkArrayBase<PlaneVector> vertices(FinishingFlag(0));
@@ -373,7 +372,7 @@ static __declspec(noinline) float _getPlaneToSurfaceDistance(Shape* shape)
     return maximum;
 }
 // src: XBOX_PDB 0x00de3200
-static __declspec(noinline) void _addBoundingPlanes(Shape* s, hkArrayBase<PlaneVector>* planes, float radius)
+static void _addBoundingPlanes(Shape* s, hkArrayBase<PlaneVector>* planes, float radius)
 {
     __m128 boundsStorage[sizeof(hkAabb) / sizeof(__m128)];
     hkAabb& bounds = *reinterpret_cast<hkAabb*>(boundsStorage);
@@ -407,7 +406,7 @@ struct ConvexOutput
     OutputShape* FUN_00de1d20(Geometry*);
 };
 // src: HAVOK_LIB 0x00de3360
-static __declspec(noinline) OutputShape* _createConvexDisplayFromPlanes(hkArrayBase<PlaneVector>* planeEqs, const Transform* transform)
+static OutputShape* _createConvexDisplayFromPlanes(hkArrayBase<PlaneVector>* planeEqs, const Transform* transform)
 {
     hkArrayBase<PlaneVector> vertices(FinishingFlag(0));
     vertices.m_data = 0;
@@ -695,6 +694,6 @@ void Processor::hkpConvexRadiusBuilder_buildShapeDisplay(Shape* shape, const Tra
         }
     }
 commonExit:
-    _ReadWriteBarrier();
+    ;
     return;
 }

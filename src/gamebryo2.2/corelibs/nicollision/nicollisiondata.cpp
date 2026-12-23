@@ -1035,7 +1035,7 @@ __forceinline NiPoint3 AddVelocity(const NiPoint3& kA, const NiPoint3& kB)
     return kResult;
 }
 
-__declspec(noinline) NiAVObject* __stdcall FindCollisionParent(NiAVObject* pkObj)
+NiAVObject* __stdcall FindCollisionParent(NiAVObject* pkObj)
 {
     if (pkObj == 0)
         return 0;

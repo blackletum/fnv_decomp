@@ -96,7 +96,7 @@ struct QuaternionVector
 {
     LocalM128 value;
 // src: COMMUNITY 0x00c66320
-    __declspec(noinline) void setMul(const QuaternionVector* left, const QuaternionVector* right)
+    void setMul(const QuaternionVector* left, const QuaternionVector* right)
     {
         LocalM128 a = left->value;
         LocalM128 b = right->value;
@@ -391,8 +391,7 @@ static inline void S00cfac20_timer(const char* name)
     if (p < mon->end)
     {
         *(const char**)p = name;
-        _ReadWriteBarrier();
-        volatile unsigned int t = (unsigned int)__rdtsc();
+        unsigned int t = (unsigned int)__rdtsc();
         *(unsigned int*)(p + 4) = t;
         p += 0xc;
         mon->cur = p;

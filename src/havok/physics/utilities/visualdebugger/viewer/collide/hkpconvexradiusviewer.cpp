@@ -534,7 +534,7 @@ void FUN_00d68e60_cls::hkpConvexRadiusViewer_addWorld(Owner* world)
     {
         ResizeAudioStream((Allocator*)holder->m_pMemoryAllocator, pList, 4);
     }
-    unsigned int idx = *(volatile unsigned int*)&pList->m_uiItemCount;
+    unsigned int idx = *(unsigned int*)&pList->m_uiItemCount;
     void** ppData = pList->m_data;
     void** ppSlot = &ppData[idx];
     *ppSlot = pRecord;

@@ -2419,8 +2419,8 @@ inline void __cdecl ThrowVectorTooLong()
 {
     throw VectorLengthError("vector<T> too long");
 }
-__declspec(noinline) inline char* __cdecl Object_ProcessAndReturnValue_00b10d60(char*, char*, char*, ByteAllocator&);
-__declspec(noinline) inline void __cdecl Runtime_ProcessState_00b10cf0(char*, unsigned int, const char&);
+inline char* __cdecl Object_ProcessAndReturnValue_00b10d60(char*, char*, char*, ByteAllocator&);
+inline void __cdecl Runtime_ProcessState_00b10cf0(char*, unsigned int, const char&);
 inline char* __cdecl Object_ProcessAndReturnValue_00b10a60(char*, char*, char*, ByteAllocator&);
 inline char* __cdecl Object_ProcessAndReturnValue_00b107a0(char*, char*, char*);
 struct ByteAllocator

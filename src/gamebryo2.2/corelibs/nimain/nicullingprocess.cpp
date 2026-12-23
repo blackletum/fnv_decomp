@@ -179,7 +179,7 @@ struct RefObjView
     virtual void vslot34();
     virtual void vslot35(void*);
     virtual void vslot36();
-    volatile long refCount;
+    long refCount;
 };
 struct GlobalMgr
 {

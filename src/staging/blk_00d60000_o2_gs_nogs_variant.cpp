@@ -923,7 +923,7 @@ struct FUN_00d608a0
 int __cdecl hkString_strCmp(int, int);
 struct R
 {
-    volatile char value;
+    char value;
     R(bool b) : value(b)
     {}
 };
@@ -1077,7 +1077,7 @@ struct Z0
     void UpdateFields_00d73400();
 };
 // src: GUESS 0x00d73400 (confidence: low)
-__declspec(noinline) void Z0::UpdateFields_00d73400()
+void Z0::UpdateFields_00d73400()
 {
     m_iUnk00 = 0;
     m_iUnk04 = 0;

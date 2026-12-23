@@ -385,7 +385,7 @@ extern "C" float DAT_0104da48;
 
 // @fnv 0x00cb9170
 // pdb: hkpLimitedHingeConstraintData::Atoms::Atoms | hkpLimitedHingeConstraintData.obj | retail, object-file run extension, low
-__declspec(noinline) hkpLimitedHingeConstraintDataAtoms::hkpLimitedHingeConstraintDataAtoms() throw()
+hkpLimitedHingeConstraintDataAtoms::hkpLimitedHingeConstraintDataAtoms() throw()
 {
     float f = 1.0f;
     m_kTransforms.m_type = 2;

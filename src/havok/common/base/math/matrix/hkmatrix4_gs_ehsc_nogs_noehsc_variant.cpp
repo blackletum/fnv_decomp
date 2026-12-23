@@ -126,7 +126,7 @@ __forceinline void hkMatrix4::setMulAffine(const hkMatrix4& a, const hkMatrix4& 
 }
 
 // src: GUESS 0x00de88a0 (confidence: low)
-__declspec(noinline) void hkMatrix4::ProcessAndReturnValue_00de88a0(const hkSimdReal& s, const hkMatrix4& m)
+void hkMatrix4::ProcessAndReturnValue_00de88a0(const hkSimdReal& s, const hkMatrix4& m)
 {
     m_col0.setMul4(s, m.m_col0);
     m_col1.setMul4(s, m.m_col1);

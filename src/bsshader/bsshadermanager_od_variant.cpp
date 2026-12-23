@@ -98,10 +98,7 @@ extern void (*DAT_011f9f38)(), (*DAT_011f9f3c)();
 extern void (*DAT_011f9f40[16])(), (*DAT_011f9f80[16])();
 extern unsigned int (*BSShaderManager_pObjectTypeCallback)(NiAVObject*); // src: XBOX_RETAIL_PDB 0x011f91ec (old: DAT_011f91ec)
 extern ShadowSceneNode* DAT_011f91c8[4];
-#pragma intrinsic(sin, cos)
 // The shipped setter was built without optimization.
-#pragma optimize("", off)
-#pragma optimize("", on)
 void __cdecl BSShaderManager_SetShadowSceneNode(int idx, ShadowSceneNode* apSSN);
 
 extern ImageSpaceManager* DAT_011f91ac;

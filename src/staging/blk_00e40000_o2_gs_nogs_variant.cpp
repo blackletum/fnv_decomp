@@ -271,18 +271,18 @@ extern "C" int DAT_010e5ff4;
 struct FUN_00e43f30_cls {
     void* volatile m_00;
     unsigned short m_04;
-    volatile unsigned short m_06;
-    volatile float m_08;
-    volatile float m_0c;
-    volatile float m_10;
-    volatile float m_14;
-    volatile float m_18;
-    volatile int m_1c;
-    volatile int m_20;
-    volatile unsigned int m_24;
-    volatile int m_28;
-    volatile int m_2c;
-    volatile unsigned int m_30;
+    unsigned short m_06;
+    float m_08;
+    float m_0c;
+    float m_10;
+    float m_14;
+    float m_18;
+    int m_1c;
+    int m_20;
+    unsigned int m_24;
+    int m_28;
+    int m_2c;
+    unsigned int m_30;
     FUN_00e43f30_cls();
 };
 class BE468B0Base {
@@ -596,7 +596,7 @@ float* __cdecl SetValueAndReturn(float* pOut, float fValue, FUN_00e533c0_cls* pO
 double __cdecl FUN_00ec6940(double value);
 struct FourComponentVector {
     float x, y, z, w;
-    __declspec(noinline) FourComponentVector(float a, float b, float c, float d);
+    FourComponentVector(float a, float b, float c, float d);
     FourComponentVector hkaNURBS_Point_floor() const;
 };
 FourComponentVector::FourComponentVector(float a, float b, float c, float d)
@@ -616,18 +616,18 @@ struct Vec4f {
     float operator[](int i) const;
     float& operator[](int i);
 };
-__declspec(noinline) Vec4f::Vec4f(float a, float b, float c, float d)
+Vec4f::Vec4f(float a, float b, float c, float d)
 {
     x = a;
     y = b;
     z = c;
     w = d;
 }
-__declspec(noinline) float Vec4f::operator[](int i) const
+float Vec4f::operator[](int i) const
 {
     return (&x)[i];
 }
-__declspec(noinline) float& Vec4f::operator[](int i)
+float& Vec4f::operator[](int i)
 {
     return (&x)[i];
 }
@@ -1080,12 +1080,12 @@ extern int DAT_010e60c4;
 struct FUN_00e44070 {
     int* volatile m_00;
     unsigned short unk04;
-    volatile unsigned short m_06;
-    volatile float m_08;
-    volatile float m_0c;
+    unsigned short m_06;
+    float m_08;
+    float m_0c;
     void* volatile m_10;
-    volatile int m_14;
-    volatile unsigned int m_18;
+    int m_14;
+    unsigned int m_18;
 
     FUN_00e44070();
 };
@@ -1356,7 +1356,7 @@ struct E51F00Format
     float range;
     float minimum;
 };
-static void __declspec(noinline) E51F00Helper(float* data, int count, float* minOut, float* maxOut)
+static void E51F00Helper(float* data, int count, float* minOut, float* maxOut)
 {
     if (count <= 0)
     {
@@ -1712,7 +1712,7 @@ class FUN_00e48390 : public TypedObjectE483 {
 public:
     FUN_00e48390(int a, int b);
     virtual ~FUN_00e48390();
-    volatile float m_fCoefficientA;
+    float m_fCoefficientA;
     float m_fB;
     int m_iB;
     int m_iA;
@@ -2120,7 +2120,7 @@ public:
 	Quat4(float fX, float fY, float fZ, float fW);
 	Quat4 GetAbsolute() const;
 };
-__declspec(noinline) Quat4::Quat4(float fX, float fY, float fZ, float fW)
+Quat4::Quat4(float fX, float fY, float fZ, float fW)
 {
 	m_fVectorY = fX;
 	m_fVectorZ = fY;
@@ -2226,9 +2226,9 @@ extern double __cdecl FUN_00ec9e10(double x);
 namespace Components {
 struct FUN_00e53160 {
     float x, y, z, w;
-    __declspec(noinline) FUN_00e53160(float a, float b, float c, float d);
+    FUN_00e53160(float a, float b, float c, float d);
 };
-__declspec(noinline) FUN_00e53160::FUN_00e53160(float a, float b, float c, float d) : x(a), y(b), z(c), w(d) {}
+FUN_00e53160::FUN_00e53160(float a, float b, float c, float d) : x(a), y(b), z(c), w(d) {}
 }
 struct ComponentVector {
     float x, y, z, w;
@@ -2254,15 +2254,15 @@ struct KnotVector {
     KnotVector ProcessAndReturnValue_00e53260(const KnotVector&) const;
     KnotVector EvalCopy(float) const;
 };
-__declspec(noinline) KnotVector::KnotVector(float a,float b,float c,float d) : x(a),y(b),z(c),w(d) {}
-__declspec(noinline) KnotVector& KnotVector::FUN_00e53180(const KnotVector& v) { x=v.x;y=v.y;z=v.z;w=v.w;return *this; }
+KnotVector::KnotVector(float a,float b,float c,float d) : x(a),y(b),z(c),w(d) {}
+KnotVector& KnotVector::FUN_00e53180(const KnotVector& v) { x=v.x;y=v.y;z=v.z;w=v.w;return *this; }
 // src: GUESS 0x00e531a0 (confidence: low)
-__declspec(noinline) KnotVector& KnotVector::ComputeValue_00e531a0(const KnotVector& v) {x+=v.x;y+=v.y;z+=v.z;w+=v.w;return *this;}
+KnotVector& KnotVector::ComputeValue_00e531a0(const KnotVector& v) {x+=v.x;y+=v.y;z+=v.z;w+=v.w;return *this;}
 // src: GUESS 0x00e531d0 (confidence: high)
-__declspec(noinline) KnotVector& KnotVector::SubtractFourComponents(const KnotVector& v) {x-=v.x;y-=v.y;z-=v.z;w-=v.w;return *this;}
-__declspec(noinline) KnotVector& KnotVector::FUN_00e53200(float f) {x*=f;y*=f;z*=f;w*=f;return *this;}
-__declspec(noinline) KnotVector& KnotVector::DivideByScalar(float f) {x/=f;y/=f;z/=f;w/=f;return *this;}
-__declspec(noinline) KnotVector KnotVector::ScaleCopy(float f) const {KnotVector a=*this;return a.FUN_00e53200(f);}
+KnotVector& KnotVector::SubtractFourComponents(const KnotVector& v) {x-=v.x;y-=v.y;z-=v.z;w-=v.w;return *this;}
+KnotVector& KnotVector::FUN_00e53200(float f) {x*=f;y*=f;z*=f;w*=f;return *this;}
+KnotVector& KnotVector::DivideByScalar(float f) {x/=f;y/=f;z/=f;w/=f;return *this;}
+KnotVector KnotVector::ScaleCopy(float f) const {KnotVector a=*this;return a.FUN_00e53200(f);}
 KnotVector Object_ScaleCopy_Thunk(float f,const KnotVector& v);
 float __cdecl hkaNURBS_Distance3D(const KnotVector&,const KnotVector&);
 struct CurveArray { float* data; int size; int capacity; };
@@ -2322,8 +2322,8 @@ struct Vertex4 {
     Vertex4* FUN_00e53180(const Vertex4* source);
 
 };
-__declspec(noinline) Vertex4::Vertex4(float a,float b,float c,float d):x(a),y(b),z(c),w(d) {}
-__declspec(noinline) Vertex4* Vertex4::FUN_00e53180(const Vertex4* source) { x=source->x; y=source->y; z=source->z; w=source->w; return this; }
+Vertex4::Vertex4(float a,float b,float c,float d):x(a),y(b),z(c),w(d) {}
+Vertex4* Vertex4::FUN_00e53180(const Vertex4* source) { x=source->x; y=source->y; z=source->z; w=source->w; return this; }
 struct FloatVector {
     void reserve(MemoryAllocator& alloc, int wanted);
 
@@ -2589,13 +2589,13 @@ struct Se5b160_RagdollAtoms {
     void ProcessAndReturnValue_00d85ba0(const Se5b160_RagdollAtoms* source);
 };
 // src: HAVOK_LIB 0x00e5b110
-static __declspec(noinline) void _copyAtoms(const Se5b160_HingeAtoms* atomsIn, Se5b160_HingeAtoms* atomsOut) {
+static void _copyAtoms(const Se5b160_HingeAtoms* atomsIn, Se5b160_HingeAtoms* atomsOut) {
     atomsOut->CopyStateFrom(atomsIn);
     Se5b160_Motor* m = atomsOut->motor0;
     if (m) m->FUN_00c90510();
 }
 // src: HAVOK_LIB 0x00e5b130
-static __declspec(noinline) void _copyAtoms_00e5b130(const Se5b160_RagdollAtoms* atomsIn, Se5b160_RagdollAtoms* atomsOut) {
+static void _copyAtoms_00e5b130(const Se5b160_RagdollAtoms* atomsIn, Se5b160_RagdollAtoms* atomsOut) {
     atomsOut->ProcessAndReturnValue_00d85ba0(atomsIn);
     Se5b160_Motor** motor = &atomsOut->motor0;
     for (int i = 0; i < 3; ++i, ++motor) {

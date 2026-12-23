@@ -51,7 +51,7 @@ hkpSerializedDisplayMarkerList::~hkpSerializedDisplayMarkerList() throw()
     hkMemoryRouter* pAudioHolder = hkMemoryRouter_getInstance();
     hkMemoryAllocator* pAudioAllocator = reinterpret_cast<hkMemoryAllocator*>(pAudioHolder->m_heap);
     unsigned int uiCapacity = m_uCapacity;
-    *(volatile int*)&m_iArrayLength = 0;
+    *(int*)&m_iArrayLength = 0;
     if ((uiCapacity & 0x80000000) == 0)
     {
         pAudioAllocator->bufFree(m_markers, (uiCapacity & 0x3fffffff) * 4);

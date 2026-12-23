@@ -74,12 +74,11 @@ struct MeshBuilder
     int unk5c;
     Vertex initialVertex;
     int unk70, unk74, unk78, unk7c;
-    volatile int segmentCount;
+    int segmentCount;
     void __thiscall InitializeGeometry();
 };
 
 #include <math.h>
-extern "C" void _ReadWriteBarrier();
 
 extern const ::__m128 DAT_010c71e0;
 
@@ -210,7 +209,6 @@ void __thiscall Cls::hkDisplayCone_generateConeVertices(ArrayRef conePoints)
     int count = m_uiItemCount;
     ::GlobalContext* context = ::hkMemoryRouter_getInstance();
     ::Allocator* ctx = context->allocator;
-    _ReadWriteBarrier();
     HArr* arr = conePoints.value;
     int capacity = arr->m_cap & 0x3fffffff;
     if (capacity < count)

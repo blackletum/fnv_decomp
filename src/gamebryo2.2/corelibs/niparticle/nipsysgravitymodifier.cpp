@@ -580,7 +580,7 @@ inline NiPoint3 operator*(float scale, const NiPoint3& point)
 }
 
 // src: XBOX_PDB 0x004a0c10
-__declspec(noinline) void __fastcall NiPoint3_Unitize(NiPoint3* point)
+void __fastcall NiPoint3_Unitize(NiPoint3* point)
 {
     float length = static_cast<const NiPoint3*>(point)->Length();
     if (length > 9.999999974752427e-07)
@@ -596,7 +596,7 @@ __declspec(noinline) void __fastcall NiPoint3_Unitize(NiPoint3* point)
     }
 }
 
-__declspec(noinline) float __fastcall FUN_00457910(NiPoint3* point)
+float __fastcall FUN_00457910(NiPoint3* point)
 {
     float length = static_cast<const NiPoint3*>(point)->Length();
     if (length > 9.999999974752427e-07)

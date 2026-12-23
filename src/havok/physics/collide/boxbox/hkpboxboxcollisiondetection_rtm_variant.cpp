@@ -263,7 +263,7 @@ struct ThisCls
     LocalM128 m_100;
     LocalM128 m_110;
     LocalM128 m_120;
-    __declspec(noinline) int ProcessAndReturnValue_00db0ec0(Vec4f* arg);
+    int ProcessAndReturnValue_00db0ec0(Vec4f* arg);
 };
 static __forceinline float recipEps(float s)
 {
@@ -320,7 +320,7 @@ static __forceinline void rotatedVector(hkVector4& d, const AxisRows& rows, cons
 // pdb: hkpBoxBoxCollisionDetection::checkIntersection | hkpBoxBoxCollisionDetection.obj | retail, object-file run extension, low
 // pdb params: tolerance
 // pdb locals: aRb_, bRa, vdProj, vXprodLengthInv
-__declspec(noinline) int ThisCls::ProcessAndReturnValue_00db0ec0(Vec4f* arg)
+int ThisCls::ProcessAndReturnValue_00db0ec0(Vec4f* arg)
 {
 
     float* __restrict p70 = (float*)&m_70;
@@ -596,7 +596,7 @@ struct Owner
     float radius;
     float minimumNormalLength;
     unsigned char* Compute(unsigned char* flag, Blob* out);
-    __declspec(noinline) void ProcessEntries_00db1990(ContactList* p0, Input* p1, float p2);
+    void ProcessEntries_00db1990(ContactList* p0, Input* p1, float p2);
 };
 
 __forceinline LocalM128 LdV(const unsigned int* p)
@@ -621,7 +621,7 @@ __forceinline float Dot3(LocalM128 a)
     return r;
 }
 
-__declspec(noinline) unsigned char* Owner::Compute(unsigned char* result, Blob* contact)
+unsigned char* Owner::Compute(unsigned char* result, Blob* contact)
 {
     const int axisA = contact->unk38 & 15;
     const int axisB = contact->unk3c & 15;
@@ -709,7 +709,7 @@ __declspec(noinline) unsigned char* Owner::Compute(unsigned char* result, Blob* 
 // pdb: hkpBoxBoxCollisionDetection::addAdditionalEdgeHelper | hkpBoxBoxCollisionDetection.obj | retail, object-file run extension, low
 // pdb params: manifold, fcp, closestPointDist
 // pdb locals: fpp
-__declspec(noinline) void Owner::ProcessEntries_00db1990(ContactList* p0, Input* p1, float p2)
+void Owner::ProcessEntries_00db1990(ContactList* p0, Input* p1, float p2)
 {
     unsigned char c;
     if (*p0->Lookup(&c, p1) != 0)
@@ -784,7 +784,6 @@ __declspec(noinline) void Owner::ProcessEntries_00db1990(ContactList* p0, Input*
         flag = Xf(m_18, j.otherPosition);
         rec->position = flag;
         LocalM128 raw = _mm_load_ss(&y);
-        _ReadWriteBarrier();
         LocalM128 prev = _mm_load_ps((const float*)&reinterpret_cast<LocalM128*>(m_14)[axis]);
         rec->direction = _mm_mul_ps(_mm_shuffle_ps(raw, _mm_load_ps((const float*)&raw), 0), prev);
     }
@@ -1042,7 +1041,7 @@ struct BoxAgent
     int ProcessAndReturnValue_00db0ec0(void* pUnk80);
     __declspec(noalias) int hkpBoxBoxCollisionDetection_findClosestPoint(MyDb0920* manifold, Local0c* fcp, Local10* fpp);
 
-    __declspec(noinline) hkBool& hkpBoxBoxCollisionDetection_calculateClosestPoint(hkBool& valid, hkContactPoint& outPoint);
+    hkBool& hkpBoxBoxCollisionDetection_calculateClosestPoint(hkBool& valid, hkContactPoint& outPoint);
 };
 
 // @fnv 0x00db2750
@@ -1050,7 +1049,7 @@ struct BoxAgent
 // pdb: hkpBoxBoxCollisionDetection::calculateClosestPoint | hkpBoxBoxCollisionDetection.obj | retail, object-file gap fill, high
 // pdb params: contact
 // pdb locals: fpp, fcp, manifold, ccp
-__declspec(noinline) hkBool& BoxAgent::hkpBoxBoxCollisionDetection_calculateClosestPoint(hkBool& valid, hkContactPoint& outPoint)
+hkBool& BoxAgent::hkpBoxBoxCollisionDetection_calculateClosestPoint(hkBool& valid, hkContactPoint& outPoint)
 {
     valid = false;
     MyDb0920 local_80;
@@ -1195,7 +1194,7 @@ struct ClosestPointDetector
     Vec4 u1;             // 0xc0
     Vec4 u2;             // 0xd0
     mutable Vec4 pl[5];  // 0xe0..0x12f
-    __declspec(noinline) int hkpBoxBoxCollisionDetection_findClosestPoint(Arg0& manifold, KeyEntry& fcp, Out& fpp) const;
+    int hkpBoxBoxCollisionDetection_findClosestPoint(Arg0& manifold, KeyEntry& fcp, Out& fpp) const;
     ClosestPointBool TestEdgeEdgeContact(Out* out) const;
 };
 static ClosestPointQuad load4(const Vec4& v)
@@ -1208,7 +1207,7 @@ static ClosestPointQuad dot3scalar(ClosestPointQuad value)
     ClosestPointQuad z = (ClosestPointSimd::_mm_shuffle_ps)(value, value, 0xaa);
     return (ClosestPointSimd::_mm_add_ss)(z, (ClosestPointSimd::_mm_add_ss)(y, value));
 }
-__declspec(noinline) ClosestPointBool ClosestPointDetector::TestEdgeEdgeContact(Out* out) const
+ClosestPointBool ClosestPointDetector::TestEdgeEdgeContact(Out* out) const
 {
     unsigned axisA = out->i38 & 15;
     unsigned axisB = out->i3c & 15;
@@ -1393,7 +1392,7 @@ static __forceinline const float* getSignAddress(const Out& out)
 // pdb: hkpBoxBoxCollisionDetection::findClosestPoint | hkpBoxBoxCollisionDetection.obj | retail, upstream name already matches, high
 // pdb params: manifold, fcp, fpp
 // pdb locals: featuresToConsider, result
-__declspec(noinline) int ClosestPointDetector::hkpBoxBoxCollisionDetection_findClosestPoint(Arg0& manifold, KeyEntry& fcp, Out& fpp) const
+int ClosestPointDetector::hkpBoxBoxCollisionDetection_findClosestPoint(Arg0& manifold, KeyEntry& fcp, Out& fpp) const
 {
     Arg0* arg0 = &manifold;
     KeyEntry* arg1 = &fcp;
@@ -2108,7 +2107,7 @@ struct NDetector
     __forceinline void scanA(NManifold&, NFeature, unsigned short, float) const;
     __forceinline void scanB(NManifold&, NFeature, unsigned short, float) const;
     __forceinline void extra(NManifold&, NFeature) const;
-    __declspec(noinline) void hkpBoxBoxCollisionDetection_calcManifold(NManifold&) const;
+    void hkpBoxBoxCollisionDetection_calcManifold(NManifold&) const;
 };
 static __forceinline float NSign(unsigned short bits)
 {
@@ -2573,7 +2572,7 @@ __forceinline void NDetector::extra(NManifold& m, NFeature keyA) const
 // pdb: hkpBoxBoxCollisionDetection::calcManifold | hkpBoxBoxCollisionDetection.obj | retail, upstream name already matches, high
 // pdb params: manifold
 // pdb locals: minTol4, fpp, fcp, assertBuf, ostr
-__declspec(noinline) void NDetector::hkpBoxBoxCollisionDetection_calcManifold(NManifold& manifold) const
+void NDetector::hkpBoxBoxCollisionDetection_calcManifold(NManifold& manifold) const
 {
     union
     {

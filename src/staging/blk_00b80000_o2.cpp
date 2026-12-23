@@ -19979,7 +19979,7 @@ class B9Point3
     {
         return (float)sqrt(x * x + y * y + z * z);
     }
-    __declspec(noinline) void Unitize_004a0c10();
+    void Unitize_004a0c10();
 };
 
 

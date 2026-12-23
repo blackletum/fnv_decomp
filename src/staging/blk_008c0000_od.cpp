@@ -1966,7 +1966,7 @@ bool FUN_008ca940_cls::PopNode(FUN_008ca940_node** apNode)
 
     while (1)
     {
-        if (BSAtomicCompareExchange((long volatile*)&m_04, 0, 1) == 0)
+        if (BSAtomicCompareExchange((long*)&m_04, 0, 1) == 0)
         {
             ProgramFlow();
             if (m_08 != 0)
@@ -1982,7 +1982,7 @@ bool FUN_008ca940_cls::PopNode(FUN_008ca940_node** apNode)
                 *apNode = 0;
             }
             ProgramFlow();
-            BSAtomicCompareExchange((long volatile*)&m_04, 1, 0);
+            BSAtomicCompareExchange((long*)&m_04, 1, 0);
             break;
         }
     }

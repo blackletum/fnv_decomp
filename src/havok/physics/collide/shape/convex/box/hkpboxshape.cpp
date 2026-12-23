@@ -260,13 +260,11 @@ struct BRMonitorStream
         if (memoryAvailable()) {
             hkMonitorStream::TimerCommand* h=(hkMonitorStream::TimerCommand*)m_kRayEnd;
             h->m_commandAndMonitor=name;
-            _ReadWriteBarrier();
             hkUint32 ticks;
             __asm {
                 rdtsc
                 mov dword ptr[ticks], eax
             }
-            _ReadWriteBarrier();
             h->m_time0=ticks;
             m_kRayEnd=(char*)(h+1);
         }

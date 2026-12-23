@@ -357,7 +357,7 @@ extern double DAT_010c9300;
 // src: XBOX_RETAIL_PDB 0x00dcf460
 // pdb: hk1dLinearBilateralConstraintBuildJacobianWithCustomRhs_noSchema_inline | hkp1dBilateralConstraintBuildJacobian.obj | retail, object-file gap fill, high
 // pdb params: info, in, jac, customRhs
-static __declspec(noinline) void hk1dLinearBilateralConstraintBuildJacobianWithCustomRhs_noSchema_inline(Jac_dcf880* apJacobian, const Info_dcf880* in,
+static void hk1dLinearBilateralConstraintBuildJacobianWithCustomRhs_noSchema_inline(Jac_dcf880* apJacobian, const Info_dcf880* in,
                                               const QueryIn_dcf880* jac, float customRhs)
 {
     const Accum_dcf880* bodyA = jac->m_pBodyA;
@@ -407,7 +407,7 @@ static __declspec(noinline) void hk1dLinearBilateralConstraintBuildJacobianWithC
 Jac_dcf880* volatile g_out_dcf460;
 const Info_dcf880* volatile g_info_dcf460;
 const QueryIn_dcf880* volatile g_in_dcf460;
-volatile float g_scale_dcf460;
+float g_scale_dcf460;
 void CallTarget_dcf460()
 {
     Jac_dcf880* o = g_out_dcf460;

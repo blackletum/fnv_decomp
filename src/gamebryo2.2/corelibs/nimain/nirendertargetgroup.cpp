@@ -156,7 +156,7 @@ struct RenderBuffer
 {
     virtual void Unknown();
     virtual void Destroy();
-    volatile long m_uiRefCount;
+    long m_uiRefCount;
 };
 extern void* g_NiRenderTargetGroupVTable[];
 // Releases the renderer data, the depth buffer and the four render buffers via refcount decrement, then calls FUN_00a5d3d0.

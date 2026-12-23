@@ -61,7 +61,7 @@ MyStr& MyStr::AssignString(const char* acString)
 }
 
 void __cdecl _NiFreeAlias(void*);
-extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long volatile*);
+extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long*);
 struct S00a88bc0
 {
     char* m_kHandle;

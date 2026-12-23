@@ -25,7 +25,7 @@ struct Plane
 
 // @fnv 0x00d23480
 // src: GUESS 0x00d23480 (confidence: low)
-static __declspec(noinline) hkBool* hkBool_ProcessAndReturnValue_00d23480(hkBool* out, const __m128* p, const Plane* pl)
+static hkBool* hkBool_ProcessAndReturnValue_00d23480(hkBool* out, const __m128* p, const Plane* pl)
 {
     __m128 m = _mm_mul_ps(_mm_sub_ps(*p, pl->m_kPoint), pl->m_vHitNormal);
     __m128 s = _mm_add_ss(_mm_shuffle_ps(m, m, 0xaa), _mm_add_ss(_mm_shuffle_ps(m, m, 0x55), m));

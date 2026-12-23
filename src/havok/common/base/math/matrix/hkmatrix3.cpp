@@ -250,7 +250,7 @@ struct Mat34
 // src: HAVOK_LIB 0x00cd5270
 // pdb: _constructSchurMatrix | hkMatrix3.obj | debug, upstream name already matches, high
 // pdb params: M, p, q, S
-static __declspec(noinline) void _constructSchurMatrix(const Mat34& M, int q, int p, JacobiRot* S)
+static void _constructSchurMatrix(const Mat34& M, int q, int p, JacobiRot* S)
 {
     JacobiRot* out = S;
     JacobiRot** ppOut = &S;
@@ -272,8 +272,8 @@ static __declspec(noinline) void _constructSchurMatrix(const Mat34& M, int q, in
     }
 }
 
-volatile int g_p5270;
-volatile int g_q5270;
+int g_p5270;
+int g_q5270;
 Mat34 g_m5270;
 JacobiRot g_r5270;
 void caller_cd5270()
@@ -302,7 +302,7 @@ struct Mat
 // src: HAVOK_LIB 0x00cd5340
 // pdb: _frobeniusNorm | hkMatrix3.obj | debug, upstream name already matches, high
 // pdb params: M
-static __declspec(noinline) float _frobeniusNorm(const Mat* M)
+static float _frobeniusNorm(const Mat* M)
 {
     float sum = 0.0f;
     const float* q = &M->f00 + 8;
@@ -790,7 +790,7 @@ unsigned char* CMatrixOps::CompareMatrixColumnsWithinTolerance(unsigned char* ap
         ((_mm_movemask_ps(_mm_cmple_ps(
               _mm_and_ps(_mm_sub_ps(lhs.m_kColumn2.m_vComponents, rhs.m_kColumn2.m_vComponents), g_signClear), limit)) &
           7) == 7);
-    *static_cast<volatile unsigned char*>(apResult) = ok;
+    *static_cast<unsigned char*>(apResult) = ok;
     return apResult;
 }
 
@@ -1159,7 +1159,7 @@ struct ProbeRow
 // pdb: buildConstraintMatrixLuDecompositionForBallAndSocketChain | hkpChainBuildJacobian.obj | retail, object-file run extension, low
 // pdb params: numConstraints, cfm, j, va, accumBase, triple, bufferSize
 // pdb locals: mtxPrevOffdiag, triplePrevUpper, assertBuf, ostr, row, mtxNextOffdiag, tmp, mtxDiag
-static __declspec(noinline) void Object_BuildChainJacobianMatrices(int aiRowCount, float regularizer, ProbeJac* apJacobian,
+static void Object_BuildChainJacobianMatrices(int aiRowCount, float regularizer, ProbeJac* apJacobian,
                                               ProbeOffset* offsets, const ChainBody* bodies, ProbeRow* output,
                                               int bufferSize)
 {
@@ -1217,8 +1217,8 @@ static __declspec(noinline) void Object_BuildChainJacobianMatrices(int aiRowCoun
         upper = output[row].upper;
     }
 }
-volatile int probe_count;
-volatile float probe_cfm;
+int probe_count;
+float probe_cfm;
 ProbeJac* volatile probe_jac;
 ProbeOffset* volatile probe_offsets;
 const ChainBody* volatile probe_bodies;

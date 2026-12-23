@@ -32,8 +32,8 @@ struct UnkHolder
 {
     char _0[12];
     volatile int mC;
-    volatile int m10;
-    volatile int m14;
+    int m10;
+    int m14;
     UnkRet* hkMemoryRouter_getInstance();
     void UpdateState_00c72210();
 };

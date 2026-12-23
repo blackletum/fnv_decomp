@@ -877,7 +877,7 @@ struct LoadedRef
     virtual void Slot37();
     virtual void Slot38();
     virtual void ReadVersion(unsigned int, int);
-    volatile long count;
+    long count;
 };
 struct LoadedPtr
 {
@@ -1535,7 +1535,7 @@ struct WorkerProperty
 {
     virtual void v0();
     virtual void DeleteThis();
-    volatile long references;
+    long references;
 };
 struct WorkerPointer
 {

@@ -108,7 +108,7 @@ struct FUN_00cad6f0_class
     int unk40; int unk44; int unk48; int unk4c; int unk50; int unk54; int unk58; int unk5c;
     int unk60; int unk64; int unk68; int unk6c; int unk70; int unk74; int unk78; int unk7c;
     void** items;
-    volatile int itemCount;
+    int itemCount;
     void __thiscall RemoveItem(void* item);
 };
 struct FUN_00cade20_Class
@@ -252,8 +252,8 @@ struct FUN_00cacf10_cls {
     int hkpCharacterProxy_findSurface(void* info);
 };
 struct ArgminState {
-    volatile float best;
-    volatile int idx;
+    float best;
+    int idx;
 };
 // Stand-in model for the object whose method RemoveTarget is being rebuilt.
 // Layout is taken from the original disassembly, not from the pack's unit file.
@@ -327,7 +327,7 @@ struct BhkProxy {
     int unk7c;
     int unk80;
     BhkTarget** m_ids;
-    volatile int m_idcount;
+    int m_idcount;
 
     void RemoveTarget(BhkTarget* entity);
 };
@@ -1129,7 +1129,7 @@ struct PStream {
 __forceinline void timerPart(const char* tag) throw(){PStream& s=*static_cast<PStream*>(TlsGetValue(DAT_0126835c));if(s.available()){PTimer* p=reinterpret_cast<PTimer*>(s.GetStreamEnd());p->tag=tag;p->stamp();s.end(reinterpret_cast<char*>(p+1));}}
 __forceinline void timerBegin() throw(){PStream& s=*static_cast<PStream*>(TlsGetValue(DAT_0126835c));if(s.available()){PTimerList* p=reinterpret_cast<PTimerList*>(s.GetStreamEnd());p->tag=str_010c8508;p->first=str_010c8500;p->stamp();s.end(reinterpret_cast<char*>(p+1));}}
 // src: XBOX_PDB 0x00cadca0
-static __declspec(noinline) bool addMaxSlopePlane(int maxSlopeCos,PArray<PPlane>& up,float limit,const PVec& surfaceConstraintsInOut) throw(){float d=up[maxSlopeCos].normal.dot(surfaceConstraintsInOut);if(d>0.01f && d<limit){PPlane& out=up.expand();out=up[maxSlopeCos];PVec correction;correction.mul(-d,surfaceConstraintsInOut);out.normal.add(correction);out.normal.normalize();return true;}return false;}
+static bool addMaxSlopePlane(int maxSlopeCos,PArray<PPlane>& up,float limit,const PVec& surfaceConstraintsInOut) throw(){float d=up[maxSlopeCos].normal.dot(surfaceConstraintsInOut);if(d>0.01f && d<limit){PPlane& out=up.expand();out=up[maxSlopeCos];PVec correction;correction.mul(-d,surfaceConstraintsInOut);out.normal.add(correction);out.normal.normalize();return true;}return false;}
 
 __forceinline PBody* getBody(BhkShape* s) throw(){return s->unk18==1?reinterpret_cast<PBody*>(reinterpret_cast<char*>(s)+s->unk10):0;}
 __forceinline POther* getOther(BhkShape* s) throw(){return s->unk18==2?reinterpret_cast<POther*>(reinterpret_cast<char*>(s)+s->unk10):0;}

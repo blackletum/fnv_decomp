@@ -369,7 +369,7 @@ __forceinline void HingeConstraintDrawer::drawHinge(hkpConstraintInstance* const
 }
 // @fnv 0x00de5fe0
 // src: GUESS 0x00de5fe0 (confidence: medium)
-extern "C" __declspec(noinline) void __fastcall hkpConstraintInstance_DrawHinge_Thunk(HingeConstraintDrawer* drawer, void*,
+extern "C" void __fastcall hkpConstraintInstance_DrawHinge_Thunk(HingeConstraintDrawer* drawer, void*,
                                                              hkpConstraintInstance* constraint,
                                                              hkDebugDisplayHandler* handler, int id, int tag)
 {

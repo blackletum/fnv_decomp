@@ -21,7 +21,7 @@ struct __declspec(align(16)) hkpTyremark
 {
     hkpTyremarkV m_kPointA, m_kPointB;
 };
-__declspec(noinline) hkpTyremark* __thiscall hkpTyremarksWheel::ComputeIndex(int index)
+hkpTyremark* __thiscall hkpTyremarksWheel::ComputeIndex(int index)
 {
     return &m_data[(m_iMaxNumTyremarks + index) % m_numTyremarks];
 }
@@ -367,12 +367,12 @@ __declspec(noinline) Seg* Seg::InitializeFields_00e39e50()
     return this;
 }
 // src: GUESS 0x00e39e80 (confidence: low)
-__declspec(noinline) float Seg::GetUnk1C_00e39e80() const
+float Seg::GetUnk1C_00e39e80() const
 {
     return v1.w;
 }
 // src: XBOX_PDB 0x00e39f50
-__declspec(noinline) void hkpTyremarksWheel::addTyremarkPoint(hkpTyremark* tyremark)
+void hkpTyremarksWheel::addTyremarkPoint(hkpTyremark* tyremark)
 {
     Seg* o = reinterpret_cast<Seg*>(tyremark);
     if (o->GetUnk1C_00e39e80() != 0.0f || reinterpret_cast<Seg*>(m_data)[(m_iMaxNumTyremarks + m_numTyremarks - 1) % m_numTyremarks].GetUnk1C_00e39e80() != 0.0f)

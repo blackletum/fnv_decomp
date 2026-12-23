@@ -446,7 +446,6 @@ struct hkArrayHeader
 
 __forceinline void DeallocCtx::Grow(hkArrayHeader* v, int need, int elemSize)
 {
-    _ReadWriteBarrier();
     int cap = v->m_iCapacity & 0x3fffffff;
     if (cap < need)
     {
@@ -460,14 +459,12 @@ inline void GrowVec10(hkArrayHeader* v, int need, int elemSize)
 {
     Singleton* router = (Singleton*)hkMemoryRouter_getInstance();
     DeallocCtx* ctx = router->m_10;
-    _ReadWriteBarrier();
     ctx->Grow(v, need, elemSize);
 }
 inline void GrowVec0c(hkArrayHeader* v, int need, int elemSize)
 {
     Singleton* router = (Singleton*)hkMemoryRouter_getInstance();
     DeallocCtx* ctx = router->m_0c;
-    _ReadWriteBarrier();
     ctx->Grow(v, need, elemSize);
 }
 

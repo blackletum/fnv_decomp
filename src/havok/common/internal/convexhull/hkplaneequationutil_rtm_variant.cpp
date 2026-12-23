@@ -153,7 +153,7 @@ struct PlaneSet
     int m_iValue;
 };
 // src: GUESS 0x00dd6380 (confidence: low)
-__declspec(noinline) int Object_ProcessAndReturnValue_00dd6380(PlaneSet* set, int a, int b, int c, PointResult* out)
+int Object_ProcessAndReturnValue_00dd6380(PlaneSet* set, int a, int b, int c, PointResult* out)
 {
     const hkVector4& pa = set->m_kPlaneArray[a];
     const hkVector4& pb = set->m_kPlaneArray[b];

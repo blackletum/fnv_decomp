@@ -374,7 +374,7 @@ template <class T> inline NiPointer<T>::NiPointer()
 template <class T> __declspec(nothrow) inline NiPointer<T>::~NiPointer()
 {
     T* pkNew = m_pObject;
-    if (pkNew && InterlockedDecrement((long volatile*)&pkNew->m_uiRefCount) == 0)
+    if (pkNew && InterlockedDecrement((long*)&pkNew->m_uiRefCount) == 0)
         pkNew->DeleteThis();
 }
 
@@ -423,7 +423,7 @@ BSTreadTransfInterpolator::~BSTreadTransfInterpolator()
                 void* e = p->m_kName;
                 if (e != DAT_0109b220)
                 {
-                    InterlockedDecrement((long volatile*)((char*)e - 8));
+                    InterlockedDecrement((long*)((char*)e - 8));
                 }
             } while (--i >= 0);
         }

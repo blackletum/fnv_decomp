@@ -3814,7 +3814,7 @@ struct Node
     Item* m_item;
 };
 // src: GAMEBRYO_LIB 0x00e7acb0
-__declspec(noinline) int __cdecl NiDX9SystemDesc_GetBPPFromFormat(int key)
+int __cdecl NiDX9SystemDesc_GetBPPFromFormat(int key)
 {
     switch (key)
     {
@@ -4277,7 +4277,7 @@ void e62ac0_probe_caller(void);
 //   ret
 extern int g_cn;
 extern int g_c2;
-extern float __declspec(noinline) helper()
+extern float helper()
 {
     g_cn = (g_cn * 3) << (g_c2 & 31);
     return 1.0f;
@@ -7258,7 +7258,7 @@ class GskCollisionSolver
 };
 
 // src: GUESS 0x00e62b20 (confidence: low)
-__declspec(noinline) void GskCollisionSolver::UpdateFields_00e62b20(const hkVector4& direction, hkWingedEdge_Vertex* result)
+void GskCollisionSolver::UpdateFields_00e62b20(const hkVector4& direction, hkWingedEdge_Vertex* result)
 {
     hkVector4 negDir;
     negDir.setNeg4(direction);
@@ -7284,7 +7284,7 @@ __declspec(noinline) void GskCollisionSolver::UpdateState_00e62c10(const hkWinge
 }
 
 // src: GUESS 0x00e62c60 (confidence: low)
-__declspec(noinline) hkSimdReal GskCollisionSolver::ProcessAndReturnValue_00e62c60(const hkVector4& direction,
+hkSimdReal GskCollisionSolver::ProcessAndReturnValue_00e62c60(const hkVector4& direction,
                                                                                 const hkVector4& from,
                                                                                 hkWingedEdge_Vertex& result)
 {

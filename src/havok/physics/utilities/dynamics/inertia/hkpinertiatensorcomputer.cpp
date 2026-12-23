@@ -606,7 +606,7 @@ struct Owner
 // pdb: hkMatrix3::mul | hkMatrix3.obj | retail, upstream name already matches, high
 // pdb params: a
 // pdb locals: temp
-static __declspec(noinline) void hkMatrix3_mul(Owner* self, float afScale)
+static void hkMatrix3_mul(Owner* self, float afScale)
 {
     self->m04 *= afScale;
     hkVector4 tmp;
@@ -614,7 +614,7 @@ static __declspec(noinline) void hkMatrix3_mul(Owner* self, float afScale)
     self->m20.Multiply(&tmp);
 }
 Owner* volatile g_owner;
-volatile float g_value;
+float g_value;
 Owner* volatile g_sink;
 void caller()
 {
@@ -976,7 +976,6 @@ int __cdecl hkpInertiaTensorComputer_computeConvexHullMassProperties(void* verti
             {
                 float pulse = track.hkgpConvexHull_getSurfaceArea() * radius;
                 double p = pulse;
-                _ReadWriteBarrier();
                 current = p + radius * DAT_010cbf50 * radius * radius / 3.0;
             }
         }
@@ -1084,7 +1083,7 @@ int __cdecl hkpInertiaTensorComputer_computeTriangleSurfaceMassProperties(const 
                          float surfaceThickness, CE50Body* result);
 extern "C" void _ReadWriteBarrier(void);
 
-__declspec(noinline) void __cdecl AddInertiaTensor(float* c, float m, float* I)
+void __cdecl AddInertiaTensor(float* c, float m, float* I)
 {
     I[0] += m * (c[1] * c[1] + c[2] * c[2]);
     I[5] += m * (c[0] * c[0] + c[2] * c[2]);
@@ -1098,7 +1097,7 @@ __declspec(noinline) void __cdecl AddInertiaTensor(float* c, float m, float* I)
 }
 void __cdecl hkpInertiaTensorComputer_computeBoxVolumeMassProperties_ComputeGeometryMassProperties(const CEFBGeom* geometry, float mass, CE50Body* out);
 // src: XBOX_RETAIL_PDB 0x00cee290
-__declspec(noinline) int __cdecl hkpInertiaTensorComputer_computeTriangleSurfaceMassProperties(const hkVector4* v0, const hkVector4* v1, const hkVector4* v2, float mass,
+int __cdecl hkpInertiaTensorComputer_computeTriangleSurfaceMassProperties(const hkVector4* v0, const hkVector4* v1, const hkVector4* v2, float mass,
                                               float surfaceThickness, CE50Body* result)
 {
     if (mass <= 0.0f || surfaceThickness < 0.0f)
@@ -1187,7 +1186,6 @@ int __cdecl hkpInertiaTensorComputer_computeGeometrySurfaceMassProperties(const 
     if (surfaceThickness <= 0.0f)
         return 1;
 
-    _ReadWriteBarrier();
 
     LocalM128 zero = _mm_setzero_ps();
     CE50Matrix* inertia = &result->inertia;
@@ -2716,7 +2714,7 @@ struct MassPropertiesSV
     }
 };
 // src: GUESS 0x00cec7f0 (confidence: high)
-__declspec(noinline) void __cdecl Hkpinertiatensorcomputer_ComputePointsAabbCenterAndExtent(Vec4* v, int n, Vec4* center, Vec4* dims)
+void __cdecl Hkpinertiatensorcomputer_ComputePointsAabbCenterAndExtent(Vec4* v, int n, Vec4* center, Vec4* dims)
 {
     LocalM128 lo = _mm_load_ps(&v->x);
     LocalM128 hi = lo;
@@ -2739,7 +2737,7 @@ __declspec(noinline) void __cdecl Hkpinertiatensorcomputer_ComputePointsAabbCent
     _mm_store_ps(&dims->x, _mm_add_ps(b, hi));
 }
 // src: XBOX_PDB 0x00cebaf0
-__declspec(noinline) int __cdecl hkpInertiaTensorComputer_computeBoxVolumeMassProperties(Vec4* d, float m, MassPropertiesSV* p)
+int __cdecl hkpInertiaTensorComputer_computeBoxVolumeMassProperties(Vec4* d, float m, MassPropertiesSV* p)
 {
     if (m <= 0.0f)
         return 1;
@@ -2764,7 +2762,7 @@ struct Integrator
     void InternalInertiaTensorComputer_computeInertialTensorInternal(float, float, float*, float*);
 };
 // src: GUESS 0x00ced390 (confidence: low)
-__declspec(noinline) void Integrator::ProcessEntries_00ced390(Geometry* g, Vec4* off)
+void Integrator::ProcessEntries_00ced390(Geometry* g, Vec4* off)
 {
     LocalM128 o = _mm_load_ps(&off->x);
     LocalM128 acc = _mm_load_ps(&basisY.x);
@@ -2781,7 +2779,7 @@ __declspec(noinline) void Integrator::ProcessEntries_00ced390(Geometry* g, Vec4*
     _mm_store_ps(&basisY.x, acc);
 }
 // src: HAVOK_LIB 0x00cec6b0
-__declspec(noinline) void Integrator::InternalInertiaTensorComputer_computeInertialTensorInternal(float a, float b, float* p, float* M)
+void Integrator::InternalInertiaTensorComputer_computeInertialTensorInternal(float a, float b, float* p, float* M)
 {
     float s = b / m_64;
     p[0] = m_68 * s;

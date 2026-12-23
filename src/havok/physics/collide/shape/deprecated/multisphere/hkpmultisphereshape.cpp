@@ -137,7 +137,7 @@ extern LocalM128 DAT_010ec7f0;
 // pdb: getBestHit | hkpMultiSphereShape.obj | retail, upstream name already matches, high
 // pdb params: m_spheres, m_numSpheres, dist, sphereIndex, nhit, input, results
 // pdb locals: bestDist
-static __declspec(noinline) int getBestHit(Out* out, const Sph* spheres, const float* fracs, const int* ids,
+static int getBestHit(Out* out, const Sph* spheres, const float* fracs, const int* ids,
                                              int count, const Ray* ray)
 
 {
@@ -311,7 +311,7 @@ static inline LocalM128 Sph_sum3(LocalM128 t)
 // src: XBOX_PDB 0x00d2a960
 // pdb: castRayInternal | hkpMultiSphereShape.obj | retail, upstream name already matches, high
 // pdb params: input, m_spheres, m_numSpheres, distOut, indexOut
-static __declspec(noinline) int castRayInternal(const Sph_Seg* input, const Sph_V* m_spheres, int m_numSpheres, int* distOut,
+static int castRayInternal(const Sph_Seg* input, const Sph_V* m_spheres, int m_numSpheres, int* distOut,
                                              float* indexOut)
 {
     union

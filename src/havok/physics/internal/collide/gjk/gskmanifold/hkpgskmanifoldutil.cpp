@@ -585,7 +585,7 @@ struct EntryParameter
 // src: GUESS 0x00dad990 (confidence: medium)
 // pdb: hkGskManifold_convertFeature | hkpGskManifoldUtil.obj | retail, object-file run extension, low
 // pdb params: work, feature, out
-static __declspec(noinline) int Hkpgskmanifoldutil_DispatchFeaturePairQuery(const ContactWork& w, ContactResult& r, EntryParameter entry)
+static int Hkpgskmanifoldutil_DispatchFeaturePairQuery(const ContactWork& w, ContactResult& r, EntryParameter entry)
 {
     const S_00dad4d0_Entry& f = *entry.p;
     switch (4 * f.numA + f.numB)

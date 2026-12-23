@@ -47,7 +47,7 @@ struct FUN_00d97970_cls
 // pdb locals: assertBuf, ostr
 FUN_00d97970_cls* FUN_00d97970_cls::Init(unsigned int aValue)
 {
-    volatile unsigned int* pWords = (volatile unsigned int*)this;
+    volatile unsigned int* pWords = (unsigned int*)this;
     pWords[0] = 0;
     pWords[1] = 0;
     pWords[2] = 0x80000000u;

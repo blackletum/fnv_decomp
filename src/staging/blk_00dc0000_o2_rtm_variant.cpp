@@ -551,7 +551,7 @@ struct IniTokenStream
 };
 extern "C" void ReadIniLine(void);
 // src: HAVOK_LIB 0x00dcc240
-static __declspec(noinline) unsigned short readInteger64(IniTokenStream* stream, unsigned char* negative)
+static unsigned short readInteger64(IniTokenStream* stream, unsigned char* negative)
 {
     *negative = 0;
     ReadIniLine();
@@ -622,7 +622,7 @@ struct FUN_00dcc8a0_Class
 
     FUN_00dcc8a0_Class* __thiscall ParseSignedInt(FNVInt64* out);
 };
-static __declspec(noinline) FNVInt64 S_00dcc8a0_ParseInt(S_00dcc8a0_Handle h, unsigned char* neg)
+static FNVInt64 S_00dcc8a0_ParseInt(S_00dcc8a0_Handle h, unsigned char* neg)
 {
     *neg = 0;
     S_00dcc8a0_Reader* reader = h.reader;
@@ -667,7 +667,7 @@ struct S_00dcc600_Inner
 {
     int __thiscall ReadChar();
 };
-static __declspec(noinline) int S_00dcc600_Reset(S_00dcc600_Inner* stream)
+static int S_00dcc600_Reset(S_00dcc600_Inner* stream)
 {
     int count = 0;
     int c = stream->ReadChar();
@@ -801,7 +801,7 @@ struct S_00dcc7e0_Stream
 };
 extern "C" void ReadIniLine(void);
 // src: HAVOK_LIB 0x00dcc240
-static __declspec(noinline) int readInteger64(S_00dcc7e0_Stream* stream, unsigned char* negative)
+static int readInteger64(S_00dcc7e0_Stream* stream, unsigned char* negative)
 {
     *negative = 0;
     ReadIniLine();
@@ -833,7 +833,7 @@ struct FUN_00dcc860_Class
 
     FUN_00dcc860_Class* __thiscall ReadInt64(FNVInt64* out);
 };
-static __declspec(noinline) FNVInt64 S_dcc860_ParseInt(S_dcc860_Handle h, unsigned char* neg)
+static FNVInt64 S_dcc860_ParseInt(S_dcc860_Handle h, unsigned char* neg)
 {
     *neg = 0;
     S_dcc860_Reader* reader = h.reader;
@@ -1169,7 +1169,7 @@ class DCC5E0Stream
     int Peek();
     char* m_pcCursor;
 };
-static __declspec(noinline) double DCC5E0ReadNumber(DCC5E0Stream* reader)
+static double DCC5E0ReadNumber(DCC5E0Stream* reader)
 {
     double dValue = strtod(reader->m_pcCursor, &reader->m_pcCursor);
     return dValue;

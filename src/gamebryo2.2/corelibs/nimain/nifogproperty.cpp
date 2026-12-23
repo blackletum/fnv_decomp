@@ -186,7 +186,7 @@ bool __thiscall FogPropertyRoutines::IsEqual(NiFogProperty* other)
 
     if (base->NiSequenceStreamHelper_IsEqual(reinterpret_cast<NiObject*>(other)))
     {
-        volatile unsigned char* ownFlags = reinterpret_cast<volatile unsigned char*>(&self->m_uFlags);
+        volatile unsigned char* ownFlags = reinterpret_cast<unsigned char*>(&self->m_uFlags);
         unsigned char* otherFlags = reinterpret_cast<unsigned char*>(&other->m_uFlags);
 
         if (((*ownFlags ^ *otherFlags) & 1) == 0)

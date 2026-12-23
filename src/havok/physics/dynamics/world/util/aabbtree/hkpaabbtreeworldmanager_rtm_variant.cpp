@@ -555,7 +555,6 @@ extern char DAT_010cd234[];
 extern char DAT_010c41f8[];
 extern "C" __declspec(dllimport) void* __stdcall TlsGetValue(unsigned long);
 extern "C" unsigned __int64 __rdtsc();
-extern "C" void _ReadWriteBarrier();
 struct MonitorEvent { const char* tag; unsigned int time; unsigned int extra; };
 struct UpdateOwner {
     int unk00;
@@ -647,7 +646,7 @@ extern const char str_010cd0c4[];
 extern const char str_01076f38[];
 extern const char str_010cd0b8[];
 struct S00d094a0_Cmd { const char* m_name; unsigned m_uiCommandId; int m_08; const char* m_detail; };
-union CountPhase { volatile unsigned ticks; int bytes; };
+union CountPhase { unsigned ticks; int bytes; };
 union StreamPhase { hkMonitorStream* stream; int capacity; };
 struct CapPair {StreamPhase pointer;int capacity2;};
 __forceinline void S00d094a0_beginList(const char* name, const char* detail)
@@ -657,7 +656,6 @@ __forceinline void S00d094a0_beginList(const char* name, const char* detail)
     if ((char*)p < t->m_capacityMinus16.m_storage) {
         p->m_name = name;
         p->m_detail = detail;
-        _ReadWriteBarrier();
         unsigned stamp;
         __asm {
             rdtsc
@@ -673,7 +671,6 @@ __forceinline void S00d094a0_timer(const char* name)
     S00d094a0_Cmd* p = (S00d094a0_Cmd*)t->m_end.m_storage;
     if ((char*)p < t->m_capacityMinus16.m_storage) {
         p->m_name = name;
-        _ReadWriteBarrier();
         unsigned stamp;
         __asm {
             rdtsc
@@ -959,7 +956,6 @@ static __forceinline void mark16(hkMonitorStream* buf, char* name, char* name2, 
     if (cur < (int*)buf->m_capacityMinus16.m_storage) {
         cur[0] = (int)name;
         cur[3] = (int)name2;
-        _ReadWriteBarrier();
         *stampOut = (unsigned int)__rdtsc();
         cur[1] = (int)*stampOut;
         buf->m_end.m_storage = (char*)(cur + 4);
@@ -970,7 +966,6 @@ static __forceinline void mark12(hkMonitorStream* buf, char* name, volatile unsi
     int* cur = (int*)buf->m_end.m_storage;
     if (cur < (int*)buf->m_capacityMinus16.m_storage) {
         cur[0] = (int)name;
-        _ReadWriteBarrier();
         *stampOut = (unsigned int)__rdtsc();
         cur[1] = (int)*stampOut;
         buf->m_end.m_storage = (char*)(cur + 3);

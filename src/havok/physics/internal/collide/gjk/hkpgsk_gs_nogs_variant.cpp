@@ -301,7 +301,7 @@ struct Result
 };
 // @fnv 0x00da8350
 // src: GUESS 0x00da8350 (confidence: low)
-static __declspec(noinline) Result
+static Result
     HkpgskGsNogs_ComputeValues_00da8350(const __m128* pkPoint, const __m128* pkOrigin, const __m128* pkNormal, __m128* pkNormalOut)
 {
 

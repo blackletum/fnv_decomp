@@ -191,7 +191,7 @@ void hkpSphereMotion::getInertiaLocal(int out)
 {
     hkReal x = m_inertiaAndMassInv.x;
     hkReal y = (double)x < DAT_010c9300 ? DAT_0104da4c : x;
-    hkMatrix3* p0 = (hkMatrix3*)(*(volatile int*)&out);
+    hkMatrix3* p0 = (hkMatrix3*)(*(int*)&out);
     float* p = reinterpret_cast<float*>(p0);
     hkReal inv = 1.0f / y;
     _mm_store_ps(p, _mm_setzero_ps());

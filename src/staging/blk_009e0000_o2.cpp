@@ -4627,7 +4627,7 @@ struct RefCounted
 // src: GUESS 0x009fcf60 (confidence: low)
 unsigned long __stdcall Object_ProcessAndReturnValue_009fcf60(RefCounted* pkObject)
 {
-    InterlockedIncrement((long volatile*)&pkObject->m_uiRefCount);
+    InterlockedIncrement((long*)&pkObject->m_uiRefCount);
     return pkObject->m_uiRefCount > 1 ? pkObject->m_uiRefCount : 1;
 }
 
@@ -4639,7 +4639,7 @@ class FUN_009fcf80_cls
     virtual void v08();
     virtual ~FUN_009fcf80_cls();
     unsigned int unk04;
-    volatile long m_lRefCount;
+    long m_lRefCount;
 };
 // Decrements m_lRefCount; deletes self when it reaches zero, otherwise returns the remaining reference count clamped to a minimum of 1.
 // @fnv 0x009fcf80

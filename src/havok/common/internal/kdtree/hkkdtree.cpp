@@ -174,10 +174,10 @@ struct FUN_00d97770_base
 
 struct FUN_00d97810_cls
 {
-    volatile unsigned int m_00;
-    volatile unsigned int m_04;
-    volatile unsigned int m_08;
-    volatile unsigned int m_0c;
+    unsigned int m_00;
+    unsigned int m_04;
+    unsigned int m_08;
+    unsigned int m_0c;
     unsigned int unk10;
     unsigned int unk14;
     unsigned int unk18;
@@ -269,7 +269,7 @@ void FUN_00d97850_cls::hkKdTree_dtor()
     {
         alloc->Free(m_pData00, (flags & 0x3fffffffu) * 8);
     }
-    *(volatile unsigned int*)&m_nFlags08 = 0x80000000u;
+    *(unsigned int*)&m_nFlags08 = 0x80000000u;
     *(void* volatile*)&m_pData00 = 0;
 }
 }  // namespace fnv_00d97850

@@ -305,7 +305,7 @@ void __cdecl hkCollideCapsuleUtilManifoldCapsVsCaps(const void*, float, const vo
 // pdb: getThreeClosestPointsInl | hkpCapsuleCapsuleAgent.obj | retail, upstream name already matches, high
 // pdb params: bodyA, bodyB, input, points
 // pdb locals: pB, pA
-static __declspec(noinline) void getThreeClosestPointsInl(Capsule* bodyA, TransformOutput* bodyB, Context* input, Capsule* points)
+static void getThreeClosestPointsInl(Capsule* bodyA, TransformOutput* bodyB, Context* input, Capsule* points)
 {
     const float* nodeA = bodyA->unk00;
     float scaleValue = input->scale;

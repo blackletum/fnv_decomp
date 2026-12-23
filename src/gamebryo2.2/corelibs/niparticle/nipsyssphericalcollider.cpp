@@ -20,7 +20,7 @@
 extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(long volatile*);
 inline void NiRefObject::DecRefCount()
 {
-    if (InterlockedDecrement(reinterpret_cast<long volatile*>(&m_uiRefCount)) == 0)
+    if (InterlockedDecrement(reinterpret_cast<long*>(&m_uiRefCount)) == 0)
         DeleteThis();
 }
 inline unsigned int NiStream::GetFileVersion() const

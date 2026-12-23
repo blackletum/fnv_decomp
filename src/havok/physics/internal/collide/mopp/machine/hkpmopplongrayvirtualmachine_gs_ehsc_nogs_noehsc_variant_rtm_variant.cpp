@@ -178,7 +178,7 @@ LongRayBool LongRayVm::UpdateState_00dd2df0(const void* collection, const LongRa
 
 extern void continueRayTraversal(LongRayVm*, const LongRayQueryInt*, const unsigned char*, LongRayQueryFloat*, int);
 // src: XBOX_PDB 0x00dd1f30
-__declspec(noinline) void LongRayVm::hkpMoppLongRayVirtualMachine_queryRayOnTree(const LongRayQueryInt* query, const unsigned char* PC,
+void LongRayVm::hkpMoppLongRayVirtualMachine_queryRayOnTree(const LongRayQueryInt* query, const unsigned char* PC,
                                                   LongRayQueryFloat* fQuery, int chunkOffset)
 {
     LongRayQueryFloat ray = *fQuery;

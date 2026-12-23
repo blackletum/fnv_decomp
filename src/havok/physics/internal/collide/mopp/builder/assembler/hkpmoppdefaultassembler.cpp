@@ -92,7 +92,7 @@ void S_00e066f0::CopyOffsets(const S_00e066f0_Src* src)
 
 struct AlignRange
 {
-    volatile int m_iMinControlPoint;
+    int m_iMinControlPoint;
     volatile int m_iMaxControlPoint;
 };
 
@@ -2498,7 +2498,7 @@ void __cdecl ResizeAudioStream(hkMemoryAllocator* mem, void* array, int sizeElem
 // src: HAVOK_LIB 0x00e08320
 // pdb: copyJumpCommandInfo | hkpMoppDefaultAssembler.obj | retail, upstream name already matches, high
 // pdb params: newCommands, originalCommands, offset
-static __declspec(noinline) void copyJumpCommandInfo(hkArrayBase<Pair>* newCommands, hkArrayBase<Pair>* originalCommands, int offset)
+static void copyJumpCommandInfo(hkArrayBase<Pair>* newCommands, hkArrayBase<Pair>* originalCommands, int offset)
 {
     hkArrayBase<Pair>* const* pp = &newCommands;
     hkArrayBase<Pair>* src = *pp;
@@ -3320,7 +3320,7 @@ struct CodeCopySource : FUN_00e065f0
 // pdb: copyCodeAndEmbedTerminals | hkpMoppDefaultAssembler.obj | retail, upstream name already matches, high
 // pdb params: chunkInfo, codeWithTerminals, codeWithoutTerminals, terminals
 // pdb locals: assertBuf, ostr
-static __declspec(noinline) int copyCodeAndEmbedTerminals(BvTree* chunkInfo, CodeCopySource* codeWithTerminals, hkArrayBase<int>* codeWithoutTerminals,
+static int copyCodeAndEmbedTerminals(BvTree* chunkInfo, CodeCopySource* codeWithTerminals, hkArrayBase<int>* codeWithoutTerminals,
                                              FUN_00e065f0* terminals)
 {
     int padding = (-codeWithTerminals->m_offset) & 3;

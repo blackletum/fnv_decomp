@@ -410,15 +410,15 @@ class FUN_00de4f20_cls
 FUN_00de4f20_cls* FUN_00de4f20_cls::InitializeFields_00de4f20(const Vec4i* p0, const Vec4i* p1, const Vec4i* p2, const Vec4i* p3)
 {
     float one = 1.0f;
-    *(volatile int*)&m_08 = 0;
-    *(volatile int*)&m_50 = 7;
-    *(volatile unsigned short*)&m_06 = 1;
+    *(int*)&m_08 = 0;
+    *(int*)&m_50 = 7;
+    *(unsigned short*)&m_06 = 1;
     _mm_store_ps((float*)((char*)this + 0x10), _mm_setzero_ps());
     _mm_store_ps((float*)((char*)this + 0x20), _mm_setzero_ps());
     _mm_store_ps((float*)((char*)this + 0x30), _mm_setzero_ps());
-    *(volatile float*)&m_rot0.s.x = one;
-    *(volatile float*)&m_rot1.s.y = one;
-    *(volatile float*)&m_rot2.s.z = one;
+    *(float*)&m_rot0.s.x = one;
+    *(float*)&m_rot1.s.y = one;
+    *(float*)&m_rot2.s.z = one;
     _mm_store_ps((float*)&m_kAxisEndPoints.v, _mm_setzero_ps());
     m_vptr = (int)&DAT_010d828c;
     m_60 = *p0;

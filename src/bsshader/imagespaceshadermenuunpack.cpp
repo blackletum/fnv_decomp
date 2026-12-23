@@ -42,7 +42,7 @@ template <class T> inline void ReleasePointer(NiPointer<T>& pointer)
     T* old = pointer.m_pObject;
     if (old)
     {
-        volatile long& refs = *reinterpret_cast<volatile long*>(&old->m_uiRefCount);
+        volatile long& refs = *reinterpret_cast<long*>(&old->m_uiRefCount);
         if (!InterlockedDecrement(&refs))
             old->DeleteThis();
         pointer.m_pObject = 0;

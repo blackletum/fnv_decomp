@@ -193,7 +193,7 @@ unsigned int* __cdecl NiColorExtraData_CreateObject()
         f[2] = 0.0f;
         f[3] = 0.0f;
 
-        volatile float* vf = (volatile float*)&ptr[3];
+        volatile float* vf = (float*)&ptr[3];
         vf[0] = f[0];
         vf[1] = f[1];
         vf[2] = f[2];

@@ -47,7 +47,6 @@ inline bool NiPoint3::operator==(const NiPoint3& other) const
 #include "../../include/ShadowSceneNode.h"
 #include "../../include/NiTimeController.h"
 #include "../../include/TESObjectREFR.h"
-#pragma optimize("",off)
 int TruncateFloatToInt(float value);
 void __cdecl Deallocate(void*);
 struct FUN_00533260_holder {

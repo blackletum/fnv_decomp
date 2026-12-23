@@ -111,8 +111,7 @@ extern "C" void __cdecl hkpSphereSphereAgent_staticGetPenetrations(void* bodyA, 
         STraceRec* pRec = pBuf->unk04;
         pRec->unk00 = "TtSphereSphere";
         {
-            _ReadWriteBarrier();
-            volatile unsigned int stamp = (unsigned int)__rdtsc();
+            unsigned int stamp = (unsigned int)__rdtsc();
             pRec->unk04 = stamp;
         }
         pBuf->unk04 = pRec + 1;
@@ -133,8 +132,7 @@ extern "C" void __cdecl hkpSphereSphereAgent_staticGetPenetrations(void* bodyA, 
         STraceRec* pRec2 = pBuf2->unk04;
         pRec2->unk00 = "Et";
         {
-            _ReadWriteBarrier();
-            volatile unsigned int stamp = (unsigned int)__rdtsc();
+            unsigned int stamp = (unsigned int)__rdtsc();
             pRec2->unk04 = stamp;
         }
         pBuf2->unk04 = pRec2 + 1;

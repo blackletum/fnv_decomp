@@ -148,7 +148,6 @@ __forceinline void S00d09020_trace(const char* tag, volatile unsigned int& ticks
     if (e < (hkMonitorStream::TimerCommand*)s->m_capacityMinus16.m_storage)
     {
         e->m_commandAndMonitor = tag;
-        _ReadWriteBarrier();
         ticks = (unsigned int)__rdtsc();
         e->m_time0 = ticks;
         s->m_end.m_storage = (char*)e + 12;

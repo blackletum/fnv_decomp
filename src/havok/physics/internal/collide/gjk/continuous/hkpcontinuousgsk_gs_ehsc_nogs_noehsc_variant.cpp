@@ -195,7 +195,7 @@ extern const double DAT_010290f0;
 
 // @fnv 0x00db49b0
 // src: GUESS 0x00db49b0 (confidence: low)
-static __declspec(noinline) float HkpcontinuousgskGsEhscNogsNoehsc_ComputeValues_00db49b0(char* a, char* b, __m128* p, __m128* v0, __m128* v1, __m128* v2, float t)
+static float HkpcontinuousgskGsEhscNogsNoehsc_ComputeValues_00db49b0(char* a, char* b, __m128* p, __m128* v0, __m128* v1, __m128* v2, float t)
 {
     float tmp;
     float d1;
@@ -251,8 +251,8 @@ char* volatile dbBodyB;
 __m128* volatile dbPoint;
 __m128* volatile dbDirection;
 __m128* volatile dbVelocity;
-volatile float dbTime;
-volatile float dbResult;
+float dbTime;
+float dbResult;
 void evaluatePlaneDistance()
 {
     dbResult = HkpcontinuousgskGsEhscNogsNoehsc_ComputeValues_00db49b0(dbBodyA, dbBodyB, dbPlanes, dbPoint, dbDirection, dbVelocity, dbTime);

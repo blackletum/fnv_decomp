@@ -95,7 +95,6 @@ extern "C" LocalM128 _mm_set_ps(float,float,float,float);
 extern "C" LocalM128 _mm_setr_ps(float,float,float,float);
 extern "C" LocalM128 _mm_set_ps1(float);
 extern "C" LocalM128 _mm_set_ss(float);
-extern "C" void _ReadWriteBarrier();
 extern "C" void _ReadBarrier();
 extern "C" void _WriteBarrier();
 extern "C" void _mm_store_ss(float*,LocalM128);
@@ -108,7 +107,6 @@ extern "C" LocalM128 _mm_sub_ps(LocalM128, LocalM128);
 struct hkQuatStore_e52d90 { LocalM128 m_vec; };
 struct Shorts_e52d90 { short a; short b; short c; };
 void __cdecl hkQuatStore_e52d90_ComputeValues_00e52d90(const unsigned short* in, hkQuatStore_e52d90* out);
-extern "C" void _ReadWriteBarrier();
 static __forceinline int readPacked(const unsigned char* q) {int a=q[0]; int b=q[1]; int c=q[2]; return ((a<<8)+b<<8)+c;}
 static __forceinline int readUpper(const unsigned char* q) {return ((q[0]<<8)+q[1]<<8)+q[2];}
 struct P1 { union { struct { int f0; int f4; int xyz[3]; int f14; }; int fields[6]; }; };
@@ -229,12 +227,9 @@ struct Cls {
   void Interpret_Thunk(P1* a1, unsigned char* p, F8* a3);
   __forceinline void interpret(P1* a1, unsigned char* p, F8* const& a3);
 };
-extern "C" void _ReadWriteBarrier();
 __forceinline int rightPacked(const unsigned char* q){return ((q[0]<<8)+q[1]<<8)+q[2];}
-extern "C" void _ReadWriteBarrier();
-__forceinline int packedLocal(const unsigned char* q){_ReadWriteBarrier(); int a=q[0]; return ((a<<8)+q[1]<<8)+q[2];}
-extern "C" void _ReadWriteBarrier();
-static __forceinline int read24(const unsigned char* q) {_ReadWriteBarrier(); int a=q[0]; int b=q[1]; int c=q[2]; return ((a<<8)+b<<8)+c;}
+__forceinline int packedLocal(const unsigned char* q){ int a=q[0]; return ((a<<8)+q[1]<<8)+q[2];}
+static __forceinline int read24(const unsigned char* q) { int a=q[0]; int b=q[1]; int c=q[2]; return ((a<<8)+b<<8)+c;}
 extern "C" LocalM128 _mm_load_ps(const float*);
 extern "C" LocalM128 _mm_add_ps(LocalM128, LocalM128);
 extern "C" LocalM128 _mm_sub_ps(LocalM128, LocalM128);

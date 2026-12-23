@@ -150,7 +150,7 @@ void __cdecl ResizeAudioStream(void* mem, void* array, int sizeElem);
 // src: HAVOK_LIB 0x00ddf370
 // pdb: _newCommand | hkStreamStatisticsCollector.obj | retail, upstream name already matches, high
 // pdb params: stream, nameLen
-static __declspec(noinline) int* _newCommand(hkArrayCharLocalForm* stream, int nameLen)
+static int* _newCommand(hkArrayCharLocalForm* stream, int nameLen)
 {
     int* pSlot;
     if (stream->m_iElementCount > 0)
@@ -231,7 +231,7 @@ struct NodeAllocator
 };
 extern "C" int __cdecl hkString_strCmp(const char* a, const char* b);
 // src: HAVOK_LIB 0x00ddf070
-static __declspec(noinline) MonitorNode* _newNode(const char* name, MonitorStrings* strings, MonitorNode* parent,
+static MonitorNode* _newNode(const char* name, MonitorStrings* strings, MonitorNode* parent,
                                                       int allocSize, int stringTable)
 {
     if (!name)

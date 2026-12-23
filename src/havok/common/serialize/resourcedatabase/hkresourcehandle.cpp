@@ -904,7 +904,7 @@ struct FUN_00e2e9e0_class
 {
     void* m_class;
     unsigned short unk04;
-    volatile unsigned short m_handle;
+    unsigned short m_handle;
     volatile int m_iObjectReferenceCount;
     hkStringPtr m_target;
     int m_uiStandInValue;

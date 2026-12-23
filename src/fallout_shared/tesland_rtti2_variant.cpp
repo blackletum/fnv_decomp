@@ -7,7 +7,6 @@
 #include "../../include/TESForm.h"
 #include "../../include/TESObjectCELL.h"
 #include "../../include/TESObjectLAND.h"
-#pragma optimize("", off)
 int TruncateFloatToInt(float value);
 
 struct LandDuplicateCalls

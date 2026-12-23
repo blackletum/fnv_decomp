@@ -908,12 +908,12 @@ class FUN_00d74d40_cls
   public:
     unsigned char m_00;
     float m_04;
-    volatile unsigned char m_08;
-    volatile unsigned char m_09;
-    volatile unsigned char m_0a;
-    volatile unsigned char m_0b;
-    volatile unsigned char m_0c;
-    volatile unsigned char m_0d;
+    unsigned char m_08;
+    unsigned char m_09;
+    unsigned char m_0a;
+    unsigned char m_0b;
+    unsigned char m_0c;
+    unsigned char m_0d;
 
     FUN_00d74d40_cls* hkgpConvexHull_BuildConfig_BuildConfig();
 };
@@ -1686,8 +1686,8 @@ struct D78ea0Item
     ItemData528* data;
     int unk0c;
     D78ea0Child* m10;
-    __declspec(noinline) D78ea0Key* GetValue_00d74e00();
-    __declspec(noinline) int EvaluateValue_00d75050();
+    D78ea0Key* GetValue_00d74e00();
+    int EvaluateValue_00d75050();
 
     void ProcessState_00d76120(int a1, D78ea0Arr* arr);
 };

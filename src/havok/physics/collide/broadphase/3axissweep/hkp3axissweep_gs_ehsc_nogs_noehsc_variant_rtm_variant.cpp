@@ -711,7 +711,7 @@ static void PushDynamic(ShortVec* v, unsigned short val)
     hkMemoryRouter* h = (hkMemoryRouter*)hkMemoryRouter_getInstance();
     if (v->m_04 == (v->m_08 & 0x3fffffff))
         ResizeAudioStream(h->m_heap, v, 2);
-    U16* p = v->m_00 + *(volatile int*)&v->m_04;
+    U16* p = v->m_00 + *(int*)&v->m_04;
     p->v = val;
     v->m_04++;
 }
@@ -1477,7 +1477,7 @@ struct S4ef0Node {
 };
 struct S4ef0Marker { unsigned short m_usIndex,m_uiFilterValue; hkArrayBase<unsigned short> m_kMarkerIndices; };
 struct S4ef0Axis : hkArrayBase<Entry> { const Entry* LowerBoundEntry(const Entry* first,const Entry* last,unsigned short key) const; };
-__declspec(noinline) const Entry* S4ef0Axis::LowerBoundEntry(const Entry* start,const Entry* end,unsigned short value) const {
+const Entry* S4ef0Axis::LowerBoundEntry(const Entry* start,const Entry* end,unsigned short value) const {
  while(end-start>16) {
   const Entry* mid=start+((end-start)>>1);
   if(mid->key<value) start=mid; else end=mid;
@@ -1756,13 +1756,13 @@ struct BatchNodeArray:SweepStorageBase<SweepBatchNode> {};
 struct BatchMarker { unsigned short node,value; unsigned short* data; int size,capacity; };
 struct SortArr15 {
     Endpoint* data; int size; int cap;
-    __declspec(noinline) void* LowerBoundEntry(void* begin, void* end, int thresh);
+    void* LowerBoundEntry(void* begin, void* end, int thresh);
     int hkp3AxisSweep_hkpBpAxis_insertTail(void* base, int idx, void* newNodes, int numNewEndPoints);
     int MergeSortedEndpoints(void* base, int out, void* ptr, int savedN);
     int MergeEndpointRangesBackward(void* base, int out, void* ptr, int savedN);
     int ProcessEntries_00d19ef0(void* base, int out, void* ptr, int savedN);
 };
-__declspec(noinline) void* SortArr15::LowerBoundEntry(void* begin,void* end,int thresh) {
+void* SortArr15::LowerBoundEntry(void* begin,void* end,int thresh) {
  Endpoint* first=(Endpoint*)begin;Endpoint* last=(Endpoint*)end;
  unsigned short key=(unsigned short)thresh;
  while(last-first>16){Endpoint* middle=first+((last-first)>>1);if(middle->value<key)first=middle;else last=middle;}

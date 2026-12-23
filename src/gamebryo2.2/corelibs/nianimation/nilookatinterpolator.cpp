@@ -246,11 +246,11 @@ bool __fastcall ResolveLookAtName(NiLookAtInterpolator* self)
             if (pNewHandle != g_0109b220)
                 (void)InterlockedIncrement((volatile long*)((char*)pNewHandle - 8));
             if (self->m_kLookAtName.m_kHandle != g_0109b220)
-                (void)pfnDecrement((volatile long*)((char*)self->m_kLookAtName.m_kHandle - 8));
+                (void)pfnDecrement((long*)((char*)self->m_kLookAtName.m_kHandle - 8));
             self->m_kLookAtName.m_kHandle = pNewHandle;
         }
         if (pNewHandle != g_0109b220)
-            (void)pfnDecrement((volatile long*)((char*)pNewHandle - 8));
+            (void)pfnDecrement((long*)((char*)pNewHandle - 8));
         self->m_pkLookAt = 0;
         return true;
     }

@@ -229,7 +229,6 @@ static __forceinline void TimerMark(const char* name, volatile unsigned int& t)
         h->m_commandAndMonitor = name;
         _ReadWriteBarrier();
         t = (unsigned int)__rdtsc();
-        _ReadWriteBarrier();
         h->m_time0 = t;
         s->m_end.m_storage = (char*)(h + 1);
     }
@@ -306,7 +305,7 @@ HkBoolD55 PlaneShapeD55::hkpPlaneShape_castRayImpl(const RayInputD55& input, Ray
 {
     union
     {
-        volatile unsigned int t;
+        unsigned int t;
         float d;
     } u;
     TimerScopeD55 timer("TtrcPlane", u.t);

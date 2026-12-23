@@ -380,7 +380,7 @@ FUN_00e02e40::FUN_00e02e40()
 
 struct E02A80LayoutView : OffsetView
 {
-    __declspec(noinline) char* hkPlatformObjectWriter_getLayout();
+    char* hkPlatformObjectWriter_getLayout();
 };
 
 // src: XBOX_PDB 0x00e02a70

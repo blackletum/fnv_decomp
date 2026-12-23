@@ -411,7 +411,7 @@ void __cdecl Object_UpdateFields_00b26160(char* pBegin, char* pMiddle, char* pEn
 {
     int i;
     int j;
-    volatile float afUnused[168];
+    float afUnused[168];
 
     if ((pEnd - pBegin) / 56 > 40)
     {

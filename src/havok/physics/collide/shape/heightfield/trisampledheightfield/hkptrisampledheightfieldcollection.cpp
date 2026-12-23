@@ -207,7 +207,7 @@ struct FUN_00d26700
     int m_1c;
     volatile float m_f;  // +0x20
     volatile int m_uiX;  // +0x24
-    volatile int m_uiY;  // +0x28
+    int m_uiY;  // +0x28
     volatile int m_uiZ;  // +0x2c
     LocalM128 m_v;          // +0x30
 

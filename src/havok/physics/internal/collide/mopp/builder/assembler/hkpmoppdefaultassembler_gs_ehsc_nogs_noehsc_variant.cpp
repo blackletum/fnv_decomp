@@ -67,8 +67,8 @@ struct S_00e066f0
 };
 struct AlignRange
 {
-    volatile int m_iMinControlPoint;
-    volatile int m_iMaxControlPoint;
+    int m_iMinControlPoint;
+    int m_iMaxControlPoint;
 };
 struct FUN_00e06730_cls
 {
@@ -76,7 +76,7 @@ struct FUN_00e06730_cls
     int unk04;
     int unk08;
     AlignRange m_akRange[3];
-    volatile int m_iShift;
+    int m_iShift;
     int unk28;
     int unk2c;
     int unk30;
@@ -85,8 +85,8 @@ struct FUN_00e06730_cls
     int unk3c;
     int unk40;
     int unk44;
-    volatile int m_aiAlignedMin[3];
-    volatile int m_aiAlignedMax[3];
+    int m_aiAlignedMin[3];
+    int m_aiAlignedMax[3];
     void AlignRanges();
 };
 struct ByteSink

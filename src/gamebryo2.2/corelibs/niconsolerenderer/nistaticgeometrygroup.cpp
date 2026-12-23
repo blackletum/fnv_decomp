@@ -200,7 +200,7 @@ __declspec(nothrow) inline NiTPointerMap<unsigned int, NiVBSet*>::NiTPointerMap(
 // Constructs the group and allocates and zeroes its map bucket array.
 // @fnv 0x00e94ab0
 // pdb: NiStaticGeometryGroup::NiStaticGeometryGroup | NiStaticGeometryGroup.obj | retail, upstream name already matches, high
-__declspec(noinline) __declspec(nothrow) NiStaticGeometryGroup::NiStaticGeometryGroup()
+__declspec(nothrow) NiStaticGeometryGroup::NiStaticGeometryGroup()
 {}
 
 namespace fnv_00e94c00 {

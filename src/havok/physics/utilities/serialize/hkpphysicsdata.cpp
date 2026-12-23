@@ -484,7 +484,7 @@ typedef int Owner::*MemberPtr;
 // src: HAVOK_LIB 0x00d4bf70
 // pdb: tryMoveEntity | hkpPhysicsData.obj | retail, upstream name already matches, high
 // pdb params: fromSystem, toSystem, entity
-static __declspec(noinline) void tryMoveEntity(Owner* fromSystem, Entity* volatile toSystem, MemberPtr valueArg)
+static void tryMoveEntity(Owner* fromSystem, Entity* volatile toSystem, MemberPtr valueArg)
 {
     Entity* entity = toSystem;
     Value* pValue;

@@ -9,7 +9,7 @@ struct AtomicObject
 {
     virtual void GetType();
     virtual void DeleteThis();
-    volatile long refCount;
+    long refCount;
     void IncRefCount()
     {
         InterlockedIncrement(&refCount);

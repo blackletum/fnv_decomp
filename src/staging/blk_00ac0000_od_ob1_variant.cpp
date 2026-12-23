@@ -18290,7 +18290,7 @@ struct FnvString : FnvStringBase
         fopen_0044a730(false, 0);
         AssignCString(text);
     }
-    __declspec(noinline) FnvString(const FnvString& other);
+    FnvString(const FnvString& other);
     __forceinline ~FnvString()
     {
         fopen_0044a730(true, 0);
@@ -18433,7 +18433,7 @@ bool __cdecl FutPairParser(FnvInput* istr, FnvMap* m, FnvString* commentID, int 
         return true;
 }
 
-__declspec(noinline) FnvString::FnvString(const FnvString& other) : FnvStringBase(other)
+FnvString::FnvString(const FnvString& other) : FnvStringBase(other)
 {
     fopen_0044a730(false, 0);
     AssignSubstring(&other, 0, DAT_010173f0);
@@ -30022,7 +30022,7 @@ struct Pair56
     Str28 a;
     Str28 b;
     Pair56(const Pair56& o);
-    __declspec(noinline) void kill(int flags);
+    void kill(int flags);
 };
 // Heavy enough that VC9 /Ob1 refuses the inline and keeps this many locals.
 inline Pair56::Pair56(const Pair56& o) : a(o.a), b(o.b)
@@ -30059,7 +30059,7 @@ Str28::Str28(const Str28& o)
 }
 Str28::~Str28()
 {}
-__declspec(noinline) void Pair56::kill(int)
+void Pair56::kill(int)
 {
     a.~Str28();
     b.~Str28();
@@ -40852,7 +40852,7 @@ struct S5540_String : S5540_StringVal
         staging_std::char_traits<char>::assign(_Myptr()[_Mysize = newsize], char());
     }
 // src: XBOX_PDB 0x0044a730
-    __declspec(noinline) void fopen_0044a730(bool built, unsigned int newsize)
+    void fopen_0044a730(bool built, unsigned int newsize)
     {
         if (!built)
             ;

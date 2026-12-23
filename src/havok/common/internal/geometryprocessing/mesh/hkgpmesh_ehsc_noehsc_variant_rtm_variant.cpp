@@ -1113,7 +1113,7 @@ struct FUN_00e1b750
 {
     int* vtable;
     short unk04;
-    volatile short active06;
+    short active06;
     volatile int f08, f0c, f10, f14, f18;
     int unk1c;
     volatile int f20, f24, f28, f2c, f30;
@@ -1130,7 +1130,7 @@ struct FUN_00e1b750
     int unkf8;
     int unkfc;
     int unk100;
-    volatile float f104;
+    float f104;
     float f108, f10c;
     FUN_00e1b750();
     void ResetState();
@@ -2088,7 +2088,7 @@ class CC0280Stream
     virtual void Unk_00();
     virtual int Write(const void* pvData, int iSize);
 };
-static __declspec(noinline) void CC0280WriteString(CC0280Stream* sb, const char* s)
+static void CC0280WriteString(CC0280Stream* sb, const char* s)
 {
     int iLen = 0;
     while (s[iLen])
@@ -3275,10 +3275,10 @@ static __forceinline float SceneDot3(const SceneVec* a, const SceneVec* b)
 }
 static __forceinline void SceneCopyBone(volatile SceneVec* dst, const SceneBone* b)
 {
-    *(volatile unsigned int*)&dst->x = *(const unsigned int*)&b->m_10.x;
-    *(volatile unsigned int*)&dst->y = *(const unsigned int*)&b->m_10.y;
-    *(volatile unsigned int*)&dst->z = *(const unsigned int*)&b->m_10.z;
-    *(volatile unsigned int*)&dst->w = *(const unsigned int*)&b->m_10.w;
+    *(unsigned int*)&dst->x = *(const unsigned int*)&b->m_10.x;
+    *(unsigned int*)&dst->y = *(const unsigned int*)&b->m_10.y;
+    *(unsigned int*)&dst->z = *(const unsigned int*)&b->m_10.z;
+    *(unsigned int*)&dst->w = *(const unsigned int*)&b->m_10.w;
 }
 struct TriAreaGreater
 {
@@ -4531,7 +4531,7 @@ struct ProbeOutput
     ProbeEdge edge;
     __forceinline ProbeOutput(int status, const ProbeEdge& e) : type(status), edge(e)
     {}
-    __declspec(noinline) ProbeOutput(ProbeRareStatus status, const ProbeEdge& e) : type(status), edge(e)
+    ProbeOutput(ProbeRareStatus status, const ProbeEdge& e) : type(status), edge(e)
     {}
 };
 struct ProbeLocation
@@ -4638,7 +4638,7 @@ template <class T> struct ProbePool
 struct ProbeVPool : ProbePool<ProbeVertex>
 {
 // src: HAVOK_LIB 0x00e247c0
-    __declspec(noinline) ProbeVertex* hkgpAbstractMeshDefinitions_List_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_struct_hkgpAbstractMeshDefinitions_List_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_struct_hkgpTriangulatorBase_VertexBase_struct_hkGeometryProcessing_PoolAllocator_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_32_struct_hkContainerHeapAllocator_Item_struct_hkGeometryProcessing_PoolAllocator_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_32_struct_hkContainerHeapAllocator_allocate(const ProbeVertex& value)
+    ProbeVertex* hkgpAbstractMeshDefinitions_List_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_struct_hkgpAbstractMeshDefinitions_List_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_struct_hkgpTriangulatorBase_VertexBase_struct_hkGeometryProcessing_PoolAllocator_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_32_struct_hkContainerHeapAllocator_Item_struct_hkGeometryProcessing_PoolAllocator_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_32_struct_hkContainerHeapAllocator_allocate(const ProbeVertex& value)
     {
         ProbeVertex* p = (ProbeVertex*)rawAllocate();
         new (p) ProbeVertex(value);
@@ -4653,7 +4653,7 @@ struct ProbeVPool : ProbePool<ProbeVertex>
 struct ProbeTPool : ProbePool<ProbeTriangle>
 {
 // src: HAVOK_LIB 0x00e24850
-    __declspec(noinline) ProbeTriangle* hkgpAbstractMeshDefinitions_List_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Triangle_struct_hkgpAbstractMeshDefinitions_List_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_struct_hkgpTriangulatorBase_VertexBase_struct_hkGeometryProcessing_PoolAllocator_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_32_struct_hkContainerHeapAllocator_Item_struct_hkGeometryProcessing_PoolAllocator_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Triangle_32_struct_hkContainerHeapAllocator_allocate(const ProbeTriangle& value)
+    ProbeTriangle* hkgpAbstractMeshDefinitions_List_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Triangle_struct_hkgpAbstractMeshDefinitions_List_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_struct_hkgpTriangulatorBase_VertexBase_struct_hkGeometryProcessing_PoolAllocator_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Vertex_32_struct_hkContainerHeapAllocator_Item_struct_hkGeometryProcessing_PoolAllocator_struct_hkgpTriangulatorType_struct_hkgpTriangulatorBase_VertexBase_struct_hkgpTriangulatorBase_TriangleBase_struct_hkgpTriangulatorBase_DefaultEdgeData_struct_hkContainerHeapAllocator_struct_hkContainerHeapAllocator_1_Triangle_32_struct_hkContainerHeapAllocator_allocate(const ProbeTriangle& value)
     {
         ProbeTriangle* p = (ProbeTriangle*)rawAllocate();
         new (p) ProbeTriangle(value);

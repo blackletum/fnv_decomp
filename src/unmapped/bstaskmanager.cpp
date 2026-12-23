@@ -48,7 +48,7 @@ struct FUN_00c3fca0_Class
     unsigned int unk4c;
     unsigned int unk50;
     long* unk54;
-    volatile long unk58;
+    long unk58;
     bool __thiscall BSTaskManager_int64_RemoveTask(InputValues* input);
 };
 extern long __cdecl FUN_004019a0(volatile long*);

@@ -249,9 +249,9 @@ struct FUN_00d63c50 : public hkpWorldViewerBase {
     FUN_00d63c50(const hkArray<hkProcessContext*>& contexts);
     int* volatile m_vtbl28;   // +0x28
     int* volatile m_vtbl2c;   // +0x2c
-    volatile int m_30;        // +0x30
-    volatile int m_34;        // +0x34
-    volatile int m_38;        // +0x38
+    int m_30;        // +0x30
+    int m_34;        // +0x34
+    int m_38;        // +0x38
 };
 // the vftables of the class and of its bases
 extern int DAT_010cb1d4;

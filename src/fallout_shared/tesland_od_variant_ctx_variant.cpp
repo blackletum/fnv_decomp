@@ -66,7 +66,6 @@ inline NiPoint3 operator*(float scalar, const NiPoint3& point)
 // src/fallout_shared/tesland_od_variant.cpp - flag-variant unit created 2026-10-17 by flag_variants.py for src/fallout_shared/tesland.cpp functions whose prologue its flags cannot
 // produce (ebp frame in an /O2 unit). Declarations copied from that unit's skeleton; move the functions to their real unit once identified.
 #include "tesland_decls.h"
-#pragma optimize("",off)
 int TruncateFloatToInt(float value);
 void __cdecl Deallocate(void*);
 struct FUN_00533260_holder {

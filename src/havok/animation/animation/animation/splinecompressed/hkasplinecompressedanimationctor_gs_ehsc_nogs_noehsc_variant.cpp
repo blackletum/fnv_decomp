@@ -473,7 +473,7 @@ __declspec(noinline) hkVector4 Se31d50_Anim::hkArrayBase_ProcessEntries_00e314c0
     return m;
 }
 // src: HAVOK_LIB 0x00e311f0
-__declspec(noinline) unsigned char Se31d50_Anim::hkaSplineCompressedAnimation_isStatic(const hkVector4& mean, const hkVector4& minp,
+unsigned char Se31d50_Anim::hkaSplineCompressedAnimation_isStatic(const hkVector4& mean, const hkVector4& minp,
                                                               const hkVector4& maxp, float tol,
                                                               const hkVector4& I)
 {
@@ -500,7 +500,7 @@ __declspec(noinline) unsigned char Se31d50_Anim::hkaSplineCompressedAnimation_pa
 {
     return (unsigned char)(mask | (floatQuatization << 1));
 }
-__declspec(noinline) void Se31d50_Anim::FillInterpolatedValues(int n, Se31d50_FltArr& U, float a, float b)
+void Se31d50_Anim::FillInterpolatedValues(int n, Se31d50_FltArr& U, float a, float b)
 {
     U[0] = a;
     U[n] = b;
@@ -510,7 +510,7 @@ __declspec(noinline) void Se31d50_Anim::FillInterpolatedValues(int n, Se31d50_Fl
     }
 }
 // src: GUESS 0x00e310c0 (confidence: low)
-__declspec(noinline) void Se31d50_Anim::hkVector4_ProcessEntries_00e310c0(const hkQsTransform* src, int numTracks, int numFrames, int first,
+void Se31d50_Anim::hkVector4_ProcessEntries_00e310c0(const hkQsTransform* src, int numTracks, int numFrames, int first,
                                                      int track, Se31d50_VecArr& a, Se31d50_VecArr& b, Se31d50_VecArr& c)
 {
     for (int i = 0; i < numFrames; i++)
