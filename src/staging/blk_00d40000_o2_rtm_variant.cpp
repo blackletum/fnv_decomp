@@ -1862,7 +1862,7 @@ int d20_probe(void);
 //
 // The original keeps its operands in registers (base in ecx, type code in
 // eax): it is a helper VC9 gives a private register convention because its
-// callers are known at compile time. Defining it as a static noinline
+// callers are known at compile time. Defining it as a static
 // helper with its caller in this file reproduces that convention.
 extern volatile int g_base_d4b390;
 extern volatile int g_code_d4b390;

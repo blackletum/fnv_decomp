@@ -2158,8 +2158,6 @@ template<int Mode> static inline void TickWrite(const char* name, volatile unsig
         TimerCommandD0* h = (TimerCommandD0*)s->m_kRayEnd;
         h->m_name = name;
         t = (unsigned int)__rdtsc();
-        if (Mode == 1) ;
-        if (Mode == 2) ;
         h->m_uiCommandId = t;
         s->m_kRayEnd = (char*)(h + 1);
     }

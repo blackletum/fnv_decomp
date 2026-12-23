@@ -1656,8 +1656,6 @@ template<int Mode> static inline void TickWrite(const char* name, volatile unsig
         TimerCommand_ctsim* h = reinterpret_cast<TimerCommand_ctsim*>(s->m_kRayEnd.val());
         h->m_pCommandName = name;
         t = (unsigned int)__rdtsc();
-        if (Mode == 1) ;
-        if (Mode == 2) ;
         h->m_uiStartTicks = t;
         s->m_kRayEnd = (char*)(h + 1);
     }

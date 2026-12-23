@@ -443,7 +443,7 @@ struct ShapeRayCastOutput
     }
 };
 
-// Pack unit supplies static noinline overloads for both helpers:
+// Pack unit supplies static overloads for both helpers:
 // a960 Sph_Seg form puts the hitKeys (int*) param in EAX;
 // a610 Out-first form puts the out param in EDI.
 

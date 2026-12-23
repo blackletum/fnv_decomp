@@ -5592,7 +5592,7 @@ struct bhkTriSampledHeightFieldBvTreeShape_View2 : CAFBase // src: EXE 0x0104dac
     void bhkSerializable_Kill();
 };
 // FUN_00cb0aa0: allocator-backed string dup. Takes the source string in the
-// caller's edi (private convention derived for this static noinline helper):
+// caller's edi (private convention derived for this static helper):
 // length via FUN_00cb10d0 (+1 for the NUL), block allocated through the task
 // memory router's allocator, contents filled by FUN_00cb1090.
 struct FNVTaskMemoryRouter;
