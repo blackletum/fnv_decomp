@@ -3,8 +3,7 @@
 
 #include "fnv_asm_helpers.h"
 #include "../../../../../include/Pair.h"
-// src/havok/common/serialize/copier/hkobjectcopier.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/common/serialize/copier/hkobjectcopier.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/common/serialize/copier/hkobjectcopier.cpp
 
 // Compares byte 0xc of two entries and returns 1 if equal and byte 0xd also matches or byte 0xc is 0x18, otherwise 0.
 // @fnv 0x00e032d0

@@ -7,12 +7,9 @@
 #define FNV64_HKVECTOR4_OWN_SETSUB4_consthkVector4_consthkVector4   // this unit defines its own form
 #define FNV64_HKVECTOR4_OWN_ASSIGN   // this unit defines its own hkVector4 assign form
 #define FNV64_HKVECTOR4_OWN_COPY   // this unit defines its own hkVector4 copy form
-// src/staging/blk_00e40000_o2_gs_nogs_variant_rtm_variant.cpp - RTM variant unit created 2026-11-01 by rtm_route.py: community reworks of src/staging/blk_00e40000_o2_gs_nogs_variant.cpp that match byte for byte only
-// with VC9 RTM (cl 15.00.21022.08, the compiler the game was built with). Declarations copied from that unit's skeleton.
+// src/staging/blk_00e40000_o2_gs_nogs_variant_rtm_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
-// src/staging/blk_00e40000_o2_gs_nogs_variant.cpp - flag-variant unit created 2026-10-31 by flag_proofs.py: contributor code for these functions matched byte for
-// byte only under /MT /O2 /GS- /EHsc /Gy (unit src/staging/blk_00e40000_o2.cpp lists /MT /O2 /GS /EHsc /Gy). Declarations copied from that unit's skeleton; move the functions
-// to their real unit once identified.
+// src/staging/blk_00e40000_o2_gs_nogs_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
 #include "fnv_asm_helpers.h"
 #include "../../include/hkpConstraintInstance.h"
@@ -50,8 +47,7 @@ __forceinline const hkVector4& hkMatrix3::getColumn(int x) const
     return (&m_kColumn0)[x];
 }
 
-// src/staging/blk_00e40000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00e40000_o2.cpp: functions whose original source file is not known yet
 struct FUN_00e428f0_class {
     void Remove(void*);
     void hkpVehicleCastBatchingManager_removeVehicle(void* vehicle);
@@ -453,7 +449,7 @@ public:
 //   00e4ae88  c2 04 00                 ret 4
 //
 // This is a CONSTRUCTOR of the class whose vftable lives at 0x010ec1ec
-// (hkxMaterialShaderSet - see tools/pe.py rtti 0x010ec1ec).  A constructor
+// (hkxMaterialShaderSet, RTTI at 0x010ec1ec).  A constructor
 // returns `this` in EAX, so `this` is live-out in EAX and MSVC emits the vptr
 // store through EAX (a hand written `this->m_vtbl = ...` would instead give
 // `mov eax,OFFSET sym / mov [ecx],eax`).  The single 4-byte stack argument is

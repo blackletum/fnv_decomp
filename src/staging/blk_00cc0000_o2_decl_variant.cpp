@@ -1,11 +1,8 @@
 #include "../../include/NiTArray.h"
 
-// src/staging/blk_00cc0000_o2_decl_variant.cpp - declaration variant unit created 2026-10-26 by decl_variants.py for paused function 0x00ccc440: the skeleton of src/staging/blk_00cc0000_o2.cpp
-// with declarations corrected to what the original code does (unit: struct MM { void Deallocate(void*); }; -> struct MM { void Deallocate(void*); void* Allocate(unsigned ). Move the function to its real unit once
-// that unit declares it this way.
+// src/staging/blk_00cc0000_o2_decl_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
-// src/staging/blk_00cc0000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00cc0000_o2.cpp: functions whose original source file is not known yet
 #include "../../include/AutoMemContext.h"
 #include "../../include/NiStream.h"
 // bhkConstraintBaseSI_blk_00cc0000_o2_decl_variant: local type (was include/bhkConstraintBaseSI.h, which had no evidence of one real class); its methods are 0x00c8a230 hkConstraintCinfo::LoadBinary, 0x00c8a330 hkConstraintCinfo::LoadMotor (no shared hkConstraintCinfo header yet)

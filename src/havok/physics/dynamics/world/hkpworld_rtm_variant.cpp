@@ -1,11 +1,9 @@
 #include "../../../../../include/BSThreadCriticalSectionPC.h"
 #include "../../../../../include/hkArray.h"
-// src/havok/physics/dynamics/world/hkpworld_rtm_variant.cpp - RTM variant unit created 2026-11-01 by rtm_route.py: community reworks of src/havok/physics/dynamics/world/hkpworld.cpp that match byte for byte only
-// with VC9 RTM (cl 15.00.21022.08, the compiler the game was built with). Declarations copied from that unit's skeleton.
+// src/havok/physics/dynamics/world/hkpworld_rtm_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
 
-// src/havok/physics/dynamics/world/hkpworld.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/physics/dynamics/world/hkpworld.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/physics/dynamics/world/hkpworld.cpp
 // VC9 recognizes this intrinsic type and the declarations below directly.
 // Retain the unit's SIMD representation when shared headers request xmmintrin.h.
 #define _INCLUDED_MM2

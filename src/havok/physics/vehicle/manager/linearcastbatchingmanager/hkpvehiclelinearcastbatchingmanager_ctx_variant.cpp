@@ -1,8 +1,7 @@
 
-// hkpvehiclelinearcastbatchingmanager_ctx_variant.cpp: context variant of src/havok/physics/vehicle/manager/linearcastbatchingmanager/hkpvehiclelinearcastbatchingmanager.cpp: its stripped skeleton, as these functions were checked
+// Functions of src/havok/physics/vehicle/manager/linearcastbatchingmanager/hkpvehiclelinearcastbatchingmanager.cpp, kept apart from it (build/units.json gives the flags they build with)
 // against, for verified matches whose own declarations clash with the unit's current types.
-// src/havok/physics/vehicle/manager/linearcastbatchingmanager/hkpvehiclelinearcastbatchingmanager.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/physics/vehicle/manager/linearcastbatchingmanager/hkpvehiclelinearcastbatchingmanager.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/physics/vehicle/manager/linearcastbatchingmanager/hkpvehiclelinearcastbatchingmanager.cpp
 #include "havok/hkpVehicleLinearCastBatchingManager.h"
 #include "../../../../../../include/hkMonitorStream.h"
 #include "../../../../../../include/hkMonitorStream.h"

@@ -4,8 +4,7 @@
 
 #include "../../include/hkArray.h"
 
-// src/staging/blk_00d40000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00d40000_o2.cpp: functions whose original source file is not known yet
 
 // Keep the unit's SIMD intrinsic ABI when loading the shared vector declaration.
 // Exe 0x00d48fc0 FUN_00d48fc0: retain this LocalM128 view; the CRT type does not preserve this unit.
@@ -4200,7 +4199,7 @@ int d20_probe(void)
 //
 // The original keeps its operands in registers (base in ecx, type code in
 // eax): it is a helper VC9 gives a private register convention because its
-// callers are known at compile time. Defining it as a static noinline
+// callers are known at compile time. Defining it as a static
 // helper with its caller in this file reproduces that convention.
 int g_base_d4b390;
 int g_code_d4b390;

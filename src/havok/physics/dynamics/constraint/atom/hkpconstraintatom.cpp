@@ -1,8 +1,7 @@
 namespace sd21cc0 { class Target; int __cdecl Object_Dispatch_Thunk(Target*, int, int); }
 
 
-// src/havok/physics/dynamics/constraint/atom/hkpconstraintatom.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/physics/dynamics/constraint/atom/hkpconstraintatom.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/physics/dynamics/constraint/atom/hkpconstraintatom.cpp
 
 #include "../../../../../../include/Transform.h"
 #include "../../../../../../include/hkContactPoint.h"

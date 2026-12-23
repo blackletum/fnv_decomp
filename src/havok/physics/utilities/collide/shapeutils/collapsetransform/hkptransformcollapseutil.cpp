@@ -39,8 +39,7 @@ extern "C" LocalM128 _mm_setzero_ps();
 #include "../../../../../../../include/hkQuaternion.h"
 #include "../../../../../../../include/hkReferencedObject.h"
 
-// src/havok/physics/utilities/collide/shapeutils/collapsetransform/hkptransformcollapseutil.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/physics/utilities/collide/shapeutils/collapsetransform/hkptransformcollapseutil.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/physics/utilities/collide/shapeutils/collapsetransform/hkptransformcollapseutil.cpp
 
 struct ShapeRefArray
 {

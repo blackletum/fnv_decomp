@@ -28,13 +28,10 @@ inline hkSimdReal hkVector4::dot3(const hkVector4& x) const
     __m128 z = _mm_shuffle_ps(m, m, 0xaa);
     return hkSimdReal(_mm_add_ss(z, xy));
 }
-// src/havok/animation/animation/motion/default/hkadefaultanimatedreferenceframe_gs_nogs_variant.cpp - flag-variant unit created 2026-10-31 by flag_proofs.py: contributor code for these functions matched byte for
-// byte only under /MT /O2 /GS- /EHsc /Gy (unit src/havok/animation/animation/motion/default/hkadefaultanimatedreferenceframe.cpp lists /MT /O2 /GS /EHsc /Gy). Declarations copied from that unit's skeleton; move the functions
-// to their real unit once identified.
+// src/havok/animation/animation/motion/default/hkadefaultanimatedreferenceframe_gs_nogs_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
 
-// src/havok/animation/animation/motion/default/hkadefaultanimatedreferenceframe.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/animation/animation/motion/default/hkadefaultanimatedreferenceframe.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/animation/animation/motion/default/hkadefaultanimatedreferenceframe.cpp
 struct FUN_00e41080_Obj
 {
     int unk00;

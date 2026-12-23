@@ -47,8 +47,7 @@ public:
 // Preserve the non-throwing router lookup used by this unit's array cleanup.
 hkMemoryRouter& __cdecl getHavokMonitorStream() throw();
 inline void* __cdecl hkErrStream::operator new(std::size_t, void* p) { return p; }
-// src/havok/common/internal/geometryprocessing/convexhull/hkgpconvexhull.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/geometryprocessing/convexhull/hkgpconvexhull.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/geometryprocessing/convexhull/hkgpconvexhull.cpp
 
 struct FUN_00d74dd0_Class {
     void* m_00;

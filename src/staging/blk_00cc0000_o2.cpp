@@ -442,8 +442,7 @@ inline void* MemoryManager::Allocate(unsigned int size)
     return reinterpret_cast<MemoryManagerAllocHelper*>(this)->Allocate(size);
 }
 
-// src/staging/blk_00cc0000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00cc0000_o2.cpp: functions whose original source file is not known yet
 
 void __fastcall ReleaseOstreamOwner(hkReferencedObject* owner);
 extern "C" void* DAT_010c9314;

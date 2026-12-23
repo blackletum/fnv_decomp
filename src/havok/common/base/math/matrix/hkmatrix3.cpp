@@ -12,8 +12,7 @@ extern "C" const hkMatrix3 DAT_01268370;
 #define FNV64_HKVECTOR4_OWN_ASSIGN   // this unit defines its own hkVector4 assign form
 #define FNV64_HKVECTOR4_OWN_COPY   // this unit defines its own hkVector4 copy form
 
-// src/havok/common/base/math/matrix/hkmatrix3.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/common/base/math/matrix/hkmatrix3.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/common/base/math/matrix/hkmatrix3.cpp
 
 // Keep the original intrinsic union: the CRT version adds byte arrays that
 // trigger different /GS instrumentation with the original compiler.

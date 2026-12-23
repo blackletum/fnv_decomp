@@ -58,8 +58,7 @@ public:
     static bool IsSaveLoadActive();
 };
 
-// src/fallout/interface/menus/computersmenu.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/_fallout3/platforms/common/code/fallout/interface/menus/computersmenu.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/_fallout3/platforms/common/code/fallout/interface/menus/computersmenu.cpp
 
 
 // Stores apTile into the tile slot at index aiID when aiID is in [0, 0x10).

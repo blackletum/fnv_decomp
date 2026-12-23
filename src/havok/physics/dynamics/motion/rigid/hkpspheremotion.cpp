@@ -1,6 +1,5 @@
 
-// src/havok/physics/dynamics/motion/rigid/hkpspheremotion.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/physics/dynamics/motion/rigid/hkpspheremotion.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/physics/dynamics/motion/rigid/hkpspheremotion.cpp
 
 // Keep the unit's intrinsic representation: the CRT __m128 adds byte arrays
 // that change MSVC 2008 /GS parameter handling in the SIMD motion methods.

@@ -29,8 +29,7 @@ inline AllocatorType& GetRouterHeap(hkMemoryRouter& router)
     return *reinterpret_cast<AllocatorType*>(router.m_heap);
 }
 
-// src/havok/common/serialize/data/native/hkdataobjectnative.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/common/serialize/data/native/hkdataobjectnative.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/common/serialize/data/native/hkdataobjectnative.cpp
 
 // @fnv 0x00dbb610
 // src: HAVOK_LIB 0x00dbb610

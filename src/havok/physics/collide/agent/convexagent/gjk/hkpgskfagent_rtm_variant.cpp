@@ -2,12 +2,10 @@
 // Keep each matched body under its own address-qualified name.
 #define ProcessAgent ProcessAgent_fnv_00dacd50
 
-// src/havok/physics/collide/agent/convexagent/gjk/hkpgskfagent_rtm_variant.cpp - RTM variant unit created 2026-11-01 by rtm_route.py: community reworks of src/havok/physics/collide/agent/convexagent/gjk/hkpgskfagent.cpp that match byte for byte only
-// with VC9 RTM (cl 15.00.21022.08, the compiler the game was built with). Declarations copied from that unit's skeleton.
+// src/havok/physics/collide/agent/convexagent/gjk/hkpgskfagent_rtm_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
 
-// src/havok/physics/collide/agent/convexagent/gjk/hkpgskfagent.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/physics/collide/agent/convexagent/gjk/hkpgskfagent.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/physics/collide/agent/convexagent/gjk/hkpgskfagent.cpp
 // Preserve the original intrinsic views: the CRT byte arrays would add /GS instrumentation to SIMD locals.
 #define _INCLUDED_MM2
 // Exe 0x00dacd50 ProcessAgent: retain this LocalM128 view; the CRT type does not preserve this unit.

@@ -1,8 +1,7 @@
 #include "../../include/ImageSpaceTexture.h"
 #include "../../include/NiTListItem.h"
 
-// src/staging/blk_00b40000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00b40000_o2.cpp: functions whose original source file is not known yet
 
 #include "../../include/BGSDecalNode.h"
 #include "../../include/BSTextureManager.h"
@@ -827,7 +826,7 @@ struct FUN_00b7c000_Base
 
 // The derived class whose constructor is FUN_00b57f90: its vtable has 64
 // entries, and it owns the two dwords at 0x7c and 0x80.
-// The two members are volatile so that the compiler keeps the zero stores
+// The second member is volatile so that the compiler keeps its zero store
 // below the vtable store, exactly as in the original.
 struct FUN_00b57f90 : public FUN_00b7c000_Base
 {

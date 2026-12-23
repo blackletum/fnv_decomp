@@ -1,6 +1,5 @@
 
-// src/havok/common/base/types/geometry/localframe/hklocalframe.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/common/base/types/geometry/localframe/hklocalframe.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/common/base/types/geometry/localframe/hklocalframe.cpp
 
 // Keep the unit's intrinsic register declaration: the SDK's byte-array aliases
 // cause this compiler to add /GS cookies to the transform stack temporaries.

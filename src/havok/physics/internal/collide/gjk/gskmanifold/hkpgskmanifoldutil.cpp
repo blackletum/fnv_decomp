@@ -5,8 +5,7 @@
 #define FNV64_HKVECTOR4_OWN_ADD4_consthkVector4
 #define FNV64_HKVECTOR4_OWN_MUL4_consthkVector4
 
-// src/havok/physics/internal/collide/gjk/gskmanifold/hkpgskmanifoldutil.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/build/20091222_000100_aianbecldeph/source/physics/internal/collide/gjk/gskmanifold/hkpgskmanifoldutil.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/build/20091222_000100_aianbecldeph/source/physics/internal/collide/gjk/gskmanifold/hkpgskmanifoldutil.cpp
 
 // Preserve the unit's floating-point-only intrinsic type: the CRT's integer
 // arrays in __m128 make MSVC 2008 add /GS stack cookies to the contact routine.

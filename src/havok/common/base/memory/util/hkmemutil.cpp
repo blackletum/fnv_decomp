@@ -1,6 +1,5 @@
 
-// src/havok/common/base/memory/util/hkmemutil.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/common/base/memory/util/hkmemutil.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/common/base/memory/util/hkmemutil.cpp
 
 void __cdecl hkMemUtil_memCpy_00d2caa0(void*, void*, unsigned int);
 void __cdecl CopyMemoryBackward(void*, void*, unsigned int);

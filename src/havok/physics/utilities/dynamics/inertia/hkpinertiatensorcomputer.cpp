@@ -7,8 +7,7 @@
 #define FNV64_HKVECTOR4_OWN_MUL4_consthkVector4
 #define FNV64_HKMATRIX3_TRIVIAL_DEFAULT
 
-// src/havok/physics/utilities/dynamics/inertia/hkpinertiatensorcomputer.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/physics/utilities/dynamics/inertia/hkpinertiatensorcomputer.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/physics/utilities/dynamics/inertia/hkpinertiatensorcomputer.cpp
 
 // Retain this unit's float-only intrinsic type: the CRT's byte-array view
 // changes the old compiler's /GS classification of stack temporaries.

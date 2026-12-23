@@ -6,14 +6,12 @@ extern int DAT_010c8914;
 // staging/blk_00ca0000_o2_rtm_variant.cpp: QuaternionLocal_00cb2ca0, AryType, RayCaster_rc1c, VelocityController and more (19 functions)
 #include <xmmintrin.h>
 typedef ::__m128 LocalM128; // Earlier CRT include owns the global intrinsic; only quaternion_simd keeps a local view.
-// src/staging/blk_00ca0000_o2_rtm_variant.cpp - RTM variant unit created 2026-11-01 by rtm_route.py: community reworks of src/staging/blk_00ca0000_o2.cpp that match byte for byte only
-// with VC9 RTM (cl 15.00.21022.08, the compiler the game was built with). Declarations copied from that unit's skeleton.
+// src/staging/blk_00ca0000_o2_rtm_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
 
 // SSE_DECLARATIONS_DEFER_TO_SDK
 #include <windows.h>
-// src/staging/blk_00ca0000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00ca0000_o2.cpp: functions whose original source file is not known yet
 // BaseCinfo_blk_00ca0000_o2_rtm_variant: local type (was include/BaseCinfo.h, which had no evidence of one real class); no method of it is bound to a named game function
 #include <stddef.h>
 #include "../../include/AutoMemContext.h"

@@ -1,7 +1,6 @@
 #include "../../include/hkArray.h"
 
-// src/staging/blk_00c80000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00c80000_o2.cpp: functions whose original source file is not known yet
 
 // The original translation unit of FUN_00c929e0 never included <xmmintrin.h> (its inline helpers change that function's
 // code): the SIMD type is declared here as xmmintrin.h declares it, and the shared headers then leave xmmintrin out.

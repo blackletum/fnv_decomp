@@ -13,8 +13,7 @@
 #include "../../../../../../include/hkAabb.h"
 #include "../../../../../../include/Pair.h"
 
-// src/havok/physics/collide/broadphase/3axissweep/hkp3axissweep.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/physics/collide/broadphase/3axissweep/hkp3axissweep.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/physics/collide/broadphase/3axissweep/hkp3axissweep.cpp
 
 // @fnv 0x00d11630
 // src: HAVOK_LIB 0x00d11630

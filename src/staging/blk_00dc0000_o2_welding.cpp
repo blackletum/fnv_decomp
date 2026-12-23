@@ -1,6 +1,6 @@
 #include "../../include/hkArray.h"
 
-// src/staging/blk_00dc0000_o2_welding.cpp - staging unit created 2026-10-31 for 0x00ddf070 (flag review): in hkpmeshweldingutility.cpp
+// src/staging/blk_00dc0000_o2_welding.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 // the SSE helper methods of NormalVector (used by 0x00ddd620) make VC9 drop the private register convention of static functions
 // compiled after them; this function takes name in eax and stringTable in ebx, so it gets a file without them. The declarations
 // below are copied from hkpmeshweldingutility.cpp.

@@ -46,8 +46,7 @@ inline void AddViewerString(StrArr* array, char* element)
     array->SetAt(index, element);
 }
 
-// src/gamebryo2.2/corelibs/nimain/nibillboardnode_o2_variant.cpp - flag-variant unit created 2026-10-17 by flag_variants.py for src/gamebryo2.2/corelibs/nimain/nibillboardnode.cpp functions whose prologue its flags cannot
-// produce (frameless code in an /Od unit). Declarations copied from that unit's skeleton; move the functions to their real unit once identified.
+// src/gamebryo2.2/corelibs/nimain/nibillboardnode_o2_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
 // @fnv 0x00a7da80
 // src: XBOX_PDB 0x00a7da80

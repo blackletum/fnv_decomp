@@ -2,8 +2,7 @@
 #define FNV64_HKENUM_FORCEINLINE
 #define FNV64_HKVECTOR4_OWN_DEFAULT
 #define FNV64_HKVECTOR4_OWN_ASSIGN
-// src/staging/blk_00d80000_o2_gs_nogs_rtm_variant.cpp - variant unit created 2026-11-01 by rtm_route.py: community reworks of src/staging/blk_00d80000_o2.cpp that match byte for byte only
-// with VC9 RTM (cl 15.00.21022.08, the compiler the game was built with) and /MT /O2 /GS- /EHsc /Gy (unit lists /MT /O2 /GS /EHsc /Gy). Declarations copied from that unit's skeleton.
+// src/staging/blk_00d80000_o2_gs_nogs_rtm_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
 #include <stdlib.h>
 #include "../../include/hkVector4.h"
@@ -13,8 +12,7 @@
 #include "../../include/hkArray.h"
 
 // Unused stream/bit-field/agent scaffolds belonged to blk_00d80000_o2.cpp; none of this variant's four functions reference them.
-// src/staging/blk_00d80000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00d80000_o2.cpp: functions whose original source file is not known yet
 #include "../../include/hkAabb.h"
 #include "../../include/AutoMemContext.h"
 #include "../../include/hkMemoryRouter.h"

@@ -1,5 +1,4 @@
 
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
 
 #include "../../../../../include/Mat3.h"
 #include "../../../../../include/NiPoint3.h"

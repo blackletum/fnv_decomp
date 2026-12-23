@@ -7,8 +7,7 @@ extern int DAT_011f3780;
 extern int DAT_011f3810;
 
 
-// src/staging/blk_00a20000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00a20000_o2.cpp: functions whose original source file is not known yet
 
 #include <string.h>
 // Constructor-free position and tangent payloads use PointStorage; Vec3 constructs objects.

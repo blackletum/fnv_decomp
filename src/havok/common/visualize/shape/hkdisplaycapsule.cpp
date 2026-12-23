@@ -5,8 +5,7 @@
 #define FNV64_HKVECTOR4_OWN_ADD4_consthkVector4
 #define FNV64_HKVECTOR4_OWN_MUL4_consthkVector4
 
-// src/havok/common/visualize/shape/hkdisplaycapsule.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/common/visualize/shape/hkdisplaycapsule.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/common/visualize/shape/hkdisplaycapsule.cpp
 
 #include "../../../../../include/hkBool.h"
 // Retain this unit's intrinsic representation when shared headers include xmmintrin.h.

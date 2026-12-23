@@ -11,8 +11,7 @@ extern "C" void* const DAT_010d460c[];
 
 #include <windows.h>
 #include "../../include/hkResult.h"
-// src/staging/blk_00da0000_o2.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, o2 code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00da0000_o2.cpp: functions whose original source file is not known yet
 
 #include "../../include/layout_support.h"
 #include "../../include/hkMemoryRouter.h"

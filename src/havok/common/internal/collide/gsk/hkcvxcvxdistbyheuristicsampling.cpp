@@ -1,5 +1,4 @@
-// src/havok/common/internal/collide/gsk/hkcvxcvxdistbyheuristicsampling.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/collide/gsk/hkcvxcvxdistbyheuristicsampling.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/collide/gsk/hkcvxcvxdistbyheuristicsampling.cpp
 
 // Baseline from an unnamed contributor, 2026-10-28, packet score 58 (unverified).
 // The inherited volatile-global caller is replaced by an ordinary argument-forwarding caller.

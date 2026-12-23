@@ -4,15 +4,10 @@
 #include "../../../../../../include/hkVector4.h"
 #include "../../../../../../include/NiPoint3.h"
 
-// src/havok/common/internal/geometryprocessing/convexhull/hkgpconvexhull_decl_variant_gs_nogs_variant.cpp - flag-variant unit created 2026-10-28 by flag_proofs.py: contributor code for these functions matched byte for
-// byte only under /MT /O2 /GS- /EHsc /Gy (unit src/havok/common/internal/geometryprocessing/convexhull/hkgpconvexhull_decl_variant.cpp lists /MT /O2 /GS /EHsc /Gy). Declarations copied from that unit's skeleton; move the functions
-// to their real unit once identified.
+// src/havok/common/internal/geometryprocessing/convexhull/hkgpconvexhull_decl_variant_gs_nogs_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
-// src/havok/common/internal/geometryprocessing/convexhull/hkgpconvexhull_decl_variant.cpp - declaration variant unit created 2026-10-24 by decl_variants.py for paused function 0x00d7b330: the skeleton of src/havok/common/internal/geometryprocessing/convexhull/hkgpconvexhull.cpp
-// with declarations corrected to what the original code does (unit:     void FUN_00d7b330(int a1, int a2, float a3); ->     bool FUN_00d7b330(int a1, int a2, float a3);; unit: void __cdecl FUN_00d78ea0(int first, ArgPair* apPairs, int cou -> void* __cdecl FUN_00d78ea0(int first, ArgPair* apPairs, int co). Move the function to its real unit once
-// that unit declares it this way.
-// src/havok/common/internal/geometryprocessing/convexhull/hkgpconvexhull.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/geometryprocessing/convexhull/hkgpconvexhull.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// src/havok/common/internal/geometryprocessing/convexhull/hkgpconvexhull_decl_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
+// Xbox 360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/geometryprocessing/convexhull/hkgpconvexhull.cpp
 struct FUN_00d74dd0_Class
 {
     void* m_00;

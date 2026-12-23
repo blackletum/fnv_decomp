@@ -1,8 +1,7 @@
 #include "../../../../../../include/hkArray.h"
 #define FNV_HAVOK_SHARED_ARRAYS
 
-// src/havok/animation/animation/animation/interleaved/hkainterleaveduncompressedanimation.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/animation/animation/animation/interleaved/hkainterleaveduncompressedanimation.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/animation/animation/animation/interleaved/hkainterleaveduncompressedanimation.cpp
 
 #include "havok/hkaInterleavedUncompressedAnimation.h"
 #include "../../../../../../include/hkMonitorStream.h"

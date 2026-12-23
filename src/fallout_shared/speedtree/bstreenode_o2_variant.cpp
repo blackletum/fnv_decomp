@@ -22,11 +22,9 @@ inline void* AllocateHavokMemory(hkMemoryRouter* router, unsigned int size)
     return router->m_heap->blockAlloc(size);
 }
 
-// src/fallout_shared/speedtree/bstreenode_o2_variant.cpp - flag-variant unit created 2026-10-17 by flag_variants.py for src/fallout_shared/speedtree/bstreenode.cpp functions whose prologue its flags cannot
-// produce (frameless code in an /Od unit). Declarations copied from that unit's skeleton; move the functions to their real unit once identified.
+// src/fallout_shared/speedtree/bstreenode_o2_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
-// src/fallout_shared/speedtree/bstreenode.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/_fallout3/platforms/common/code/fallout shared/speedtree/bstreenode.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/_fallout3/platforms/common/code/fallout shared/speedtree/bstreenode.cpp
 struct GlobalObjectO2_00a7b610
 {
 };
@@ -1077,9 +1075,9 @@ extern float DAT_010c72bc[];
 
 // ---------------------------------------------------------------------------
 // The 0x30 byte object that is allocated on first use.
-// The eight matrix floats at +0x10 are volatile because the original initialiser
-// writes the whole matrix area and then rewrites part of it: a plain store that
-// is overwritten later is deleted by the optimiser, a volatile one is kept.
+// The original initialiser writes the whole matrix area (+0x10) and then rewrites
+// part of it. The last float is volatile: a plain store that is overwritten later
+// is deleted by the optimiser, a volatile one is kept.
 // ---------------------------------------------------------------------------
 struct BhkAllocObj
 {

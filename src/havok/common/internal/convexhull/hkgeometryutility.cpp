@@ -5,8 +5,7 @@ typedef union __declspec(intrin_type) __declspec(align(16)) {
     unsigned __int64 m128_u64[2];
 } __m128, LocalM128;
 
-// src/havok/common/internal/convexhull/hkgeometryutility.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/convexhull/hkgeometryutility.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/convexhull/hkgeometryutility.cpp
 
 #define FNV_VEC4_NO_SSE
 #define FNV_VEC4_SCALAR

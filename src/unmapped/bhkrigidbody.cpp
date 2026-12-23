@@ -33,7 +33,6 @@ inline const NiRTTI* NiRTTI::GetBaseRTTI() const { return m_pkBaseRTTI; }
 
 inline const hkpShape* hkpCdBody::getShape() const { return m_shape; }
 
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
 
 // Calls FUN_00c859e0, reads a count from the stream, then reads that many NiObjects and passes each non-null one to FUN_00c8ef80.
 // @fnv 0x00c8f3c0

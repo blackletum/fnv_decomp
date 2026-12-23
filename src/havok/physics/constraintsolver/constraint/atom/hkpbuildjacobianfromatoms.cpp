@@ -131,8 +131,7 @@ public:
 __forceinline V4::V4() {}
 __forceinline PacketCallLocal_00d6d450::PacketCallLocal_00d6d450() {}
 
-// src/havok/physics/constraintsolver/constraint/atom/hkpbuildjacobianfromatoms.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/build/20091222_000100_aianbecldeph/source/physics/constraintsolver/constraint/atom/hkpbuildjacobianfromatoms.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/build/20091222_000100_aianbecldeph/source/physics/constraintsolver/constraint/atom/hkpbuildjacobianfromatoms.cpp
 
 // The .rdata double added to the first matrix element (0.25) lives in the
 // original image, so it is only declared here.

@@ -13,8 +13,7 @@
 #include "../../../../include/NiLODData.h"
 #include "../../../../include/NiCullingProcess.h"
 
-// src/gamebryo2.2/corelibs/nimain/nilodnode.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/_fallout3/platforms/common/code/gamebryo2.2/corelibs/nimain/nilodnode.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/_fallout3/platforms/common/code/gamebryo2.2/corelibs/nimain/nilodnode.cpp
 
 inline unsigned int LODGetFileVersion(const NiStream* stream)
 {

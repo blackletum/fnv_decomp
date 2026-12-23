@@ -53,7 +53,6 @@ public:
 typedef NiTMapBase<NiTPointerAllocator<unsigned int>, unsigned int, NiVBSet*> GeometryMapBase;
 typedef NiTMapItem<unsigned int, NiVBSet*> GeometryMapItem;
 
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
 
 // If p->m_pkBuffData is set, removes it from the group, deletes it, and clears p->m_pkBuffData.
 // @fnv 0x00e94740

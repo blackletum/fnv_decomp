@@ -197,8 +197,7 @@ inline Pair::Pair(int aa, int bb) : a(aa), b(bb) {}
 inline void* Pair::operator new(unsigned int, void* p) throw() { return p; }
 
 // SSE_DECLARATIONS_DEFER_TO_SDK
-// src/havok/common/internal/geometryprocessing/mesh/hkgpmesh.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/geometryprocessing/mesh/hkgpmesh.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/build/20091222_000100_aianbecldeph/source/common/internal/geometryprocessing/mesh/hkgpmesh.cpp
 
 struct FUN_00e12140_cls {
     void hkgpMesh_setPartIdsAsPlaneIndices();

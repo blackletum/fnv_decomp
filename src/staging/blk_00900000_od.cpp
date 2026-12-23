@@ -3,8 +3,7 @@
 #define InitFromGlobal InitFromGlobal_fnv_00905910
 
 
-// src/staging/blk_00900000_od.cpp - STAGING unit created 2026-10-16 by stage_units.py for functions with no attributed unit
-// (128 KB address window, od code style). Not a real source path: move functions to their real units once identified.
+// src/staging/blk_00900000_od.cpp: functions whose original source file is not known yet
 
 #include "../../include/layout_support.h"
 // BSSpinLockUnlock_blk_00900000_od: local type (was include/BSSpinLockUnlock.h, which had no evidence of one real class); its methods are 0x0040fba0 BSSpinLock::Unlock, 0x0040fbf0 BSSpinLock::Lock

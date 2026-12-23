@@ -1,6 +1,5 @@
 
-// src/havok/physics/collide/agent3/machine/nn/hkpagentnnmachine.cpp - unit created 2026-10-16 from the whole-binary attribution (360 source path: d:/projects/fallout/code/havok/source/physics/collide/agent3/machine/nn/hkpagentnnmachine.cpp).
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
+// Xbox 360 source path: d:/projects/fallout/code/havok/source/physics/collide/agent3/machine/nn/hkpagentnnmachine.cpp
 
 // Keep the unit's original intrinsic declarations; the SDK SIMD union changes /GS classification.
 // Exe 0x00cfe8a0 FUN_00cfe8a0: retain this LocalM128 view; the CRT type does not preserve this unit.

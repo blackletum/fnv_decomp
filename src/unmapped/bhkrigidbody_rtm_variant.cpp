@@ -12,11 +12,9 @@
 #include "../../include/NiTPrimitiveArray.h"
 #include "../../include/StrArr.h"
 #include "../../include/bhkRefObject.h"
-// src/unmapped/bhkrigidbody_rtm_variant.cpp - RTM variant unit created 2026-11-01 by rtm_route.py: community reworks of src/unmapped/bhkrigidbody.cpp that match byte for byte only
-// with VC9 RTM (cl 15.00.21022.08, the compiler the game was built with). Declarations copied from that unit's skeleton.
+// src/unmapped/bhkrigidbody_rtm_variant.cpp: functions kept apart from their main file (build/units.json gives the flags they build with)
 
 
-// Functions are listed by their @fnv annotations; compile flags inferred from the PC code.
 char* __cdecl NiGetViewerString_00a7d5e0(const char*, const char*);
 void __cdecl bhkRigidBody_AddMotionType(StrArr* apStrings, int aeType);
 struct LinkedRecord
