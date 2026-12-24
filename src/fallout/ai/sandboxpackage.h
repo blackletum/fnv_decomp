@@ -43,13 +43,13 @@ class SandboxPackageOperations : public SandBoxActorPackageData
 {
 public:
     bool IsObjectWithinLocationRadius(MobileObject*, float);
-    void ResetReference();
+    void SandBoxActorPackageData_ReleaseTargetObject();
     void BeginGettingUp();
     void ClearTargetReferences(void*, void*);
     void SelectActivity();
     void SelectSandboxActivity(Actor*, TESPackage*);
     void ScanSandboxTargets(Actor*);
-    void InitializeLocation(Actor*, TESPackage*);
+    void SandBoxActorPackageData_InitLocation(Actor*, TESPackage*);
 };
 
 #ifndef NULL
@@ -71,16 +71,21 @@ class SandboxProcedureData
     TESObjectREFR* GetTarget();
     SANDBOX_PROCEDURE GetProcedure();
     void LoadGame(BGSLoadFormBuffer* apBuffer);
-    void InitLoadGame(BGSLoadFormBuffer* apBuffer);
+    void InitLoadGame(BGSLoadFormBuffer* apLoadGameBuffer);
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 77
 FNV_STATIC_ASSERT(sizeof(SandboxProcedureData) == 16);
+#endif
+#line 78
 FNV_STATIC_ASSERT(offsetof(SandboxProcedureData, pTarget) == 0);
 FNV_STATIC_ASSERT(offsetof(SandboxProcedureData, eProcedure) == 4);
 FNV_STATIC_ASSERT(offsetof(SandboxProcedureData, m_iActivityState) == 8);
 FNV_STATIC_ASSERT(offsetof(SandboxProcedureData, m_iProcedureData) == 12);
 
 #pragma pack(push, 4)
+// pdb: class Calendar, size 0x1c, 7 members
 class Calendar
 {
   public:
@@ -96,7 +101,11 @@ class Calendar
     float GetGameTime();
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 100
 FNV_STATIC_ASSERT(sizeof(Calendar) == 28);
+#endif
+#line 101
 FNV_STATIC_ASSERT(offsetof(Calendar, m_pYearGlobal) == 0);
 FNV_STATIC_ASSERT(offsetof(Calendar, m_pMonthGlobal) == 4);
 FNV_STATIC_ASSERT(offsetof(Calendar, m_pDayGlobal) == 8);

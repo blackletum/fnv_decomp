@@ -14,6 +14,7 @@ class PathingActorData;
 #include "../../include/NiPoint3.h"
 #include "../../include/RADIO_RANGE_TYPE.h"
 #include "../../include/TESObjectREFR.h"
+// pdb: structure ParentSpaceNode, size 0xc, 3 members
 class ParentSpaceNode
 {
   public:
@@ -21,6 +22,7 @@ class ParentSpaceNode
     TESWorldSpace* m_pContainingWorldspace;
     TESObjectCELL* m_pReferenceCell;
 };
+// pdb: structure TeleportLink, size 0x10, 2 members
 class TeleportLink
 {
   public:
@@ -29,6 +31,10 @@ class TeleportLink
 };
 #include "../../include/PathingLocation.h"
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 34
 FNV_STATIC_ASSERT(sizeof(PathingPath) == 56);
 FNV_STATIC_ASSERT(sizeof(ParentSpaceNode) == 12);
+#endif
+#line 36
 #endif

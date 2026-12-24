@@ -5,10 +5,15 @@
 #include "hkBase.h"
 #include "hkpCollisionFilter.h"
 #pragma pack(push, 1)
+// pdb: class hkpNullCollisionFilter, size 0x30, bases: hkpCollisionFilter, 0 members
 class hkpNullCollisionFilter : public hkpCollisionFilter
 {
   public:
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 14
 typedef char fnv_hk_size_hkpNullCollisionFilter[(sizeof(hkpNullCollisionFilter) == 0x30) ? 1 : -1];
+#endif
+#line 15
 #endif

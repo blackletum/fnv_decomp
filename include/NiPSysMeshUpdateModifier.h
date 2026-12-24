@@ -6,6 +6,7 @@
 
 class StrArr;
 
+// pdb: class NiPSysMeshUpdateModifier, size 0x28, bases: NiPSysModifier, 1 members
 class NiPSysMeshUpdateModifier : public NiPSysModifier
 {
 public:
@@ -14,14 +15,14 @@ public:
 
     virtual const NiRTTI* GetRTTI() const;
     virtual NiObject* MakeClone(CloningProcess& arCloning);
-    virtual void LoadBinary(NiStream& stream);
+    virtual void LoadBinary(NiStream& kStream);
     virtual void LinkObject(NiStream& stream);
     virtual bool RegisterStreamables(NiStream& stream);
     virtual void SaveBinary(NiStream& stream);
     virtual bool IsEqual(NiObject* object) const;
     virtual void GetViewerStrings(NiViewerStringsArray* apStrings);
     virtual void ProcessClone(CloningProcess& process);
-    virtual void PostLinkObject(NiStream& arStream);
+    virtual void PostLinkObject(NiStream& kStream);
     virtual void Update(float time, NiPSysData* data);
     virtual void Initialize(NiPSysData* data, unsigned short newParticle);
 
@@ -41,5 +42,9 @@ public:
     NiTObjectArray<NiPointer<NiAVObject> > m_kSceneObjects; // 0x18
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 45
 typedef char NiPSysMeshUpdateModifier_size_check[(sizeof(NiPSysMeshUpdateModifier) == 0x28) ? 1 : -1];
+#endif
+#line 46
 typedef char NiPSysMeshUpdateModifier_scene_objects_offset_check[(offsetof(NiPSysMeshUpdateModifier, m_kSceneObjects) == 0x18) ? 1 : -1];

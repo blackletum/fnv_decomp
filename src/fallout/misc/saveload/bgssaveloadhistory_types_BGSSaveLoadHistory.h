@@ -11,7 +11,7 @@ class SaveLoadChangeHistory
 {
   public:
     BSSimpleArray<char*, 1024> Notes;  // +0x0, 16 bytes
-    void Load(SaveLoadFile* file);
+    void BGSSaveLoadHistory_Load(SaveLoadFile* apFile);
     void Init();
     bool MatchesHistory(SaveLoadChangeHistory* history);
     void AddNote(const char* format, ...);
@@ -31,6 +31,10 @@ class SaveLoadChangeHistory
     // void* __cdecl SaveLoadChangeHistory::*(unsigned int)
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 34
 typedef char SaveLoadChangeHistorySizeCheck[sizeof(SaveLoadChangeHistory) == 16 ? 1 : -1];
+#endif
+#line 35
 typedef char SaveLoadChangeHistoryNotesOffsetCheck[offsetof(SaveLoadChangeHistory, Notes) == 0 ? 1 : -1];
 #endif

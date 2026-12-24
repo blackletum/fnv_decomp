@@ -4,7 +4,7 @@
 class StateNode
 {
   public:
-    void ResetCameraState();
+    void BGSCameraShot_FreeCamera();
 };
 void ImageSpaceModifierInstance_Stop(ImageSpaceModifierInstanceDOF*);
 #include "../../../../include/SettingT_GameSettingCollection_.h"
@@ -12,11 +12,12 @@ void ImageSpaceModifierInstance_Stop(ImageSpaceModifierInstanceDOF*);
 #include "../../../../include/ShadowSceneNode.h"
 extern SettingT_GameSettingCollection_ DAT_011ce424, DAT_011ce564, DAT_011ce6d8, DAT_011cf1f8;
 ImageSpaceModifierInstanceDOF* ImageSpaceModifierInstanceRB_Trigger(float, float, float, float, float, NiPoint2*, float);
+// pdb: class VATS, size 0x48 (here 0x1), 17 members
 class VATS
 {
   public:
     class LightTarget* VATS_GetVATSLight();
-    void SetLight(NiPointLight*, bool);
+    void SetVATSLight(NiPointLight*, bool);
     void SetCurrentTarget(class TESObjectREFR*);
 };
 class LightTarget
@@ -59,9 +60,9 @@ extern TemporaryEffect* DAT_011f21e8;
 extern TemporaryEffect* DAT_011f21ec;
 extern TESObjectREFR* DAT_011f21cc;
 extern PlayerCharacter* DAT_011f21f0;
-extern int DAT_011f21b8, DAT_011f21c0, DAT_011f21c4, DAT_011f21c8, DAT_011f21dc;
-extern bool DAT_011f21d0, DAT_011f21d2, DAT_011f21d3, DAT_011f21e4;
-extern float DAT_011f21d4, DAT_011f21d8;
+extern int xiShotIndex, DAT_011f21c0, DAT_011f21c4, xiCamMode, DAT_011f21dc;
+extern bool DAT_011f21d0, xbAnimStarted, DAT_011f21d3, xbRumble;
+extern float xfTotalTime, xfShotElapsed;
 extern const float DAT_01016248;
 void BSShaderManager_SetFullScreenMotionBlurVATS(bool);
 #endif

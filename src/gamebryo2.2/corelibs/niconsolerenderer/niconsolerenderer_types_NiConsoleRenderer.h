@@ -97,6 +97,7 @@ FNV_STATIC_ASSERT(offsetof(NiCriticalSection, m_kCriticalSection) == 0);
 FNV_STATIC_ASSERT(offsetof(NiCriticalSection, m_ulThreadOwner) == 28);
 FNV_STATIC_ASSERT(offsetof(NiCriticalSection, m_uiLockCount) == 32);
 #pragma pack(push, 4)
+// pdb: structure _D3DVSHADERCAPS2_0, size 0x10, 4 members
 class _D3DVSHADERCAPS2_0
 {
   public:
@@ -112,6 +113,7 @@ FNV_STATIC_ASSERT(offsetof(_D3DVSHADERCAPS2_0, DynamicFlowControlDepth) == 4);
 FNV_STATIC_ASSERT(offsetof(_D3DVSHADERCAPS2_0, NumTemps) == 8);
 FNV_STATIC_ASSERT(offsetof(_D3DVSHADERCAPS2_0, StaticFlowControlDepth) == 12);
 #pragma pack(push, 4)
+// pdb: structure _D3DPSHADERCAPS2_0, size 0x14, 5 members
 class _D3DPSHADERCAPS2_0
 {
   public:
@@ -129,6 +131,7 @@ FNV_STATIC_ASSERT(offsetof(_D3DPSHADERCAPS2_0, NumTemps) == 8);
 FNV_STATIC_ASSERT(offsetof(_D3DPSHADERCAPS2_0, StaticFlowControlDepth) == 12);
 FNV_STATIC_ASSERT(offsetof(_D3DPSHADERCAPS2_0, NumInstructionSlots) == 16);
 #pragma pack(push, 4)
+// pdb: structure _D3DCAPS9, size 0x130, 69 members
 class _D3DCAPS9
 {
   public:
@@ -285,7 +288,11 @@ class Direct3DResourceRecord
     unsigned long m_uiFieldAtOffset14;  // +0x14, 4 bytes
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 291
 FNV_STATIC_ASSERT(sizeof(Direct3DResourceRecord) == 24);
+#endif
+#line 292
 FNV_STATIC_ASSERT(offsetof(Direct3DResourceRecord, Flags) == 0);
 FNV_STATIC_ASSERT(offsetof(Direct3DResourceRecord, m_uiResourceId) == 4);
 FNV_STATIC_ASSERT(offsetof(Direct3DResourceRecord, ResourceEntry) == 8);
@@ -293,6 +300,7 @@ FNV_STATIC_ASSERT(offsetof(Direct3DResourceRecord, m_uiFieldAtOffset0C) == 12);
 FNV_STATIC_ASSERT(offsetof(Direct3DResourceRecord, m_pPointerAtOffset10) == 16);
 FNV_STATIC_ASSERT(offsetof(Direct3DResourceRecord, m_uiFieldAtOffset14) == 20);
 #pragma pack(push, 4)
+// pdb: structure _D3DMATRIX, size 0x40, 17 members
 class _D3DMATRIX
 {
   public:
@@ -340,6 +348,7 @@ FNV_STATIC_ASSERT(offsetof(_D3DMATRIX, _43) == 56);
 FNV_STATIC_ASSERT(offsetof(_D3DMATRIX, _44) == 60);
 FNV_STATIC_ASSERT(offsetof(_D3DMATRIX, m) == 0);
 #pragma pack(push, 4)
+// pdb: structure _D3DVIEWPORT9, size 0x18, 6 members
 class _D3DVIEWPORT9
 {
   public:
@@ -381,7 +390,11 @@ FNV_STATIC_ASSERT(offsetof(NiTListBase_NiTPointerAllocator_unsigned_int__NiD3DSh
 #pragma pack(push, 4)
 
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 389
 FNV_STATIC_ASSERT(sizeof(NiTListBase_NiTPointerAllocator_unsigned_int__NiD3DShaderInterface___) == 12);
+#endif
+#line 390
 FNV_STATIC_ASSERT(offsetof(NiTListBase_NiTPointerAllocator_unsigned_int__NiD3DShaderInterface___, m_pkHead) == 0);
 FNV_STATIC_ASSERT(offsetof(NiTListBase_NiTPointerAllocator_unsigned_int__NiD3DShaderInterface___, m_pkTail) == 4);
 FNV_STATIC_ASSERT(offsetof(NiTListBase_NiTPointerAllocator_unsigned_int__NiD3DShaderInterface___, m_kItemCount) == 8);
@@ -415,7 +428,11 @@ class NiTPointerListBase_NiTPointerAllocator_unsigned_int__NiD3DShaderInterface_
     // void* __cdecl NiTPointerListBase<NiTPointerAllocator<unsigned int>,NiD3DShaderInterface *>::*(unsigned int)
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 423
 FNV_STATIC_ASSERT(sizeof(NiTPointerListBase_NiTPointerAllocator_unsigned_int__NiD3DShaderInterface___) == 12);
+#endif
+#line 424
 #pragma pack(push, 4)
 class NiTPointerList_NiD3DShaderInterface___
     : public NiTPointerListBase_NiTPointerAllocator_unsigned_int__NiD3DShaderInterface___
@@ -428,7 +445,11 @@ class NiTPointerList_NiD3DShaderInterface___
     // void* __cdecl NiTPointerList<NiD3DShaderInterface *>::*(unsigned int)
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 436
 FNV_STATIC_ASSERT(sizeof(NiTPointerList_NiD3DShaderInterface___) == 12);
+#endif
+#line 437
 #pragma pack(push, 4)
 class ShaderConstantLayout
 {
@@ -781,7 +802,11 @@ class GraphicsRenderer : public NiRenderer
     unsigned int GetRenderTargetHeight();
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 789
 FNV_STATIC_ASSERT(sizeof(GraphicsRenderer) == 2432);
+#endif
+#line 790
 FNV_STATIC_ASSERT(offsetof(GraphicsRenderer, RendererStateRecord) == 640);
 FNV_STATIC_ASSERT(offsetof(GraphicsRenderer, m_uiSecondUnsignedValue) == 644);
 FNV_STATIC_ASSERT(offsetof(GraphicsRenderer, m_bDeviceFlag) == 648);

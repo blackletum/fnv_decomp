@@ -5,10 +5,15 @@
 #include "hkBase.h"
 #include "hkReferencedObject.h"
 #pragma pack(push, 1)
+// pdb: class hkpVehicleBrake, size 0x8, bases: hkReferencedObject, 0 members
 class hkpVehicleBrake : public hkReferencedObject
 {
   public:
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 14
 typedef char fnv_hk_size_hkpVehicleBrake[(sizeof(hkpVehicleBrake) == 0x8) ? 1 : -1];
+#endif
+#line 15
 #endif

@@ -9,6 +9,7 @@ class Obj;
 class NiLODData;
 class NiRangeLODData;
 
+// pdb: class NiLODNode, size 0x100 (here 0xd4), bases: NiSwitchNode, 2 members
 class NiLODNode : public NiSwitchNode
 {
   public:
@@ -49,4 +50,8 @@ class NiLODNode : public NiSwitchNode
 };
 
 typedef char NiLODNode_lod_data_offset_check[(offsetof(NiLODNode, m_spLODData) == 0xCC) ? 1 : -1];
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 53
 typedef char NiLODNode_size_check[(sizeof(NiLODNode) == 0xD4) ? 1 : -1];
+#endif
+#line 54

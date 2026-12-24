@@ -7,6 +7,7 @@
 #include "../../../include/ActorValueModifierList.h"
 
 #pragma pack(push, 4)
+// pdb: class Modifier, size 0x8, 2 members
 class Modifier
 {
   public:
@@ -15,7 +16,7 @@ class Modifier
     float fValue;
 
     Modifier(Modifier* other);
-    Modifier(char key, float value);
+    Modifier(char acKey, float afValue);
     void SetValue(float value);
     char GetKey();
     float GetValue();
@@ -36,6 +37,10 @@ class ModifierPointerList
 void __cdecl operator delete(void* memory);
 
 FNV_STATIC_ASSERT(sizeof(Modifier) == 8);
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 40
 FNV_STATIC_ASSERT(sizeof(ActorValueModifierList) == 0x10);
+#endif
+#line 41
 
 #endif

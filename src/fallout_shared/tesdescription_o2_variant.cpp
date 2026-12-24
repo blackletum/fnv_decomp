@@ -9,15 +9,19 @@
 #include "../../include/TESIcon.h"
 #include "../../include/TESTexture.h"
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 12
 typedef char _sizecheck_TESFullName[sizeof(TESFullName) == 12 ? 1 : -1];
 typedef char _sizecheck_TESTexture[sizeof(TESTexture) == 12 ? 1 : -1];
 typedef char _sizecheck_TESIcon[sizeof(TESIcon) == 12 ? 1 : -1];
+#endif
+#line 15
 
 extern "C" unsigned char DAT_011c54ba;
 unsigned char TESForm_QEndianSwapOnSave();
 
 extern int DAT_011c5490;
-void __cdecl WriteDescChunk(void*, int);
+void __cdecl TESDescription_SaveDescriptionData(void*, int);
 
 // Adjustor thunk: the secondary-base (+0x3c) vtable entry for an override defined on the derived class.
 

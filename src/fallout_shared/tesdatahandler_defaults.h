@@ -3,30 +3,30 @@
 #define FNV_TESDATAHANDLER_DEFAULTS_H
 
 
-namespace ActorValue { void LoadActorValueDefinitions(); }
+namespace ActorValue { void RegisterActorValues(); }
 class CameraPathManager
 {
   public:
     void UpdateCameraPaths();
-    void InitializeCameraPaths();
+    void CreateDefaultPath();
 };
 class TESGlobalMap
 {
   public:
     void SetAt(const char*, TESGlobal*);
 };
-namespace MagicSystem { void InitializeMagicSystem(); }
-void CreateDefaultTopics();
+namespace MagicSystem { void GenerateDefaultObjects(); }
+void TESTopic_AddDefaultTopics();
 void BGSEquipType_GenerateDefaultMenuIcons();
-void RegisterEffectSetting(EffectSetting*);
+void EffectSettingCollection_AddEffect(EffectSetting*);
 template <class T> unsigned int BSStringLength(const T*);
 extern BGSExplosion* DAT_011ca284;
 extern TESObjectWEAP* DAT_011ca288;
 extern TESEyes* DAT_011cb600;
 extern TESObjectACTI* DAT_011ca27c;
 extern TESObjectACTI* DAT_011ca280;
-extern BGSVoiceType* DAT_011cb298;
-extern BGSVoiceType* DAT_011cb29c;
+extern BGSVoiceType* g_pDefaultMaleVoiceType;
+extern BGSVoiceType* g_pDefaultFemaleVoiceType;
 extern TESWaterForm* DAT_011ca53c;
 extern TESObjectSTAT* DAT_011ca26c;
 extern TESBoundObject* g_pLockpickItem;

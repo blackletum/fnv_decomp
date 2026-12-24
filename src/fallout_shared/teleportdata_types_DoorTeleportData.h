@@ -16,16 +16,20 @@ class TeleportableReference
     unsigned char layoutPadding1D[3];
     TESForm* GetTeleportDestinationForm(void);
     TESWorldSpace* GetTeleportWorldspace(void);
-    void SetLinkedDoorReference(TESObjectREFR* reference, bool set);
+    void SetConnectedCellsPublic(TESObjectREFR* apDoorRef, bool abIsPublic);
     DoorCell* DoorTeleportData_GetTeleportCell(void);
-    bool InitItem(TESForm* form);
+    bool InitItem(TESForm* apOwner);
     void Load(TESFile* file);
     // SaveGame
     // LoadGame
     // InitLoadGame
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 28
 FNV_STATIC_ASSERT(sizeof(TeleportableReference) == 32);
+#endif
+#line 29
 FNV_STATIC_ASSERT(offsetof(TeleportableReference, m_pLinkedDoorReference) == 0);
 FNV_STATIC_ASSERT(offsetof(TeleportableReference, position) == 4);
 FNV_STATIC_ASSERT(offsetof(TeleportableReference, rotation) == 16);

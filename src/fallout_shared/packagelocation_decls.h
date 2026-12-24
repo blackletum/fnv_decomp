@@ -11,8 +11,8 @@ class TESForm;
 class LocationDescriptor
 {
   public:
-    char m_ucLocationType;
-    unsigned int m_pLocationData;
+    char eLocType; // src: XBOX_RETAIL_PDB +0x0 (old: m_ucLocationType)
+    unsigned int iRad; // src: XBOX_RETAIL_PDB +0x4 (old: m_pLocationData)
     union
     {
         TESForm* pObject;
@@ -28,9 +28,13 @@ class LocationDescriptor
     void SetValue(TESForm* object);
     // Keep this distinct, community-confirmed callee address explicit.
     void PackageLocation_SetLocReference(TESObjectREFR* reference);
-    void InitItem(TESForm* owner);
-    TESObjectREFR* ResolveLocationReference(MobileObject* object);
+    void InitItem(TESForm* apOwner);
+    TESObjectREFR* ResolveLocationReference(MobileObject* apActor);
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 35
 typedef char PackageLocation_size_check[sizeof(LocationDescriptor) == 12 ? 1 : -1];
+#endif
+#line 36
 #endif

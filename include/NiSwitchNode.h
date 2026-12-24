@@ -25,6 +25,7 @@ inline const unsigned int& NiTArray<unsigned int, NiTMallocInterface<unsigned in
 }
 template <> unsigned int NiTArray<unsigned int, NiTMallocInterface<unsigned int> >::RemoveAt(unsigned int uiIndex) throw();
 
+// pdb: class NiSwitchNode, size 0xf0 (here 0xcc), bases: NiNode, 5 members
 class NiSwitchNode : public NiNode
 {
   public:
@@ -66,4 +67,8 @@ class NiSwitchNode : public NiNode
 };
 
 typedef char NiSwitchNode_child_rev_id_offset_check[(offsetof(NiSwitchNode, m_kChildRevID) == 0xBC) ? 1 : -1];
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 70
 typedef char NiSwitchNode_size_check[(sizeof(NiSwitchNode) == 0xCC) ? 1 : -1];
+#endif
+#line 71

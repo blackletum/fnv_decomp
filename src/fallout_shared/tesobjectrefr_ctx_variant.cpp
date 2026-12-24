@@ -14,7 +14,7 @@ void FalloutRadio_NewCellEntered();
 void TESWaterSystem_SetPlayerForceUnderwater(unsigned char value);
 float BSAudio_GetMinDialogDist();
 float BSAudio_GetMaxDialogDist();
-void CheckWithinMultiBoundTask_CancelAttachment(unsigned int index);
+void CheckWithinMultiBoundTask_CancelAttachment(unsigned int apMoribundRef);
 
 struct BGSLoadFormBuffer;
 struct BGSSaveFormBuffer;
@@ -57,7 +57,11 @@ struct blob12
 {
     char b[12];
 };
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 60
 typedef char _sizecheck_BaseFormComponent[sizeof(BaseFormComponent) == 4 ? 1 : -1];
+#endif
+#line 61
 struct FUN_00565730_shell : public TESObjectREFR
 {
     void TESObjectREFR_InitScript();
@@ -195,6 +199,8 @@ struct VRefStandin
 
 // @fnv 0x00565730
 // src: XBOX_PDB 0x00565730
+// pdb: TESObjectREFR::InitScript | TESObjectREFR.obj | retail, upstream name already matches, high
+// pdb locals: pObj, pExtra, pScript, pCont, tempMemContext, pinventory
 void FUN_00565730_shell::TESObjectREFR_InitScript()
 {
     TESBoundObject* pObj;

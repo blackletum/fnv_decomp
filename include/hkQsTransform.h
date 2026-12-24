@@ -5,6 +5,10 @@
 // A matched unit can supply explicitly named local SIMD storage types without
 // redefining the shared hkVector4/hkQuaternion names during header inclusion.
 #ifndef FNV64_HKQSTRANSFORM_LOCAL_TYPES
+#ifdef __clang__   // clang cannot look a member up in a class that is undeclared or only declared
+#include "hkVector4.h"
+#include "hkQuaternion.h"
+#else
 __if_not_exists(hkVector4::m_vComponents)
 {
 #include "hkVector4.h"
@@ -14,6 +18,7 @@ __if_not_exists(hkQuaternion::getImag)
 {
 #include "hkQuaternion.h"
 }
+#endif
 
 #endif
 
@@ -22,6 +27,7 @@ class hkBool;
 class hkSimdReal;
 typedef const hkSimdReal& hkSimdRealParameter;
 
+// pdb: class hkQsTransform, size 0x30, 3 members
 struct hkQsTransform
 {
 public:
@@ -62,7 +68,11 @@ public:
     hkBool ProcessAndReturnValue_00ce5120(const hkQsTransform& other, float epsilon) const;
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 66
 typedef char hkQsTransform_size_check[(sizeof(hkQsTransform) == 48) ? 1 : -1];
+#endif
+#line 67
 typedef char hkQsTransform_translation_offset_check[(offsetof(hkQsTransform, m_vTranslation) == 0) ? 1 : -1];
 typedef char hkQsTransform_rotation_offset_check[(offsetof(hkQsTransform, m_rotation) == 16) ? 1 : -1];
 typedef char hkQsTransform_scale_offset_check[(offsetof(hkQsTransform, m_vScale) == 32) ? 1 : -1];

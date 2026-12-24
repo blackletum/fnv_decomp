@@ -33,19 +33,24 @@ class CloudsColorController : public NiTimeController
 #include "../../../include/SettingT_GameSettingCollection_.h"
 extern SettingT_GameSettingCollection_ DAT_011cca6c;
 struct NiRTTI;
-extern NiRTTI DAT_012005b8;
+extern NiRTTI SkyShaderProperty_ms_RTTI; // src: XBOX_RETAIL_PDB 0x012005b8 (old: DAT_012005b8/g_012005b8)
 SkyShaderProperty* NiObject_DynamicCast(const NiRTTI*, NiProperty*);
 void AddToFloatArray(unsigned short, float);
+// pdb: class Model, size 0x10, 4 members
 class Model
 {
   public:
     char* pFilename;
-    int BackgroundTask, m_iActualRefCount;
-    NiPointer<NiNode> m_spNode;
+    int iRefCount, iManualRefCount; // src: XBOX_RETAIL_PDB iRefCount +0x4 (old: BackgroundTask); iManualRefCount +0x8 (old: m_iActualRefCount)
+    NiPointer<NiNode> spObject3D; // src: XBOX_RETAIL_PDB +0xc (old: m_spNode)
     Model(const char*, BSStream*, bool, bool);
     ~Model();
     NiNode* GetObject3D();
 };
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 50
 typedef char clouds_stream_size[(sizeof(BSStream) == 0x5cc) ? 1 : -1];
 typedef char clouds_model_size[(sizeof(Model) == 0x10) ? 1 : -1];
+#endif
+#line 52
 #endif

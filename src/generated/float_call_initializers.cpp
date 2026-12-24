@@ -135,6 +135,7 @@ void InitializeRuntimeFloatCall24()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01013418) * fnvFloat_01013418)) * fnvFloat_0101341c;
 }
 // @fnv 0x00f361a0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | MagicItem.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall25()
 {
     fnvFloat_011c3518 = fnvFloat_01013618 / sqrt_004019b0(fnvFloat_01013614);
@@ -223,6 +224,7 @@ void InitializeRuntimeFloatCall40()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01015af8) * fnvFloat_01015af8)) * fnvFloat_01015afc;
 }
 // @fnv 0x00f37a10
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | ExtraDataObjects.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall41()
 {
     fnvFloat_011c3ad4 = fnvFloat_01016288 / sqrt_004019b0(fnvFloat_01016284);
@@ -267,6 +269,7 @@ void InitializeRuntimeFloatCall48()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01016598) * fnvFloat_01016598)) * fnvFloat_0101659c;
 }
 // @fnv 0x00f38010
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | ModelLoader.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall49()
 {
     fnvFloat_011c3d58 = fnvFloat_010177fc / sqrt_004019b0(fnvFloat_010177f8);
@@ -278,6 +281,7 @@ void InitializeRuntimeFloatCall50()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010177f8) * fnvFloat_010177f8)) * fnvFloat_010177fc;
 }
 // @fnv 0x00f38bf0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TES.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall51()
 {
     fnvFloat_011c3fb8 = fnvFloat_010185ac / sqrt_004019b0(fnvFloat_010185a8);
@@ -388,6 +392,7 @@ void InitializeRuntimeFloatCall70()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0101b0a8) * fnvFloat_0101b0a8)) * fnvFloat_0101b0ac;
 }
 // @fnv 0x00f3b590
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESActorBaseData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall71()
 {
     fnvFloat_011c531c = fnvFloat_0101be6c / sqrt_004019b0(fnvFloat_0101be68);
@@ -399,6 +404,7 @@ void InitializeRuntimeFloatCall72()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0101be68) * fnvFloat_0101be68)) * fnvFloat_0101be6c;
 }
 // @fnv 0x00f3b910
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESAIForm.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall73()
 {
     fnvFloat_011c5388 = fnvFloat_0101bf48 / sqrt_004019b0(fnvFloat_0101bf44);
@@ -575,6 +581,7 @@ void InitializeRuntimeFloatCall104()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0101d898) * fnvFloat_0101d898)) * fnvFloat_0101d89c;
 }
 // @fnv 0x00f3d1f0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | Animation.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall105()
 {
     fnvFloat_011c57c4 = fnvFloat_0101dfe8 / sqrt_004019b0(fnvFloat_0101dfe4);
@@ -597,6 +604,7 @@ void InitializeRuntimeFloatCall108()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0101e148) * fnvFloat_0101e148)) * fnvFloat_0101e14c;
 }
 // @fnv 0x00f3d8a0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BGSDecalManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall109()
 {
     fnvFloat_011c5934 = fnvFloat_0101e724 / sqrt_004019b0(fnvFloat_0101e720);
@@ -619,6 +627,7 @@ void InitializeRuntimeFloatCall112()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0101ec38) * fnvFloat_0101ec38)) * fnvFloat_0101ec3c;
 }
 // @fnv 0x00f3e630
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BGSSceneInfo.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall113()
 {
     fnvFloat_011c5ca0 = fnvFloat_0101f4f8 / sqrt_004019b0(fnvFloat_0101f4f4);
@@ -674,6 +683,7 @@ void InitializeRuntimeFloatCall122()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0101ff08) * fnvFloat_0101ff08)) * fnvFloat_0101ff0c;
 }
 // @fnv 0x00f3eed0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | GlobalFunc.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall123()
 {
     fnvFloat_011c63a0 = fnvFloat_0102062c / sqrt_004019b0(fnvFloat_01020628);
@@ -696,6 +706,7 @@ void InitializeRuntimeFloatCall126()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01020668) * fnvFloat_01020668)) * fnvFloat_0102066c;
 }
 // @fnv 0x00f3f200
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | GridCell.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall127()
 {
     fnvFloat_011c648c = fnvFloat_0102072c / sqrt_004019b0(fnvFloat_01020728);
@@ -712,12 +723,14 @@ void InitializeRuntimeFloatCall129()
     fnvFloat_011c6540 = fnvFloat_01020990 / sqrt_004019b0(fnvFloat_0102098c);
 }
 // @fnv 0x00f3f500
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | LipSynchAnim.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall130()
 {
     fnvFloat_011c6518 =
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0102098c) * fnvFloat_0102098c)) * fnvFloat_01020990;
 }
 // @fnv 0x00f3f600
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | LipSynchAnim.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall131()
 {
     fnvFloat_011c6e08 = fnvFloat_01020d54 / sqrt_004019b0(fnvFloat_01020d50);
@@ -762,22 +775,26 @@ void InitializeRuntimeFloatCall138()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01021098) * fnvFloat_01021098)) * fnvFloat_0102109c;
 }
 // @fnv 0x00f41640
+// pdb: `dynamic initializer for 'ISQRT_ADDITIVE_CONSTANT'' | ScreenCustomSplatter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall139()
 {
     fnvFloat_011c7814 = fnvFloat_01022894 / sqrt_004019b0(fnvFloat_01022890);
 }
 // @fnv 0x00f41670
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | ScreenCustomSplatter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall140()
 {
     fnvFloat_011c7800 =
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01022890) * fnvFloat_01022890)) * fnvFloat_01022894;
 }
 // @fnv 0x00f417a0
+// pdb: `dynamic initializer for 'ISQRT_ADDITIVE_CONSTANT'' | ScreenSplatter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall141()
 {
     fnvFloat_011c7858 = fnvFloat_01022a14 / sqrt_004019b0(fnvFloat_01022a10);
 }
 // @fnv 0x00f417d0
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | ScreenSplatter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall142()
 {
     fnvFloat_011c783c =
@@ -800,6 +817,7 @@ void InitializeRuntimeFloatCall145()
     fnvFloat_011c7d30 = fnvFloat_0102372c / sqrt_004019b0(fnvFloat_01023728);
 }
 // @fnv 0x00f42b50
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | BGSDecalNode.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall146()
 {
     fnvFloat_011c7d2c =
@@ -817,6 +835,7 @@ void InitializeRuntimeFloatCall148()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01023858) * fnvFloat_01023858)) * fnvFloat_0102385c;
 }
 // @fnv 0x00f42e80
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSAnimGroupSequence.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall149()
 {
     fnvFloat_011c7dd8 = fnvFloat_0102390c / sqrt_004019b0(fnvFloat_01023908);
@@ -949,11 +968,13 @@ void InitializeRuntimeFloatCall172()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01024154) * fnvFloat_01024154)) * fnvFloat_01024158;
 }
 // @fnv 0x00f43da0
+// pdb: `dynamic initializer for 'ISQRT_ADDITIVE_CONSTANT'' | BGSAddonNode.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall173()
 {
     fnvFloat_011c8064 = fnvFloat_010241e8 / sqrt_004019b0(fnvFloat_010241e4);
 }
 // @fnv 0x00f43dd0
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | BGSAddonNode.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall174()
 {
     fnvFloat_011c8060 =
@@ -1037,6 +1058,7 @@ void InitializeRuntimeFloatCall188()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01025858) * fnvFloat_01025858)) * fnvFloat_0102585c;
 }
 // @fnv 0x00f44fd0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BGSTerminal.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall189()
 {
     fnvFloat_011c8410 = fnvFloat_01025f1c / sqrt_004019b0(fnvFloat_01025f18);
@@ -1103,6 +1125,7 @@ void InitializeRuntimeFloatCall200()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010269a8) * fnvFloat_010269a8)) * fnvFloat_010269ac;
 }
 // @fnv 0x00f45a80
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESFlora.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall201()
 {
     fnvFloat_011c89ec = fnvFloat_01026c6c / sqrt_004019b0(fnvFloat_01026c68);
@@ -1114,6 +1137,7 @@ void InitializeRuntimeFloatCall202()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01026c68) * fnvFloat_01026c68)) * fnvFloat_01026c6c;
 }
 // @fnv 0x00f47ae0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESFurniture.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall203()
 {
     fnvFloat_011c8dc4 = fnvFloat_01028120 / sqrt_004019b0(fnvFloat_0102811c);
@@ -1136,6 +1160,7 @@ void InitializeRuntimeFloatCall206()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010285d8) * fnvFloat_010285d8)) * fnvFloat_010285dc;
 }
 // @fnv 0x00f47e80
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESLevCharacter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall207()
 {
     fnvFloat_011c8ea0 = fnvFloat_010287fc / sqrt_004019b0(fnvFloat_010287f8);
@@ -1147,6 +1172,7 @@ void InitializeRuntimeFloatCall208()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010287f8) * fnvFloat_010287f8)) * fnvFloat_010287fc;
 }
 // @fnv 0x00f48110
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESLevCreature.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall209()
 {
     fnvFloat_011c8f10 = fnvFloat_01028a18 / sqrt_004019b0(fnvFloat_01028a14);
@@ -1202,11 +1228,13 @@ void InitializeRuntimeFloatCall218()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01029cb8) * fnvFloat_01029cb8)) * fnvFloat_01029cbc;
 }
 // @fnv 0x00f48e90
+// pdb: `dynamic initializer for 'ISQRT_ADDITIVE_CONSTANT'' | TESObjectARMO.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall219()
 {
     fnvFloat_011c9228 = fnvFloat_0102a4f8 / sqrt_004019b0(fnvFloat_0102a4f4);
 }
 // @fnv 0x00f48ec0
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | TESObjectARMO.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall220()
 {
     fnvFloat_011c91dc =
@@ -1246,6 +1274,7 @@ void InitializeRuntimeFloatCall226()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0102b158) * fnvFloat_0102b158)) * fnvFloat_0102b15c;
 }
 // @fnv 0x00f49900
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESObjectDOOR.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall227()
 {
     fnvFloat_011c9400 = fnvFloat_0102b488 / sqrt_004019b0(fnvFloat_0102b484);
@@ -1301,6 +1330,7 @@ void InitializeRuntimeFloatCall236()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0102c348) * fnvFloat_0102c348)) * fnvFloat_0102c34c;
 }
 // @fnv 0x00f49ff0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESObjectWEAP.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall237()
 {
     fnvFloat_011c9564 = fnvFloat_0102cb8c / sqrt_004019b0(fnvFloat_0102cb88);
@@ -1312,6 +1342,7 @@ void InitializeRuntimeFloatCall238()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0102cb88) * fnvFloat_0102cb88)) * fnvFloat_0102cb8c;
 }
 // @fnv 0x00f4a280
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BGSEncounterZone.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall239()
 {
     fnvFloat_011c95b8 = fnvFloat_0102cd68 / sqrt_004019b0(fnvFloat_0102cd64);
@@ -1444,6 +1475,7 @@ void InitializeRuntimeFloatCall262()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0102e968) * fnvFloat_0102e968)) * fnvFloat_0102e96c;
 }
 // @fnv 0x00f4b930
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESObjectCELL.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall263()
 {
     fnvFloat_011ca338 = fnvFloat_0102f51c / sqrt_004019b0(fnvFloat_0102f518);
@@ -1466,6 +1498,7 @@ void InitializeRuntimeFloatCall266()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010310a8) * fnvFloat_010310a8)) * fnvFloat_010310ac;
 }
 // @fnv 0x00f4c3f0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESTerrainLODManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall267()
 {
     fnvFloat_011ca580 = fnvFloat_010313ac / sqrt_004019b0(fnvFloat_010313a8);
@@ -1477,6 +1510,7 @@ void InitializeRuntimeFloatCall268()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010313a8) * fnvFloat_010313a8)) * fnvFloat_010313ac;
 }
 // @fnv 0x00f4c680
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESWaterForm.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall269()
 {
     fnvFloat_011ca5cc = fnvFloat_0103166c / sqrt_004019b0(fnvFloat_01031668);
@@ -1719,6 +1753,7 @@ void InitializeRuntimeFloatCall312()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01036d28) * fnvFloat_01036d28)) * fnvFloat_01036d2c;
 }
 // @fnv 0x00f4eb10
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESScript.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall313()
 {
     fnvFloat_011cad7c = fnvFloat_0103742c / sqrt_004019b0(fnvFloat_01037428);
@@ -1774,6 +1809,7 @@ void InitializeRuntimeFloatCall322()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01044f88) * fnvFloat_01044f88)) * fnvFloat_01044f8c;
 }
 // @fnv 0x00f4f680
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESSound.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall323()
 {
     fnvFloat_011cafe0 = fnvFloat_010453d8 / sqrt_004019b0(fnvFloat_010453d4);
@@ -1939,6 +1975,7 @@ void InitializeRuntimeFloatCall352()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01048d58) * fnvFloat_01048d58)) * fnvFloat_01048d5c;
 }
 // @fnv 0x00f51eb0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESCreature.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall353()
 {
     fnvFloat_011cb60c = fnvFloat_010496d8 / sqrt_004019b0(fnvFloat_010496d4);
@@ -1994,6 +2031,7 @@ void InitializeRuntimeFloatCall362()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104a108) * fnvFloat_0104a108)) * fnvFloat_0104a10c;
 }
 // @fnv 0x00f527d0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESNPC.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall363()
 {
     fnvFloat_011cb828 = fnvFloat_0104abcc / sqrt_004019b0(fnvFloat_0104abc8);
@@ -2005,6 +2043,7 @@ void InitializeRuntimeFloatCall364()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104abc8) * fnvFloat_0104abc8)) * fnvFloat_0104abcc;
 }
 // @fnv 0x00f52a60
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESQuest.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall365()
 {
     fnvFloat_011cb8ac = fnvFloat_0104ae2c / sqrt_004019b0(fnvFloat_0104ae28);
@@ -2038,6 +2077,7 @@ void InitializeRuntimeFloatCall370()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104b428) * fnvFloat_0104b428)) * fnvFloat_0104b42c;
 }
 // @fnv 0x00f53210
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESRace.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall371()
 {
     fnvFloat_011cbc14 = fnvFloat_0104b9ac / sqrt_004019b0(fnvFloat_0104b9a8);
@@ -2049,6 +2089,7 @@ void InitializeRuntimeFloatCall372()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104b9a8) * fnvFloat_0104b9a8)) * fnvFloat_0104b9ac;
 }
 // @fnv 0x00f54130
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESReputation.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall373()
 {
     fnvFloat_011cbe00 = fnvFloat_0104c94c / sqrt_004019b0(fnvFloat_0104c948);
@@ -2060,6 +2101,7 @@ void InitializeRuntimeFloatCall374()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104c948) * fnvFloat_0104c948)) * fnvFloat_0104c94c;
 }
 // @fnv 0x00f54480
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESResponse.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall375()
 {
     fnvFloat_011cbe84 = fnvFloat_0104cba8 / sqrt_004019b0(fnvFloat_0104cba4);
@@ -2126,6 +2168,7 @@ void InitializeRuntimeFloatCall386()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104d9f8) * fnvFloat_0104d9f8)) * fnvFloat_0104d9fc;
 }
 // @fnv 0x00f55270
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | CameraCaster.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall387()
 {
     fnvFloat_011cc1e8 = fnvFloat_0104daa8 / sqrt_004019b0(fnvFloat_0104daa4);
@@ -2159,6 +2202,7 @@ void InitializeRuntimeFloatCall392()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104dd28) * fnvFloat_0104dd28)) * fnvFloat_0104dd2c;
 }
 // @fnv 0x00f55730
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | FOCollisionListener.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall393()
 {
     fnvFloat_011cc2bc = fnvFloat_0104ddd8 / sqrt_004019b0(fnvFloat_0104ddd4);
@@ -2258,6 +2302,7 @@ void InitializeRuntimeFloatCall410()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104e428) * fnvFloat_0104e428)) * fnvFloat_0104e42c;
 }
 // @fnv 0x00f56870
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESWaterListener.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall411()
 {
     fnvFloat_011cc63c = fnvFloat_0104e55c / sqrt_004019b0(fnvFloat_0104e558);
@@ -2269,6 +2314,7 @@ void InitializeRuntimeFloatCall412()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104e558) * fnvFloat_0104e558)) * fnvFloat_0104e55c;
 }
 // @fnv 0x00f56b90
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | ViewCaster.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall413()
 {
     fnvFloat_011cc7d4 = fnvFloat_0104e698 / sqrt_004019b0(fnvFloat_0104e694);
@@ -2302,6 +2348,7 @@ void InitializeRuntimeFloatCall418()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104ebd8) * fnvFloat_0104ebd8)) * fnvFloat_0104ebdc;
 }
 // @fnv 0x00f57ca0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | Clouds.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall419()
 {
     fnvFloat_011ccab8 = fnvFloat_0104ec5c / sqrt_004019b0(fnvFloat_0104ec58);
@@ -2368,6 +2415,7 @@ void InitializeRuntimeFloatCall430()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104f1a8) * fnvFloat_0104f1a8)) * fnvFloat_0104f1ac;
 }
 // @fnv 0x00f58e20
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | Stars.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall431()
 {
     fnvFloat_011ccecc = fnvFloat_0104f26c / sqrt_004019b0(fnvFloat_0104f268);
@@ -2379,6 +2427,7 @@ void InitializeRuntimeFloatCall432()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104f268) * fnvFloat_0104f268)) * fnvFloat_0104f26c;
 }
 // @fnv 0x00f59200
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | Sun.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall433()
 {
     fnvFloat_011cd7d4 = fnvFloat_0104f3bc / sqrt_004019b0(fnvFloat_0104f3b8);
@@ -2390,6 +2439,7 @@ void InitializeRuntimeFloatCall434()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0104f3b8) * fnvFloat_0104f3b8)) * fnvFloat_0104f3bc;
 }
 // @fnv 0x00f5d620
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | AiFormulas.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall435()
 {
     fnvFloat_011cefc8 = fnvFloat_0105164c / sqrt_004019b0(fnvFloat_01051648);
@@ -2406,17 +2456,20 @@ void InitializeRuntimeFloatCall437()
     fnvFloat_011d0b20 = fnvFloat_01055f78 / sqrt_004019b0(fnvFloat_01055f74);
 }
 // @fnv 0x00f65080
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | GamePlayFormulas.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall438()
 {
     fnvFloat_011d01d4 =
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01055f74) * fnvFloat_01055f74)) * fnvFloat_01055f78;
 }
 // @fnv 0x00f6abe0
+// pdb: `dynamic initializer for 'ISQRT_ADDITIVE_CONSTANT'' | MagicFormulas.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall439()
 {
     fnvFloat_011d19a4 = fnvFloat_01058b78 / sqrt_004019b0(fnvFloat_01058b74);
 }
 // @fnv 0x00f6ac10
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | MagicFormulas.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall440()
 {
     fnvFloat_011d1664 =
@@ -2434,6 +2487,7 @@ void InitializeRuntimeFloatCall442()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01064de8) * fnvFloat_01064de8)) * fnvFloat_01064dec;
 }
 // @fnv 0x00f81540
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSFaceGenAnimationData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall443()
 {
     fnvFloat_011d59bc = fnvFloat_01065398 / sqrt_004019b0(fnvFloat_01065394);
@@ -2467,6 +2521,7 @@ void InitializeRuntimeFloatCall448()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01065648) * fnvFloat_01065648)) * fnvFloat_0106564c;
 }
 // @fnv 0x00f81c70
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSFaceGenManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall449()
 {
     fnvFloat_011d5b6c = fnvFloat_01065ac8 / sqrt_004019b0(fnvFloat_01065ac4);
@@ -2478,6 +2533,7 @@ void InitializeRuntimeFloatCall450()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01065ac4) * fnvFloat_01065ac4)) * fnvFloat_01065ac8;
 }
 // @fnv 0x00f81d90
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSFaceGenModel.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall451()
 {
     fnvFloat_011d5b80 = fnvFloat_01065cb0 / sqrt_004019b0(fnvFloat_01065cac);
@@ -2489,17 +2545,20 @@ void InitializeRuntimeFloatCall452()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01065cac) * fnvFloat_01065cac)) * fnvFloat_01065cb0;
 }
 // @fnv 0x00f81e30
+// pdb: `dynamic initializer for 'ISQRT_ADDITIVE_CONSTANT'' | BSFaceGenMorphData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall453()
 {
     fnvFloat_011d5bb0 = fnvFloat_01065ce4 / sqrt_004019b0(fnvFloat_01065ce0);
 }
 // @fnv 0x00f81e60
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | BSFaceGenMorphData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall454()
 {
     fnvFloat_011d5b9c =
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01065ce0) * fnvFloat_01065ce0)) * fnvFloat_01065ce4;
 }
 // @fnv 0x00f81f50
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSFaceGenMorphData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall455()
 {
     fnvFloat_011d5c00 = fnvFloat_010660ac / sqrt_004019b0(fnvFloat_010660a8);
@@ -2511,6 +2570,7 @@ void InitializeRuntimeFloatCall456()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010660a8) * fnvFloat_010660a8)) * fnvFloat_010660ac;
 }
 // @fnv 0x00f821d0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSFaceGenNiNode.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall457()
 {
     fnvFloat_011d5cf8 = fnvFloat_0106636c / sqrt_004019b0(fnvFloat_01066368);
@@ -2522,6 +2582,7 @@ void InitializeRuntimeFloatCall458()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01066368) * fnvFloat_01066368)) * fnvFloat_0106636c;
 }
 // @fnv 0x00f82840
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSTreeManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall459()
 {
     fnvFloat_011d5e24 = fnvFloat_01066738 / sqrt_004019b0(fnvFloat_01066734);
@@ -2555,6 +2616,7 @@ void InitializeRuntimeFloatCall464()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01066fa8) * fnvFloat_01066fa8)) * fnvFloat_01066fac;
 }
 // @fnv 0x00f83510
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | ActionPoints.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall465()
 {
     fnvFloat_011d6104 = fnvFloat_010673ac / sqrt_004019b0(fnvFloat_010673a8);
@@ -2709,6 +2771,7 @@ void InitializeRuntimeFloatCall492()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01069838) * fnvFloat_01069838)) * fnvFloat_0106983c;
 }
 // @fnv 0x00f85d90
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSTempEffectDebris.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall493()
 {
     fnvFloat_011d6b24 = fnvFloat_0106998c / sqrt_004019b0(fnvFloat_01069988);
@@ -2720,6 +2783,7 @@ void InitializeRuntimeFloatCall494()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01069988) * fnvFloat_01069988)) * fnvFloat_0106998c;
 }
 // @fnv 0x00f86010
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSTempEffectGeometryDecal.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall495()
 {
     fnvFloat_011d6ba0 = fnvFloat_01069c2c / sqrt_004019b0(fnvFloat_01069c28);
@@ -2731,6 +2795,7 @@ void InitializeRuntimeFloatCall496()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01069c28) * fnvFloat_01069c28)) * fnvFloat_01069c2c;
 }
 // @fnv 0x00f86290
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSTempEffectParticle.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall497()
 {
     fnvFloat_011d6c24 = fnvFloat_01069dac / sqrt_004019b0(fnvFloat_01069da8);
@@ -3061,22 +3126,26 @@ void InitializeRuntimeFloatCall556()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0106c36c) * fnvFloat_0106c36c)) * fnvFloat_0106c390;
 }
 // @fnv 0x00f88eb0
+// pdb: `dynamic initializer for 'NiColorKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall557()
 {
     fnvFloat_011d73b4 = fnvFloat_0106c7e0 / sqrt_004019b0(fnvFloat_0106c7bc);
 }
 // @fnv 0x00f88ee0
+// pdb: `dynamic initializer for 'NiEulerRotKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall558()
 {
     fnvFloat_011d73a8 =
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0106c7bc) * fnvFloat_0106c7bc)) * fnvFloat_0106c7e0;
 }
 // @fnv 0x00f89010
+// pdb: `dynamic initializer for 'NiStepColorKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall559()
 {
     fnvFloat_011d7414 = fnvFloat_0106c920 / sqrt_004019b0(fnvFloat_0106c8fc);
 }
 // @fnv 0x00f89040
+// pdb: `dynamic initializer for 'NiStepFloatKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall560()
 {
     fnvFloat_011d73fc =
@@ -3358,11 +3427,13 @@ void InitializeRuntimeFloatCall610()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0106e7e4) * fnvFloat_0106e7e4)) * fnvFloat_0106e7e8;
 }
 // @fnv 0x00f8bfc0
+// pdb: `dynamic initializer for 'ISQRT_ADDITIVE_CONSTANT'' | BGSMenuPacker.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall611()
 {
     fnvFloat_011d87e8 = fnvFloat_0106e7f4 / sqrt_004019b0(fnvFloat_0106e7f0);
 }
 // @fnv 0x00f8bff0
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | BGSMenuPacker.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall612()
 {
     fnvFloat_011d87d8 =
@@ -3413,6 +3484,7 @@ void InitializeRuntimeFloatCall620()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0106ef08) * fnvFloat_0106ef08)) * fnvFloat_0106ef0c;
 }
 // @fnv 0x00f8d0f0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | InterfaceManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall621()
 {
     fnvFloat_011d8ca0 = fnvFloat_0106f808 / sqrt_004019b0(fnvFloat_0106f804);
@@ -3578,6 +3650,7 @@ void InitializeRuntimeFloatCall650()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01072328) * fnvFloat_01072328)) * fnvFloat_0107232c;
 }
 // @fnv 0x00f8f110
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | CreditsMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall651()
 {
     fnvFloat_011d9554 = fnvFloat_0107254c / sqrt_004019b0(fnvFloat_01072548);
@@ -3644,6 +3717,7 @@ void InitializeRuntimeFloatCall662()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01073c88) * fnvFloat_01073c88)) * fnvFloat_01073c8c;
 }
 // @fnv 0x00f90250
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | LevelUpMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall663()
 {
     fnvFloat_011da130 = fnvFloat_01073e8c / sqrt_004019b0(fnvFloat_01073e88);
@@ -3655,6 +3729,7 @@ void InitializeRuntimeFloatCall664()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01073e88) * fnvFloat_01073e88)) * fnvFloat_01073e8c;
 }
 // @fnv 0x00f90730
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | LoadingMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall665()
 {
     fnvFloat_011da248 = fnvFloat_0107436c / sqrt_004019b0(fnvFloat_01074368);
@@ -3688,6 +3763,7 @@ void InitializeRuntimeFloatCall670()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01074cf8) * fnvFloat_01074cf8)) * fnvFloat_01074cfc;
 }
 // @fnv 0x00f90fa0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | MapMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall671()
 {
     fnvFloat_011da54c = fnvFloat_0107563c / sqrt_004019b0(fnvFloat_01075638);
@@ -3831,6 +3907,7 @@ void InitializeRuntimeFloatCall696()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01077628) * fnvFloat_01077628)) * fnvFloat_0107762c;
 }
 // @fnv 0x00f934d0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | SurgeryMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall697()
 {
     fnvFloat_011daed0 = fnvFloat_0107790c / sqrt_004019b0(fnvFloat_01077908);
@@ -3875,11 +3952,13 @@ void InitializeRuntimeFloatCall704()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01077a88) * fnvFloat_01077a88)) * fnvFloat_01077a8c;
 }
 // @fnv 0x00f93cd0
+// pdb: `dynamic initializer for 'ISQRT_ADDITIVE_CONSTANT'' | TutorialMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall705()
 {
     fnvFloat_011db0a0 = fnvFloat_01077b5c / sqrt_004019b0(fnvFloat_01077b58);
 }
 // @fnv 0x00f93d00
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | TutorialMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall706()
 {
     fnvFloat_011db090 =
@@ -3902,6 +3981,7 @@ void InitializeRuntimeFloatCall709()
     fnvFloat_011db230 = fnvFloat_01077ed8 / sqrt_004019b0(fnvFloat_01077ed4);
 }
 // @fnv 0x00f94100
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | FOHUDEffectManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall710()
 {
     fnvFloat_011db1fc =
@@ -3919,6 +3999,7 @@ void InitializeRuntimeFloatCall712()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01078078) * fnvFloat_01078078)) * fnvFloat_0107807c;
 }
 // @fnv 0x00f94820
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | FOPipboyManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall713()
 {
     fnvFloat_011db47c = fnvFloat_010783ec / sqrt_004019b0(fnvFloat_010783e8);
@@ -3930,6 +4011,7 @@ void InitializeRuntimeFloatCall714()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010783e8) * fnvFloat_010783e8)) * fnvFloat_010783ec;
 }
 // @fnv 0x00f94f90
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | FORenderedMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall715()
 {
     fnvFloat_011db580 = fnvFloat_010789cc / sqrt_004019b0(fnvFloat_010789c8);
@@ -3946,6 +4028,7 @@ void InitializeRuntimeFloatCall717()
     fnvFloat_011db638 = fnvFloat_01078bac / sqrt_004019b0(fnvFloat_01078ba8);
 }
 // @fnv 0x00f95310
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | FORenderedTerminal.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall718()
 {
     fnvFloat_011db604 =
@@ -3963,6 +4046,7 @@ void InitializeRuntimeFloatCall720()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01078da8) * fnvFloat_01078da8)) * fnvFloat_01078dac;
 }
 // @fnv 0x00f95bd0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | FOVATSEffectManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall721()
 {
     fnvFloat_011db7f8 = fnvFloat_01079158 / sqrt_004019b0(fnvFloat_01079154);
@@ -4062,6 +4146,7 @@ void InitializeRuntimeFloatCall738()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01079588) * fnvFloat_01079588)) * fnvFloat_0107958c;
 }
 // @fnv 0x00f96c80
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | bhkCharacterListenerSpell.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall739()
 {
     fnvFloat_011dbb3c = fnvFloat_0107970c / sqrt_004019b0(fnvFloat_01079708);
@@ -4337,6 +4422,7 @@ void InitializeRuntimeFloatCall788()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0107b0b8) * fnvFloat_0107b0b8)) * fnvFloat_0107b0bc;
 }
 // @fnv 0x00f9aab0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | MagicHitEffect.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall789()
 {
     fnvFloat_011dc6e4 = fnvFloat_0107b1e8 / sqrt_004019b0(fnvFloat_0107b1e4);
@@ -4359,6 +4445,7 @@ void InitializeRuntimeFloatCall792()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0107b218) * fnvFloat_0107b218)) * fnvFloat_0107b21c;
 }
 // @fnv 0x00f9ae30
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | MagicModelHitEffect.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall793()
 {
     fnvFloat_011dc7b0 = fnvFloat_0107b35c / sqrt_004019b0(fnvFloat_0107b358);
@@ -4381,6 +4468,7 @@ void InitializeRuntimeFloatCall796()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0107b6d8) * fnvFloat_0107b6d8)) * fnvFloat_0107b6dc;
 }
 // @fnv 0x00f9b310
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | MagicShaderHitEffect.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall797()
 {
     fnvFloat_011dc8a8 = fnvFloat_0107b88c / sqrt_004019b0(fnvFloat_0107b888);
@@ -4579,6 +4667,7 @@ void InitializeRuntimeFloatCall832()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0107c828) * fnvFloat_0107c828)) * fnvFloat_0107c82c;
 }
 // @fnv 0x00f9de90
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | FalloutAudio.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall833()
 {
     fnvFloat_011dd3bc = fnvFloat_0107cb9c / sqrt_004019b0(fnvFloat_0107cb98);
@@ -4601,6 +4690,7 @@ void InitializeRuntimeFloatCall836()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0107cde8) * fnvFloat_0107cde8)) * fnvFloat_0107cdec;
 }
 // @fnv 0x00f9e580
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | FalloutRadio.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall837()
 {
     fnvFloat_011dd978 = fnvFloat_0107d07c / sqrt_004019b0(fnvFloat_0107d078);
@@ -4733,6 +4823,7 @@ void InitializeRuntimeFloatCall860()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0107fa88) * fnvFloat_0107fa88)) * fnvFloat_0107fa8c;
 }
 // @fnv 0x00fa06d0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BGSSaveLoadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall861()
 {
     fnvFloat_011de354 = fnvFloat_0107fec8 / sqrt_004019b0(fnvFloat_0107fec4);
@@ -4766,6 +4857,7 @@ void InitializeRuntimeFloatCall866()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01080478) * fnvFloat_01080478)) * fnvFloat_0108047c;
 }
 // @fnv 0x00fa0ce0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESSaveLoadGame.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall867()
 {
     fnvFloat_011de53c = fnvFloat_01081ffc / sqrt_004019b0(fnvFloat_01081ff8);
@@ -4832,11 +4924,13 @@ void InitializeRuntimeFloatCall878()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01082348) * fnvFloat_01082348)) * fnvFloat_0108234c;
 }
 // @fnv 0x00fa17e0
+// pdb: `dynamic initializer for 'ISQRT_ADDITIVE_CONSTANT'' | BGSMoviePlayer.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall879()
 {
     fnvFloat_011de738 = fnvFloat_01082514 / sqrt_004019b0(fnvFloat_01082510);
 }
 // @fnv 0x00fa1810
+// pdb: `dynamic initializer for 'ISQRT_FACTOR'' | BGSMoviePlayer.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall880()
 {
     fnvFloat_011de728 =
@@ -4876,17 +4970,20 @@ void InitializeRuntimeFloatCall886()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01082888) * fnvFloat_01082888)) * fnvFloat_0108288c;
 }
 // @fnv 0x00fa3400
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | Main.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall887()
 {
     fnvFloat_011df028 = fnvFloat_01083a9c / sqrt_004019b0(fnvFloat_01083a98);
 }
 // @fnv 0x00fa3430
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | Main.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall888()
 {
     fnvFloat_011defd0 =
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01083a98) * fnvFloat_01083a98)) * fnvFloat_01083a9c;
 }
 // @fnv 0x00fa36b0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | MemoryLevelManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall889()
 {
     fnvFloat_011df0a0 = fnvFloat_01083b2c / sqrt_004019b0(fnvFloat_01083b28);
@@ -4898,6 +4995,7 @@ void InitializeRuntimeFloatCall890()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01083b28) * fnvFloat_01083b28)) * fnvFloat_01083b2c;
 }
 // @fnv 0x00fa3930
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | SceneGraph.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall891()
 {
     fnvFloat_011df138 = fnvFloat_01083c8c / sqrt_004019b0(fnvFloat_01083c88);
@@ -4931,6 +5029,7 @@ void InitializeRuntimeFloatCall896()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01084028) * fnvFloat_01084028)) * fnvFloat_0108402c;
 }
 // @fnv 0x00fa4080
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TaskQueueInterface.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall897()
 {
     fnvFloat_011df76c = fnvFloat_0108410c / sqrt_004019b0(fnvFloat_01084108);
@@ -4986,6 +5085,7 @@ void InitializeRuntimeFloatCall906()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01085608) * fnvFloat_01085608)) * fnvFloat_0108560c;
 }
 // @fnv 0x00fa5430
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | AILinearTaskThreadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall907()
 {
     fnvFloat_011dfc20 = fnvFloat_010856fc / sqrt_004019b0(fnvFloat_010856f8);
@@ -5052,6 +5152,7 @@ void InitializeRuntimeFloatCall918()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010867c8) * fnvFloat_010867c8)) * fnvFloat_010867cc;
 }
 // @fnv 0x00fa62b0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSPlayerDistanceCheckController.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall919()
 {
     fnvFloat_011dfee4 = fnvFloat_010868d8 / sqrt_004019b0(fnvFloat_010868d4);
@@ -5162,6 +5263,7 @@ void InitializeRuntimeFloatCall938()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010886a8) * fnvFloat_010886a8)) * fnvFloat_010886ac;
 }
 // @fnv 0x00fa7ab0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | LowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall939()
 {
     fnvFloat_011e046c = fnvFloat_0108901c / sqrt_004019b0(fnvFloat_01089018);
@@ -5173,6 +5275,7 @@ void InitializeRuntimeFloatCall940()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01089018) * fnvFloat_01089018)) * fnvFloat_0108901c;
 }
 // @fnv 0x00fa7e00
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | MiddleHighProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall941()
 {
     fnvFloat_011e0504 = fnvFloat_01089b9c / sqrt_004019b0(fnvFloat_01089b98);
@@ -5184,6 +5287,7 @@ void InitializeRuntimeFloatCall942()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01089b98) * fnvFloat_01089b98)) * fnvFloat_01089b9c;
 }
 // @fnv 0x00fa8080
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | MiddleLowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall943()
 {
     fnvFloat_011e0594 = fnvFloat_0108a45c / sqrt_004019b0(fnvFloat_0108a458);
@@ -5206,6 +5310,7 @@ void InitializeRuntimeFloatCall946()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0108a8a8) * fnvFloat_0108a8a8)) * fnvFloat_0108a8ac;
 }
 // @fnv 0x00fa92c0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | PlayerCharacter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall947()
 {
     fnvFloat_011e0dc4 = fnvFloat_0108c09c / sqrt_004019b0(fnvFloat_0108c098);
@@ -5228,6 +5333,7 @@ void InitializeRuntimeFloatCall950()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0108c0e8) * fnvFloat_0108c0e8)) * fnvFloat_0108c0ec;
 }
 // @fnv 0x00fa98f0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | ProcessLists.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall951()
 {
     fnvFloat_011f1314 = fnvFloat_0108c34c / sqrt_004019b0(fnvFloat_0108c348);
@@ -5283,6 +5389,7 @@ void InitializeRuntimeFloatCall960()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0108ce38) * fnvFloat_0108ce38)) * fnvFloat_0108ce3c;
 }
 // @fnv 0x00faa680
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | CombatController.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall961()
 {
     fnvFloat_011f16a0 = fnvFloat_0108d0ac / sqrt_004019b0(fnvFloat_0108d0a8);
@@ -5305,6 +5412,7 @@ void InitializeRuntimeFloatCall964()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0108d218) * fnvFloat_0108d218)) * fnvFloat_0108d21c;
 }
 // @fnv 0x00faad20
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | CombatDialogueManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall965()
 {
     fnvFloat_011f17e8 = fnvFloat_0108d438 / sqrt_004019b0(fnvFloat_0108d434);
@@ -5327,6 +5435,7 @@ void InitializeRuntimeFloatCall968()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0108d570) * fnvFloat_0108d570)) * fnvFloat_0108d574;
 }
 // @fnv 0x00fab170
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | CombatGroup.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall969()
 {
     fnvFloat_011f1908 = fnvFloat_0108d8cc / sqrt_004019b0(fnvFloat_0108d8c8);
@@ -5349,6 +5458,7 @@ void InitializeRuntimeFloatCall972()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0108d9b8) * fnvFloat_0108d9b8)) * fnvFloat_0108d9bc;
 }
 // @fnv 0x00fab750
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | CombatManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall973()
 {
     fnvFloat_011f19f0 = fnvFloat_0108dba4 / sqrt_004019b0(fnvFloat_0108dba0);
@@ -5393,6 +5503,7 @@ void InitializeRuntimeFloatCall980()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_0108df78) * fnvFloat_0108df78)) * fnvFloat_0108df7c;
 }
 // @fnv 0x00fabd70
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | CombatState.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall981()
 {
     fnvFloat_011f1b20 = fnvFloat_0108e1bc / sqrt_004019b0(fnvFloat_0108e1b8);
@@ -5525,6 +5636,7 @@ void InitializeRuntimeFloatCall1004()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01090058) * fnvFloat_01090058)) * fnvFloat_0109005c;
 }
 // @fnv 0x00fadca0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | Projectile.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall1005()
 {
     fnvFloat_011f2174 = fnvFloat_0109053c / sqrt_004019b0(fnvFloat_01090538);
@@ -5547,6 +5659,7 @@ void InitializeRuntimeFloatCall1008()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_01090678) * fnvFloat_01090678)) * fnvFloat_0109067c;
 }
 // @fnv 0x00fae360
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | VATS.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall1009()
 {
     fnvFloat_011f235c = fnvFloat_010907fc / sqrt_004019b0(fnvFloat_010907f8);
@@ -5723,6 +5836,7 @@ void InitializeRuntimeFloatCall1040()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010923a8) * fnvFloat_010923a8)) * fnvFloat_010923ac;
 }
 // @fnv 0x00fb1120
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | DetailedActorPathHandler.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall1041()
 {
     fnvFloat_011f2c60 = fnvFloat_0109294c / sqrt_004019b0(fnvFloat_01092948);
@@ -5855,6 +5969,7 @@ void InitializeRuntimeFloatCall1064()
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010937e8) * fnvFloat_010937e8)) * fnvFloat_010937ec;
 }
 // @fnv 0x00fb2f50
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | SpectatorPackage.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatCall1065()
 {
     fnvFloat_011f3254 = fnvFloat_010939bc / sqrt_004019b0(fnvFloat_010939b8);
@@ -5865,3 +5980,1071 @@ void InitializeRuntimeFloatCall1066()
     fnvFloat_011f3234 =
         (fnvDouble_01011598 / (sqrt_004019b0(fnvFloat_010939b8) * fnvFloat_010939b8)) * fnvFloat_010939bc;
 }
+
+// ---- data these initializers set at startup: zero until they run, as in the original's .bss ----
+float fnvFloat_011c318c;  // 0x011c318c
+float fnvFloat_011c3190;  // 0x011c3190
+float fnvFloat_011c31a4;  // 0x011c31a4
+float fnvFloat_011c31a8;  // 0x011c31a8
+float fnvFloat_011c31bc;  // 0x011c31bc
+float fnvFloat_011c31c0;  // 0x011c31c0
+float fnvFloat_011c31cc;  // 0x011c31cc
+float fnvFloat_011c31d0;  // 0x011c31d0
+float fnvFloat_011c31dc;  // 0x011c31dc
+float fnvFloat_011c31e0;  // 0x011c31e0
+float fnvFloat_011c3218;  // 0x011c3218
+float fnvFloat_011c3298;  // 0x011c3298
+float fnvFloat_011c3350;  // 0x011c3350
+float fnvFloat_011c337c;  // 0x011c337c
+float fnvFloat_011c33e8;  // 0x011c33e8
+float fnvFloat_011c33ec;  // 0x011c33ec
+float fnvFloat_011c33fc;  // 0x011c33fc
+float fnvFloat_011c3408;  // 0x011c3408
+float fnvFloat_011c3418;  // 0x011c3418
+float fnvFloat_011c341c;  // 0x011c341c
+float fnvFloat_011c3428;  // 0x011c3428
+float fnvFloat_011c342c;  // 0x011c342c
+float fnvFloat_011c3468;  // 0x011c3468
+float fnvFloat_011c34ac;  // 0x011c34ac
+float fnvFloat_011c3514;  // 0x011c3514
+float fnvFloat_011c3518;  // 0x011c3518
+float fnvFloat_011c3524;  // 0x011c3524
+float fnvFloat_011c3528;  // 0x011c3528
+float fnvFloat_011c35f8;  // 0x011c35f8
+float fnvFloat_011c36e4;  // 0x011c36e4
+float fnvFloat_011c3838;  // 0x011c3838
+float fnvFloat_011c3858;  // 0x011c3858
+float fnvFloat_011c389c;  // 0x011c389c
+float fnvFloat_011c38a0;  // 0x011c38a0
+float fnvFloat_011c38b0;  // 0x011c38b0
+float fnvFloat_011c38bc;  // 0x011c38bc
+float fnvFloat_011c38fc;  // 0x011c38fc
+float fnvFloat_011c391c;  // 0x011c391c
+float fnvFloat_011c39d0;  // 0x011c39d0
+float fnvFloat_011c3a20;  // 0x011c3a20
+float fnvFloat_011c3ad0;  // 0x011c3ad0
+float fnvFloat_011c3ad4;  // 0x011c3ad4
+float fnvFloat_011c3af0;  // 0x011c3af0
+float fnvFloat_011c3b0c;  // 0x011c3b0c
+float fnvFloat_011c3b20;  // 0x011c3b20
+float fnvFloat_011c3b2c;  // 0x011c3b2c
+float fnvFloat_011c3b54;  // 0x011c3b54
+float fnvFloat_011c3ba4;  // 0x011c3ba4
+float fnvFloat_011c3c6c;  // 0x011c3c6c
+float fnvFloat_011c3d58;  // 0x011c3d58
+float fnvFloat_011c3f68;  // 0x011c3f68
+float fnvFloat_011c3fb8;  // 0x011c3fb8
+float fnvFloat_011c40bc;  // 0x011c40bc
+float fnvFloat_011c40c0;  // 0x011c40c0
+float fnvFloat_011c4114;  // 0x011c4114
+float fnvFloat_011c4134;  // 0x011c4134
+float fnvFloat_011c4b90;  // 0x011c4b90
+float fnvFloat_011c4b94;  // 0x011c4b94
+float fnvFloat_011c4bbc;  // 0x011c4bbc
+float fnvFloat_011c4bdc;  // 0x011c4bdc
+float fnvFloat_011c4c20;  // 0x011c4c20
+float fnvFloat_011c4c24;  // 0x011c4c24
+float fnvFloat_011c4c44;  // 0x011c4c44
+float fnvFloat_011c4c70;  // 0x011c4c70
+float fnvFloat_011c4cdc;  // 0x011c4cdc
+float fnvFloat_011c4cfc;  // 0x011c4cfc
+float fnvFloat_011c4d48;  // 0x011c4d48
+float fnvFloat_011c4d4c;  // 0x011c4d4c
+float fnvFloat_011c4e40;  // 0x011c4e40
+float fnvFloat_011c4fe0;  // 0x011c4fe0
+float fnvFloat_011c52d8;  // 0x011c52d8
+float fnvFloat_011c531c;  // 0x011c531c
+float fnvFloat_011c5384;  // 0x011c5384
+float fnvFloat_011c5388;  // 0x011c5388
+float fnvFloat_011c53b8;  // 0x011c53b8
+float fnvFloat_011c53d8;  // 0x011c53d8
+float fnvFloat_011c5430;  // 0x011c5430
+float fnvFloat_011c5450;  // 0x011c5450
+float fnvFloat_011c54a8;  // 0x011c54a8
+float fnvFloat_011c54ac;  // 0x011c54ac
+float fnvFloat_011c54d8;  // 0x011c54d8
+float fnvFloat_011c54e4;  // 0x011c54e4
+float fnvFloat_011c5534;  // 0x011c5534
+float fnvFloat_011c5540;  // 0x011c5540
+float fnvFloat_011c5554;  // 0x011c5554
+float fnvFloat_011c556c;  // 0x011c556c
+float fnvFloat_011c5594;  // 0x011c5594
+float fnvFloat_011c5598;  // 0x011c5598
+float fnvFloat_011c55b8;  // 0x011c55b8
+float fnvFloat_011c55c4;  // 0x011c55c4
+float fnvFloat_011c55dc;  // 0x011c55dc
+float fnvFloat_011c55e0;  // 0x011c55e0
+float fnvFloat_011c55f8;  // 0x011c55f8
+float fnvFloat_011c55fc;  // 0x011c55fc
+float fnvFloat_011c5634;  // 0x011c5634
+float fnvFloat_011c5654;  // 0x011c5654
+float fnvFloat_011c569c;  // 0x011c569c
+float fnvFloat_011c56a8;  // 0x011c56a8
+float fnvFloat_011c56c0;  // 0x011c56c0
+float fnvFloat_011c56c4;  // 0x011c56c4
+float fnvFloat_011c56d4;  // 0x011c56d4
+float fnvFloat_011c56d8;  // 0x011c56d8
+float fnvFloat_011c570c;  // 0x011c570c
+float fnvFloat_011c575c;  // 0x011c575c
+float fnvFloat_011c57b8;  // 0x011c57b8
+float fnvFloat_011c57c4;  // 0x011c57c4
+float fnvFloat_011c5828;  // 0x011c5828
+float fnvFloat_011c58b4;  // 0x011c58b4
+float fnvFloat_011c5930;  // 0x011c5930
+float fnvFloat_011c5934;  // 0x011c5934
+float fnvFloat_011c59c8;  // 0x011c59c8
+float fnvFloat_011c5b2c;  // 0x011c5b2c
+float fnvFloat_011c5c94;  // 0x011c5c94
+float fnvFloat_011c5ca0;  // 0x011c5ca0
+float fnvFloat_011c5cd8;  // 0x011c5cd8
+float fnvFloat_011c5efc;  // 0x011c5efc
+float fnvFloat_011c5f48;  // 0x011c5f48
+float fnvFloat_011c5f4c;  // 0x011c5f4c
+float fnvFloat_011c5f60;  // 0x011c5f60
+float fnvFloat_011c5f64;  // 0x011c5f64
+float fnvFloat_011c6290;  // 0x011c6290
+float fnvFloat_011c62d4;  // 0x011c62d4
+float fnvFloat_011c639c;  // 0x011c639c
+float fnvFloat_011c63a0;  // 0x011c63a0
+float fnvFloat_011c63c0;  // 0x011c63c0
+float fnvFloat_011c63ec;  // 0x011c63ec
+float fnvFloat_011c6460;  // 0x011c6460
+float fnvFloat_011c648c;  // 0x011c648c
+float fnvFloat_011c6518;  // 0x011c6518
+float fnvFloat_011c6540;  // 0x011c6540
+float fnvFloat_011c6e00;  // 0x011c6e00
+float fnvFloat_011c6e08;  // 0x011c6e08
+float fnvFloat_011c6f30;  // 0x011c6f30
+float fnvFloat_011c6f50;  // 0x011c6f50
+float fnvFloat_011c6f98;  // 0x011c6f98
+float fnvFloat_011c6fa4;  // 0x011c6fa4
+float fnvFloat_011c717c;  // 0x011c717c
+float fnvFloat_011c74d0;  // 0x011c74d0
+float fnvFloat_011c7800;  // 0x011c7800
+float fnvFloat_011c7814;  // 0x011c7814
+float fnvFloat_011c783c;  // 0x011c783c
+float fnvFloat_011c7858;  // 0x011c7858
+float fnvFloat_011c7ad8;  // 0x011c7ad8
+float fnvFloat_011c7bc8;  // 0x011c7bc8
+float fnvFloat_011c7d2c;  // 0x011c7d2c
+float fnvFloat_011c7d30;  // 0x011c7d30
+float fnvFloat_011c7d58;  // 0x011c7d58
+float fnvFloat_011c7d80;  // 0x011c7d80
+float fnvFloat_011c7dcc;  // 0x011c7dcc
+float fnvFloat_011c7dd8;  // 0x011c7dd8
+float fnvFloat_011c7dfc;  // 0x011c7dfc
+float fnvFloat_011c7e1c;  // 0x011c7e1c
+float fnvFloat_011c7e88;  // 0x011c7e88
+float fnvFloat_011c7ea8;  // 0x011c7ea8
+float fnvFloat_011c7ef0;  // 0x011c7ef0
+float fnvFloat_011c7f00;  // 0x011c7f00
+float fnvFloat_011c7f2c;  // 0x011c7f2c
+float fnvFloat_011c7f30;  // 0x011c7f30
+float fnvFloat_011c7f3c;  // 0x011c7f3c
+float fnvFloat_011c7f40;  // 0x011c7f40
+float fnvFloat_011c7f58;  // 0x011c7f58
+float fnvFloat_011c7f64;  // 0x011c7f64
+float fnvFloat_011c7fd8;  // 0x011c7fd8
+float fnvFloat_011c7fdc;  // 0x011c7fdc
+float fnvFloat_011c7fec;  // 0x011c7fec
+float fnvFloat_011c7ff8;  // 0x011c7ff8
+float fnvFloat_011c800c;  // 0x011c800c
+float fnvFloat_011c8010;  // 0x011c8010
+float fnvFloat_011c801c;  // 0x011c801c
+float fnvFloat_011c8020;  // 0x011c8020
+float fnvFloat_011c8030;  // 0x011c8030
+float fnvFloat_011c803c;  // 0x011c803c
+float fnvFloat_011c8060;  // 0x011c8060
+float fnvFloat_011c8064;  // 0x011c8064
+float fnvFloat_011c807c;  // 0x011c807c
+float fnvFloat_011c8088;  // 0x011c8088
+float fnvFloat_011c80ac;  // 0x011c80ac
+float fnvFloat_011c80cc;  // 0x011c80cc
+float fnvFloat_011c8114;  // 0x011c8114
+float fnvFloat_011c8120;  // 0x011c8120
+float fnvFloat_011c8154;  // 0x011c8154
+float fnvFloat_011c8174;  // 0x011c8174
+float fnvFloat_011c81cc;  // 0x011c81cc
+float fnvFloat_011c81ec;  // 0x011c81ec
+float fnvFloat_011c824c;  // 0x011c824c
+float fnvFloat_011c8274;  // 0x011c8274
+float fnvFloat_011c82d8;  // 0x011c82d8
+float fnvFloat_011c8340;  // 0x011c8340
+float fnvFloat_011c83f0;  // 0x011c83f0
+float fnvFloat_011c8410;  // 0x011c8410
+float fnvFloat_011c8458;  // 0x011c8458
+float fnvFloat_011c8464;  // 0x011c8464
+float fnvFloat_011c8484;  // 0x011c8484
+float fnvFloat_011c8490;  // 0x011c8490
+float fnvFloat_011c84a4;  // 0x011c84a4
+float fnvFloat_011c84b0;  // 0x011c84b0
+float fnvFloat_011c84d4;  // 0x011c84d4
+float fnvFloat_011c84f4;  // 0x011c84f4
+float fnvFloat_011c854c;  // 0x011c854c
+float fnvFloat_011c8578;  // 0x011c8578
+float fnvFloat_011c86c0;  // 0x011c86c0
+float fnvFloat_011c89ec;  // 0x011c89ec
+float fnvFloat_011c8dc0;  // 0x011c8dc0
+float fnvFloat_011c8dc4;  // 0x011c8dc4
+float fnvFloat_011c8df8;  // 0x011c8df8
+float fnvFloat_011c8e18;  // 0x011c8e18
+float fnvFloat_011c8e80;  // 0x011c8e80
+float fnvFloat_011c8ea0;  // 0x011c8ea0
+float fnvFloat_011c8ef8;  // 0x011c8ef8
+float fnvFloat_011c8f10;  // 0x011c8f10
+float fnvFloat_011c8f38;  // 0x011c8f38
+float fnvFloat_011c8f58;  // 0x011c8f58
+float fnvFloat_011c8fdc;  // 0x011c8fdc
+float fnvFloat_011c9014;  // 0x011c9014
+float fnvFloat_011c90c4;  // 0x011c90c4
+float fnvFloat_011c90e4;  // 0x011c90e4
+float fnvFloat_011c9148;  // 0x011c9148
+float fnvFloat_011c9168;  // 0x011c9168
+float fnvFloat_011c91dc;  // 0x011c91dc
+float fnvFloat_011c9228;  // 0x011c9228
+float fnvFloat_011c9254;  // 0x011c9254
+float fnvFloat_011c9274;  // 0x011c9274
+float fnvFloat_011c92e8;  // 0x011c92e8
+float fnvFloat_011c9308;  // 0x011c9308
+float fnvFloat_011c936c;  // 0x011c936c
+float fnvFloat_011c93a4;  // 0x011c93a4
+float fnvFloat_011c93f4;  // 0x011c93f4
+float fnvFloat_011c9400;  // 0x011c9400
+float fnvFloat_011c9414;  // 0x011c9414
+float fnvFloat_011c9420;  // 0x011c9420
+float fnvFloat_011c9434;  // 0x011c9434
+float fnvFloat_011c9440;  // 0x011c9440
+float fnvFloat_011c9454;  // 0x011c9454
+float fnvFloat_011c9460;  // 0x011c9460
+float fnvFloat_011c9484;  // 0x011c9484
+float fnvFloat_011c94bc;  // 0x011c94bc
+float fnvFloat_011c9538;  // 0x011c9538
+float fnvFloat_011c9564;  // 0x011c9564
+float fnvFloat_011c95ac;  // 0x011c95ac
+float fnvFloat_011c95b8;  // 0x011c95b8
+float fnvFloat_011c95d0;  // 0x011c95d0
+float fnvFloat_011c95dc;  // 0x011c95dc
+float fnvFloat_011c95fc;  // 0x011c95fc
+float fnvFloat_011c9608;  // 0x011c9608
+float fnvFloat_011c9630;  // 0x011c9630
+float fnvFloat_011c9650;  // 0x011c9650
+float fnvFloat_011c96a4;  // 0x011c96a4
+float fnvFloat_011c96b0;  // 0x011c96b0
+float fnvFloat_011c96cc;  // 0x011c96cc
+float fnvFloat_011c96d0;  // 0x011c96d0
+float fnvFloat_011c96e8;  // 0x011c96e8
+float fnvFloat_011c96ec;  // 0x011c96ec
+float fnvFloat_011c9724;  // 0x011c9724
+float fnvFloat_011c9744;  // 0x011c9744
+float fnvFloat_011c9f48;  // 0x011c9f48
+float fnvFloat_011c9fa8;  // 0x011c9fa8
+float fnvFloat_011ca03c;  // 0x011ca03c
+float fnvFloat_011ca048;  // 0x011ca048
+float fnvFloat_011ca05c;  // 0x011ca05c
+float fnvFloat_011ca068;  // 0x011ca068
+float fnvFloat_011ca0c0;  // 0x011ca0c0
+float fnvFloat_011ca104;  // 0x011ca104
+float fnvFloat_011ca2d0;  // 0x011ca2d0
+float fnvFloat_011ca338;  // 0x011ca338
+float fnvFloat_011ca468;  // 0x011ca468
+float fnvFloat_011ca4b8;  // 0x011ca4b8
+float fnvFloat_011ca554;  // 0x011ca554
+float fnvFloat_011ca580;  // 0x011ca580
+float fnvFloat_011ca5c8;  // 0x011ca5c8
+float fnvFloat_011ca5cc;  // 0x011ca5cc
+float fnvFloat_011ca5e4;  // 0x011ca5e4
+float fnvFloat_011ca5e8;  // 0x011ca5e8
+float fnvFloat_011ca600;  // 0x011ca600
+float fnvFloat_011ca624;  // 0x011ca624
+float fnvFloat_011ca67c;  // 0x011ca67c
+float fnvFloat_011ca69c;  // 0x011ca69c
+float fnvFloat_011ca6e0;  // 0x011ca6e0
+float fnvFloat_011ca6e4;  // 0x011ca6e4
+float fnvFloat_011ca6f0;  // 0x011ca6f0
+float fnvFloat_011ca6f4;  // 0x011ca6f4
+float fnvFloat_011ca70c;  // 0x011ca70c
+float fnvFloat_011ca718;  // 0x011ca718
+float fnvFloat_011ca758;  // 0x011ca758
+float fnvFloat_011ca7b4;  // 0x011ca7b4
+float fnvFloat_011ca820;  // 0x011ca820
+float fnvFloat_011ca824;  // 0x011ca824
+float fnvFloat_011ca83c;  // 0x011ca83c
+float fnvFloat_011ca840;  // 0x011ca840
+float fnvFloat_011ca870;  // 0x011ca870
+float fnvFloat_011ca874;  // 0x011ca874
+float fnvFloat_011ca888;  // 0x011ca888
+float fnvFloat_011ca88c;  // 0x011ca88c
+float fnvFloat_011ca8a0;  // 0x011ca8a0
+float fnvFloat_011ca8a4;  // 0x011ca8a4
+float fnvFloat_011ca8e0;  // 0x011ca8e0
+float fnvFloat_011ca8ec;  // 0x011ca8ec
+float fnvFloat_011ca910;  // 0x011ca910
+float fnvFloat_011ca930;  // 0x011ca930
+float fnvFloat_011ca988;  // 0x011ca988
+float fnvFloat_011ca9a8;  // 0x011ca9a8
+float fnvFloat_011caa14;  // 0x011caa14
+float fnvFloat_011caa34;  // 0x011caa34
+float fnvFloat_011caacc;  // 0x011caacc
+float fnvFloat_011caad8;  // 0x011caad8
+float fnvFloat_011cab3c;  // 0x011cab3c
+float fnvFloat_011cab5c;  // 0x011cab5c
+float fnvFloat_011cabc0;  // 0x011cabc0
+float fnvFloat_011cabcc;  // 0x011cabcc
+float fnvFloat_011cac00;  // 0x011cac00
+float fnvFloat_011cac20;  // 0x011cac20
+float fnvFloat_011cac88;  // 0x011cac88
+float fnvFloat_011cacc0;  // 0x011cacc0
+float fnvFloat_011cad5c;  // 0x011cad5c
+float fnvFloat_011cad7c;  // 0x011cad7c
+float fnvFloat_011cadd8;  // 0x011cadd8
+float fnvFloat_011cadf8;  // 0x011cadf8
+float fnvFloat_011cae68;  // 0x011cae68
+float fnvFloat_011cae88;  // 0x011cae88
+float fnvFloat_011caee8;  // 0x011caee8
+float fnvFloat_011caef4;  // 0x011caef4
+float fnvFloat_011caf58;  // 0x011caf58
+float fnvFloat_011caf90;  // 0x011caf90
+float fnvFloat_011cafd4;  // 0x011cafd4
+float fnvFloat_011cafe0;  // 0x011cafe0
+float fnvFloat_011caff8;  // 0x011caff8
+float fnvFloat_011cb004;  // 0x011cb004
+float fnvFloat_011cb024;  // 0x011cb024
+float fnvFloat_011cb044;  // 0x011cb044
+float fnvFloat_011cb09c;  // 0x011cb09c
+float fnvFloat_011cb0bc;  // 0x011cb0bc
+float fnvFloat_011cb10c;  // 0x011cb10c
+float fnvFloat_011cb110;  // 0x011cb110
+float fnvFloat_011cb130;  // 0x011cb130
+float fnvFloat_011cb150;  // 0x011cb150
+float fnvFloat_011cb1a8;  // 0x011cb1a8
+float fnvFloat_011cb1c8;  // 0x011cb1c8
+float fnvFloat_011cb220;  // 0x011cb220
+float fnvFloat_011cb240;  // 0x011cb240
+float fnvFloat_011cb284;  // 0x011cb284
+float fnvFloat_011cb290;  // 0x011cb290
+float fnvFloat_011cb2ac;  // 0x011cb2ac
+float fnvFloat_011cb2b0;  // 0x011cb2b0
+float fnvFloat_011cb2d0;  // 0x011cb2d0
+float fnvFloat_011cb2f0;  // 0x011cb2f0
+float fnvFloat_011cb348;  // 0x011cb348
+float fnvFloat_011cb368;  // 0x011cb368
+float fnvFloat_011cb3c8;  // 0x011cb3c8
+float fnvFloat_011cb4e0;  // 0x011cb4e0
+float fnvFloat_011cb534;  // 0x011cb534
+float fnvFloat_011cb540;  // 0x011cb540
+float fnvFloat_011cb568;  // 0x011cb568
+float fnvFloat_011cb5a0;  // 0x011cb5a0
+float fnvFloat_011cb608;  // 0x011cb608
+float fnvFloat_011cb60c;  // 0x011cb60c
+float fnvFloat_011cb624;  // 0x011cb624
+float fnvFloat_011cb628;  // 0x011cb628
+float fnvFloat_011cb648;  // 0x011cb648
+float fnvFloat_011cb660;  // 0x011cb660
+float fnvFloat_011cb6c0;  // 0x011cb6c0
+float fnvFloat_011cb6e0;  // 0x011cb6e0
+float fnvFloat_011cb740;  // 0x011cb740
+float fnvFloat_011cb774;  // 0x011cb774
+float fnvFloat_011cb7fc;  // 0x011cb7fc
+float fnvFloat_011cb828;  // 0x011cb828
+float fnvFloat_011cb884;  // 0x011cb884
+float fnvFloat_011cb8ac;  // 0x011cb8ac
+float fnvFloat_011cb908;  // 0x011cb908
+float fnvFloat_011cb928;  // 0x011cb928
+float fnvFloat_011cb984;  // 0x011cb984
+float fnvFloat_011cb9bc;  // 0x011cb9bc
+float fnvFloat_011cbabc;  // 0x011cbabc
+float fnvFloat_011cbc14;  // 0x011cbc14
+float fnvFloat_011cbdc8;  // 0x011cbdc8
+float fnvFloat_011cbe00;  // 0x011cbe00
+float fnvFloat_011cbe78;  // 0x011cbe78
+float fnvFloat_011cbe84;  // 0x011cbe84
+float fnvFloat_011cbec8;  // 0x011cbec8
+float fnvFloat_011cbee8;  // 0x011cbee8
+float fnvFloat_011cc00c;  // 0x011cc00c
+float fnvFloat_011cc038;  // 0x011cc038
+float fnvFloat_011cc0c0;  // 0x011cc0c0
+float fnvFloat_011cc0e0;  // 0x011cc0e0
+float fnvFloat_011cc128;  // 0x011cc128
+float fnvFloat_011cc134;  // 0x011cc134
+float fnvFloat_011cc158;  // 0x011cc158
+float fnvFloat_011cc178;  // 0x011cc178
+float fnvFloat_011cc1d0;  // 0x011cc1d0
+float fnvFloat_011cc1e8;  // 0x011cc1e8
+float fnvFloat_011cc208;  // 0x011cc208
+float fnvFloat_011cc214;  // 0x011cc214
+float fnvFloat_011cc23c;  // 0x011cc23c
+float fnvFloat_011cc25c;  // 0x011cc25c
+float fnvFloat_011cc2b0;  // 0x011cc2b0
+float fnvFloat_011cc2bc;  // 0x011cc2bc
+float fnvFloat_011cc2d0;  // 0x011cc2d0
+float fnvFloat_011cc2dc;  // 0x011cc2dc
+float fnvFloat_011cc304;  // 0x011cc304
+float fnvFloat_011cc31c;  // 0x011cc31c
+float fnvFloat_011cc34c;  // 0x011cc34c
+float fnvFloat_011cc36c;  // 0x011cc36c
+float fnvFloat_011cc3c0;  // 0x011cc3c0
+float fnvFloat_011cc3cc;  // 0x011cc3cc
+float fnvFloat_011cc3f0;  // 0x011cc3f0
+float fnvFloat_011cc418;  // 0x011cc418
+float fnvFloat_011cc470;  // 0x011cc470
+float fnvFloat_011cc490;  // 0x011cc490
+float fnvFloat_011cc4e8;  // 0x011cc4e8
+float fnvFloat_011cc508;  // 0x011cc508
+float fnvFloat_011cc564;  // 0x011cc564
+float fnvFloat_011cc594;  // 0x011cc594
+float fnvFloat_011cc604;  // 0x011cc604
+float fnvFloat_011cc63c;  // 0x011cc63c
+float fnvFloat_011cc6f0;  // 0x011cc6f0
+float fnvFloat_011cc7d4;  // 0x011cc7d4
+float fnvFloat_011cc998;  // 0x011cc998
+float fnvFloat_011cc9b8;  // 0x011cc9b8
+float fnvFloat_011cca10;  // 0x011cca10
+float fnvFloat_011cca30;  // 0x011cca30
+float fnvFloat_011cca98;  // 0x011cca98
+float fnvFloat_011ccab8;  // 0x011ccab8
+float fnvFloat_011ccb10;  // 0x011ccb10
+float fnvFloat_011ccb30;  // 0x011ccb30
+float fnvFloat_011ccbb4;  // 0x011ccbb4
+float fnvFloat_011ccc4c;  // 0x011ccc4c
+float fnvFloat_011ccd20;  // 0x011ccd20
+float fnvFloat_011ccd40;  // 0x011ccd40
+float fnvFloat_011ccd88;  // 0x011ccd88
+float fnvFloat_011ccd8c;  // 0x011ccd8c
+float fnvFloat_011ccdac;  // 0x011ccdac
+float fnvFloat_011ccdd8;  // 0x011ccdd8
+float fnvFloat_011cce70;  // 0x011cce70
+float fnvFloat_011ccecc;  // 0x011ccecc
+float fnvFloat_011cd138;  // 0x011cd138
+float fnvFloat_011cd7d4;  // 0x011cd7d4
+float fnvFloat_011ce420;  // 0x011ce420
+float fnvFloat_011cefc8;  // 0x011cefc8
+float fnvFloat_011d01d4;  // 0x011d01d4
+float fnvFloat_011d0b20;  // 0x011d0b20
+float fnvFloat_011d1664;  // 0x011d1664
+float fnvFloat_011d19a4;  // 0x011d19a4
+float fnvFloat_011d57ac;  // 0x011d57ac
+float fnvFloat_011d5880;  // 0x011d5880
+float fnvFloat_011d59a4;  // 0x011d59a4
+float fnvFloat_011d59bc;  // 0x011d59bc
+float fnvFloat_011d59d0;  // 0x011d59d0
+float fnvFloat_011d59d4;  // 0x011d59d4
+float fnvFloat_011d5a20;  // 0x011d5a20
+float fnvFloat_011d5ae8;  // 0x011d5ae8
+float fnvFloat_011d5b60;  // 0x011d5b60
+float fnvFloat_011d5b6c;  // 0x011d5b6c
+float fnvFloat_011d5b7c;  // 0x011d5b7c
+float fnvFloat_011d5b80;  // 0x011d5b80
+float fnvFloat_011d5b9c;  // 0x011d5b9c
+float fnvFloat_011d5bb0;  // 0x011d5bb0
+float fnvFloat_011d5bd8;  // 0x011d5bd8
+float fnvFloat_011d5c00;  // 0x011d5c00
+float fnvFloat_011d5c90;  // 0x011d5c90
+float fnvFloat_011d5cf8;  // 0x011d5cf8
+float fnvFloat_011d5e10;  // 0x011d5e10
+float fnvFloat_011d5e24;  // 0x011d5e24
+float fnvFloat_011d5e50;  // 0x011d5e50
+float fnvFloat_011d5e7c;  // 0x011d5e7c
+float fnvFloat_011d5f18;  // 0x011d5f18
+float fnvFloat_011d5fc8;  // 0x011d5fc8
+float fnvFloat_011d60e4;  // 0x011d60e4
+float fnvFloat_011d6104;  // 0x011d6104
+float fnvFloat_011d616c;  // 0x011d616c
+float fnvFloat_011d618c;  // 0x011d618c
+float fnvFloat_011d6348;  // 0x011d6348
+float fnvFloat_011d6420;  // 0x011d6420
+float fnvFloat_011d65bc;  // 0x011d65bc
+float fnvFloat_011d65e8;  // 0x011d65e8
+float fnvFloat_011d666c;  // 0x011d666c
+float fnvFloat_011d6678;  // 0x011d6678
+float fnvFloat_011d6694;  // 0x011d6694
+float fnvFloat_011d66a0;  // 0x011d66a0
+float fnvFloat_011d66d0;  // 0x011d66d0
+float fnvFloat_011d66f0;  // 0x011d66f0
+float fnvFloat_011d6748;  // 0x011d6748
+float fnvFloat_011d6768;  // 0x011d6768
+float fnvFloat_011d67b8;  // 0x011d67b8
+float fnvFloat_011d67c4;  // 0x011d67c4
+float fnvFloat_011d6854;  // 0x011d6854
+float fnvFloat_011d6874;  // 0x011d6874
+float fnvFloat_011d68cc;  // 0x011d68cc
+float fnvFloat_011d68ec;  // 0x011d68ec
+float fnvFloat_011d6934;  // 0x011d6934
+float fnvFloat_011d6940;  // 0x011d6940
+float fnvFloat_011d6a28;  // 0x011d6a28
+float fnvFloat_011d6a3c;  // 0x011d6a3c
+float fnvFloat_011d6a68;  // 0x011d6a68
+float fnvFloat_011d6aa0;  // 0x011d6aa0
+float fnvFloat_011d6afc;  // 0x011d6afc
+float fnvFloat_011d6b24;  // 0x011d6b24
+float fnvFloat_011d6b78;  // 0x011d6b78
+float fnvFloat_011d6ba0;  // 0x011d6ba0
+float fnvFloat_011d6c04;  // 0x011d6c04
+float fnvFloat_011d6c24;  // 0x011d6c24
+float fnvFloat_011d6c70;  // 0x011d6c70
+float fnvFloat_011d6c7c;  // 0x011d6c7c
+float fnvFloat_011d6c9c;  // 0x011d6c9c
+float fnvFloat_011d6cb4;  // 0x011d6cb4
+float fnvFloat_011d6cd4;  // 0x011d6cd4
+float fnvFloat_011d6ce0;  // 0x011d6ce0
+float fnvFloat_011d6cfc;  // 0x011d6cfc
+float fnvFloat_011d6d08;  // 0x011d6d08
+float fnvFloat_011d6d24;  // 0x011d6d24
+float fnvFloat_011d6d30;  // 0x011d6d30
+float fnvFloat_011d6d4c;  // 0x011d6d4c
+float fnvFloat_011d6d58;  // 0x011d6d58
+float fnvFloat_011d6d68;  // 0x011d6d68
+float fnvFloat_011d6d6c;  // 0x011d6d6c
+float fnvFloat_011d6d78;  // 0x011d6d78
+float fnvFloat_011d6d84;  // 0x011d6d84
+float fnvFloat_011d6da4;  // 0x011d6da4
+float fnvFloat_011d6db0;  // 0x011d6db0
+float fnvFloat_011d6dd4;  // 0x011d6dd4
+float fnvFloat_011d6de4;  // 0x011d6de4
+float fnvFloat_011d6e00;  // 0x011d6e00
+float fnvFloat_011d6e0c;  // 0x011d6e0c
+float fnvFloat_011d6e50;  // 0x011d6e50
+float fnvFloat_011d6e74;  // 0x011d6e74
+float fnvFloat_011d6ecc;  // 0x011d6ecc
+float fnvFloat_011d6ed8;  // 0x011d6ed8
+float fnvFloat_011d6f04;  // 0x011d6f04
+float fnvFloat_011d6f10;  // 0x011d6f10
+float fnvFloat_011d6f2c;  // 0x011d6f2c
+float fnvFloat_011d6f38;  // 0x011d6f38
+float fnvFloat_011d6f54;  // 0x011d6f54
+float fnvFloat_011d6f60;  // 0x011d6f60
+float fnvFloat_011d6f80;  // 0x011d6f80
+float fnvFloat_011d6f8c;  // 0x011d6f8c
+float fnvFloat_011d6fac;  // 0x011d6fac
+float fnvFloat_011d6fb8;  // 0x011d6fb8
+float fnvFloat_011d6fd8;  // 0x011d6fd8
+float fnvFloat_011d6fe4;  // 0x011d6fe4
+float fnvFloat_011d7000;  // 0x011d7000
+float fnvFloat_011d700c;  // 0x011d700c
+float fnvFloat_011d7024;  // 0x011d7024
+float fnvFloat_011d7030;  // 0x011d7030
+float fnvFloat_011d704c;  // 0x011d704c
+float fnvFloat_011d7050;  // 0x011d7050
+float fnvFloat_011d7074;  // 0x011d7074
+float fnvFloat_011d7090;  // 0x011d7090
+float fnvFloat_011d70b0;  // 0x011d70b0
+float fnvFloat_011d70bc;  // 0x011d70bc
+float fnvFloat_011d70dc;  // 0x011d70dc
+float fnvFloat_011d70e8;  // 0x011d70e8
+float fnvFloat_011d7108;  // 0x011d7108
+float fnvFloat_011d7114;  // 0x011d7114
+float fnvFloat_011d7138;  // 0x011d7138
+float fnvFloat_011d713c;  // 0x011d713c
+float fnvFloat_011d7150;  // 0x011d7150
+float fnvFloat_011d715c;  // 0x011d715c
+float fnvFloat_011d7180;  // 0x011d7180
+float fnvFloat_011d71bc;  // 0x011d71bc
+float fnvFloat_011d73a8;  // 0x011d73a8
+float fnvFloat_011d73b4;  // 0x011d73b4
+float fnvFloat_011d73fc;  // 0x011d73fc
+float fnvFloat_011d7414;  // 0x011d7414
+float fnvFloat_011d7474;  // 0x011d7474
+float fnvFloat_011d7494;  // 0x011d7494
+float fnvFloat_011d7500;  // 0x011d7500
+float fnvFloat_011d750c;  // 0x011d750c
+float fnvFloat_011d753c;  // 0x011d753c
+float fnvFloat_011d755c;  // 0x011d755c
+float fnvFloat_011d75b0;  // 0x011d75b0
+float fnvFloat_011d75bc;  // 0x011d75bc
+float fnvFloat_011d75dc;  // 0x011d75dc
+float fnvFloat_011d75e8;  // 0x011d75e8
+float fnvFloat_011d7608;  // 0x011d7608
+float fnvFloat_011d7614;  // 0x011d7614
+float fnvFloat_011d7644;  // 0x011d7644
+float fnvFloat_011d7664;  // 0x011d7664
+float fnvFloat_011d76c0;  // 0x011d76c0
+float fnvFloat_011d76cc;  // 0x011d76cc
+float fnvFloat_011d76e8;  // 0x011d76e8
+float fnvFloat_011d76ec;  // 0x011d76ec
+float fnvFloat_011d7708;  // 0x011d7708
+float fnvFloat_011d7714;  // 0x011d7714
+float fnvFloat_011d773c;  // 0x011d773c
+float fnvFloat_011d7748;  // 0x011d7748
+float fnvFloat_011d775c;  // 0x011d775c
+float fnvFloat_011d776c;  // 0x011d776c
+float fnvFloat_011d778c;  // 0x011d778c
+float fnvFloat_011d7798;  // 0x011d7798
+float fnvFloat_011d77b4;  // 0x011d77b4
+float fnvFloat_011d77b8;  // 0x011d77b8
+float fnvFloat_011d77e4;  // 0x011d77e4
+float fnvFloat_011d8410;  // 0x011d8410
+float fnvFloat_011d8464;  // 0x011d8464
+float fnvFloat_011d847c;  // 0x011d847c
+float fnvFloat_011d849c;  // 0x011d849c
+float fnvFloat_011d84a8;  // 0x011d84a8
+float fnvFloat_011d84c8;  // 0x011d84c8
+float fnvFloat_011d84d4;  // 0x011d84d4
+float fnvFloat_011d84e8;  // 0x011d84e8
+float fnvFloat_011d84f4;  // 0x011d84f4
+float fnvFloat_011d8534;  // 0x011d8534
+float fnvFloat_011d8554;  // 0x011d8554
+float fnvFloat_011d85b4;  // 0x011d85b4
+float fnvFloat_011d85c8;  // 0x011d85c8
+float fnvFloat_011d8604;  // 0x011d8604
+float fnvFloat_011d862c;  // 0x011d862c
+float fnvFloat_011d8678;  // 0x011d8678
+float fnvFloat_011d8694;  // 0x011d8694
+float fnvFloat_011d8704;  // 0x011d8704
+float fnvFloat_011d874c;  // 0x011d874c
+float fnvFloat_011d87c4;  // 0x011d87c4
+float fnvFloat_011d87c8;  // 0x011d87c8
+float fnvFloat_011d87d8;  // 0x011d87d8
+float fnvFloat_011d87e8;  // 0x011d87e8
+float fnvFloat_011d8810;  // 0x011d8810
+float fnvFloat_011d881c;  // 0x011d881c
+float fnvFloat_011d8894;  // 0x011d8894
+float fnvFloat_011d88b4;  // 0x011d88b4
+float fnvFloat_011d8944;  // 0x011d8944
+float fnvFloat_011d89b8;  // 0x011d89b8
+float fnvFloat_011d8af0;  // 0x011d8af0
+float fnvFloat_011d8bac;  // 0x011d8bac
+float fnvFloat_011d8c94;  // 0x011d8c94
+float fnvFloat_011d8ca0;  // 0x011d8ca0
+float fnvFloat_011d8cb4;  // 0x011d8cb4
+float fnvFloat_011d8cc0;  // 0x011d8cc0
+float fnvFloat_011d8d14;  // 0x011d8d14
+float fnvFloat_011d8d2c;  // 0x011d8d2c
+float fnvFloat_011d8d6c;  // 0x011d8d6c
+float fnvFloat_011d8d8c;  // 0x011d8d8c
+float fnvFloat_011d8e80;  // 0x011d8e80
+float fnvFloat_011d8e84;  // 0x011d8e84
+float fnvFloat_011d8ed4;  // 0x011d8ed4
+float fnvFloat_011d8ef4;  // 0x011d8ef4
+float fnvFloat_011d8fd8;  // 0x011d8fd8
+float fnvFloat_011d8ff8;  // 0x011d8ff8
+float fnvFloat_011d9070;  // 0x011d9070
+float fnvFloat_011d9090;  // 0x011d9090
+float fnvFloat_011d910c;  // 0x011d910c
+float fnvFloat_011d912c;  // 0x011d912c
+float fnvFloat_011d919c;  // 0x011d919c
+float fnvFloat_011d91c0;  // 0x011d91c0
+float fnvFloat_011d9240;  // 0x011d9240
+float fnvFloat_011d9260;  // 0x011d9260
+float fnvFloat_011d92d0;  // 0x011d92d0
+float fnvFloat_011d92f0;  // 0x011d92f0
+float fnvFloat_011d9360;  // 0x011d9360
+float fnvFloat_011d9380;  // 0x011d9380
+float fnvFloat_011d9414;  // 0x011d9414
+float fnvFloat_011d9434;  // 0x011d9434
+float fnvFloat_011d9494;  // 0x011d9494
+float fnvFloat_011d94b4;  // 0x011d94b4
+float fnvFloat_011d9534;  // 0x011d9534
+float fnvFloat_011d9554;  // 0x011d9554
+float fnvFloat_011d95e4;  // 0x011d95e4
+float fnvFloat_011d9614;  // 0x011d9614
+float fnvFloat_011d9714;  // 0x011d9714
+float fnvFloat_011d9758;  // 0x011d9758
+float fnvFloat_011d9ed4;  // 0x011d9ed4
+float fnvFloat_011d9ef4;  // 0x011d9ef4
+float fnvFloat_011d9f70;  // 0x011d9f70
+float fnvFloat_011d9f90;  // 0x011d9f90
+float fnvFloat_011da014;  // 0x011da014
+float fnvFloat_011da040;  // 0x011da040
+float fnvFloat_011da0e0;  // 0x011da0e0
+float fnvFloat_011da130;  // 0x011da130
+float fnvFloat_011da228;  // 0x011da228
+float fnvFloat_011da248;  // 0x011da248
+float fnvFloat_011da2e0;  // 0x011da2e0
+float fnvFloat_011da304;  // 0x011da304
+float fnvFloat_011da388;  // 0x011da388
+float fnvFloat_011da3a8;  // 0x011da3a8
+float fnvFloat_011da50c;  // 0x011da50c
+float fnvFloat_011da54c;  // 0x011da54c
+float fnvFloat_011da5b0;  // 0x011da5b0
+float fnvFloat_011da5d0;  // 0x011da5d0
+float fnvFloat_011da620;  // 0x011da620
+float fnvFloat_011da624;  // 0x011da624
+float fnvFloat_011da6a0;  // 0x011da6a0
+float fnvFloat_011da6d8;  // 0x011da6d8
+float fnvFloat_011da778;  // 0x011da778
+float fnvFloat_011da798;  // 0x011da798
+float fnvFloat_011da80c;  // 0x011da80c
+float fnvFloat_011da82c;  // 0x011da82c
+float fnvFloat_011da898;  // 0x011da898
+float fnvFloat_011da8bc;  // 0x011da8bc
+float fnvFloat_011da938;  // 0x011da938
+float fnvFloat_011da958;  // 0x011da958
+float fnvFloat_011da9c4;  // 0x011da9c4
+float fnvFloat_011da9e8;  // 0x011da9e8
+float fnvFloat_011daa50;  // 0x011daa50
+float fnvFloat_011daa70;  // 0x011daa70
+float fnvFloat_011dab10;  // 0x011dab10
+float fnvFloat_011dabbc;  // 0x011dabbc
+float fnvFloat_011dacfc;  // 0x011dacfc
+float fnvFloat_011dad1c;  // 0x011dad1c
+float fnvFloat_011dadcc;  // 0x011dadcc
+float fnvFloat_011dae14;  // 0x011dae14
+float fnvFloat_011daecc;  // 0x011daecc
+float fnvFloat_011daed0;  // 0x011daed0
+float fnvFloat_011daef8;  // 0x011daef8
+float fnvFloat_011daf18;  // 0x011daf18
+float fnvFloat_011daf94;  // 0x011daf94
+float fnvFloat_011dafb4;  // 0x011dafb4
+float fnvFloat_011db024;  // 0x011db024
+float fnvFloat_011db044;  // 0x011db044
+float fnvFloat_011db090;  // 0x011db090
+float fnvFloat_011db0a0;  // 0x011db0a0
+float fnvFloat_011db0f4;  // 0x011db0f4
+float fnvFloat_011db120;  // 0x011db120
+float fnvFloat_011db1fc;  // 0x011db1fc
+float fnvFloat_011db230;  // 0x011db230
+float fnvFloat_011db298;  // 0x011db298
+float fnvFloat_011db2e8;  // 0x011db2e8
+float fnvFloat_011db3cc;  // 0x011db3cc
+float fnvFloat_011db47c;  // 0x011db47c
+float fnvFloat_011db554;  // 0x011db554
+float fnvFloat_011db580;  // 0x011db580
+float fnvFloat_011db604;  // 0x011db604
+float fnvFloat_011db638;  // 0x011db638
+float fnvFloat_011db6a4;  // 0x011db6a4
+float fnvFloat_011db70c;  // 0x011db70c
+float fnvFloat_011db7ec;  // 0x011db7ec
+float fnvFloat_011db7f8;  // 0x011db7f8
+float fnvFloat_011db808;  // 0x011db808
+float fnvFloat_011db80c;  // 0x011db80c
+float fnvFloat_011db82c;  // 0x011db82c
+float fnvFloat_011db84c;  // 0x011db84c
+float fnvFloat_011db8a4;  // 0x011db8a4
+float fnvFloat_011db8c4;  // 0x011db8c4
+float fnvFloat_011db91c;  // 0x011db91c
+float fnvFloat_011db93c;  // 0x011db93c
+float fnvFloat_011db994;  // 0x011db994
+float fnvFloat_011db9b4;  // 0x011db9b4
+float fnvFloat_011dba10;  // 0x011dba10
+float fnvFloat_011dba30;  // 0x011dba30
+float fnvFloat_011dba74;  // 0x011dba74
+float fnvFloat_011dba78;  // 0x011dba78
+float fnvFloat_011dba98;  // 0x011dba98
+float fnvFloat_011dbac4;  // 0x011dbac4
+float fnvFloat_011dbb1c;  // 0x011dbb1c
+float fnvFloat_011dbb3c;  // 0x011dbb3c
+float fnvFloat_011dbb94;  // 0x011dbb94
+float fnvFloat_011dbbb4;  // 0x011dbbb4
+float fnvFloat_011dbc0c;  // 0x011dbc0c
+float fnvFloat_011dbc2c;  // 0x011dbc2c
+float fnvFloat_011dbc84;  // 0x011dbc84
+float fnvFloat_011dbca8;  // 0x011dbca8
+float fnvFloat_011dbcfc;  // 0x011dbcfc
+float fnvFloat_011dbd20;  // 0x011dbd20
+float fnvFloat_011dbd74;  // 0x011dbd74
+float fnvFloat_011dbd94;  // 0x011dbd94
+float fnvFloat_011dbdec;  // 0x011dbdec
+float fnvFloat_011dbe0c;  // 0x011dbe0c
+float fnvFloat_011dbe68;  // 0x011dbe68
+float fnvFloat_011dbe88;  // 0x011dbe88
+float fnvFloat_011dbee0;  // 0x011dbee0
+float fnvFloat_011dbf00;  // 0x011dbf00
+float fnvFloat_011dbf58;  // 0x011dbf58
+float fnvFloat_011dbf78;  // 0x011dbf78
+float fnvFloat_011dbfd0;  // 0x011dbfd0
+float fnvFloat_011dbff0;  // 0x011dbff0
+float fnvFloat_011dc04c;  // 0x011dc04c
+float fnvFloat_011dc06c;  // 0x011dc06c
+float fnvFloat_011dc0c0;  // 0x011dc0c0
+float fnvFloat_011dc0e0;  // 0x011dc0e0
+float fnvFloat_011dc138;  // 0x011dc138
+float fnvFloat_011dc15c;  // 0x011dc15c
+float fnvFloat_011dc1b0;  // 0x011dc1b0
+float fnvFloat_011dc1d0;  // 0x011dc1d0
+float fnvFloat_011dc22c;  // 0x011dc22c
+float fnvFloat_011dc24c;  // 0x011dc24c
+float fnvFloat_011dc2a0;  // 0x011dc2a0
+float fnvFloat_011dc2c0;  // 0x011dc2c0
+float fnvFloat_011dc31c;  // 0x011dc31c
+float fnvFloat_011dc340;  // 0x011dc340
+float fnvFloat_011dc394;  // 0x011dc394
+float fnvFloat_011dc3b4;  // 0x011dc3b4
+float fnvFloat_011dc40c;  // 0x011dc40c
+float fnvFloat_011dc42c;  // 0x011dc42c
+float fnvFloat_011dc484;  // 0x011dc484
+float fnvFloat_011dc4a4;  // 0x011dc4a4
+float fnvFloat_011dc4fc;  // 0x011dc4fc
+float fnvFloat_011dc51c;  // 0x011dc51c
+float fnvFloat_011dc578;  // 0x011dc578
+float fnvFloat_011dc598;  // 0x011dc598
+float fnvFloat_011dc5f0;  // 0x011dc5f0
+float fnvFloat_011dc614;  // 0x011dc614
+float fnvFloat_011dc668;  // 0x011dc668
+float fnvFloat_011dc688;  // 0x011dc688
+float fnvFloat_011dc6d8;  // 0x011dc6d8
+float fnvFloat_011dc6e4;  // 0x011dc6e4
+float fnvFloat_011dc708;  // 0x011dc708
+float fnvFloat_011dc730;  // 0x011dc730
+float fnvFloat_011dc790;  // 0x011dc790
+float fnvFloat_011dc7b0;  // 0x011dc7b0
+float fnvFloat_011dc810;  // 0x011dc810
+float fnvFloat_011dc830;  // 0x011dc830
+float fnvFloat_011dc888;  // 0x011dc888
+float fnvFloat_011dc8a8;  // 0x011dc8a8
+float fnvFloat_011dc900;  // 0x011dc900
+float fnvFloat_011dc920;  // 0x011dc920
+float fnvFloat_011dc978;  // 0x011dc978
+float fnvFloat_011dc99c;  // 0x011dc99c
+float fnvFloat_011dc9f0;  // 0x011dc9f0
+float fnvFloat_011dca10;  // 0x011dca10
+float fnvFloat_011dca54;  // 0x011dca54
+float fnvFloat_011dca58;  // 0x011dca58
+float fnvFloat_011dca78;  // 0x011dca78
+float fnvFloat_011dca98;  // 0x011dca98
+float fnvFloat_011dcaf0;  // 0x011dcaf0
+float fnvFloat_011dcb14;  // 0x011dcb14
+float fnvFloat_011dcb68;  // 0x011dcb68
+float fnvFloat_011dcb8c;  // 0x011dcb8c
+float fnvFloat_011dcbd0;  // 0x011dcbd0
+float fnvFloat_011dcbd4;  // 0x011dcbd4
+float fnvFloat_011dcbf4;  // 0x011dcbf4
+float fnvFloat_011dcc14;  // 0x011dcc14
+float fnvFloat_011dcc70;  // 0x011dcc70
+float fnvFloat_011dcc90;  // 0x011dcc90
+float fnvFloat_011dcce8;  // 0x011dcce8
+float fnvFloat_011dcd0c;  // 0x011dcd0c
+float fnvFloat_011dcd60;  // 0x011dcd60
+float fnvFloat_011dcd84;  // 0x011dcd84
+float fnvFloat_011dcdd8;  // 0x011dcdd8
+float fnvFloat_011dcdf8;  // 0x011dcdf8
+float fnvFloat_011dce54;  // 0x011dce54
+float fnvFloat_011dce74;  // 0x011dce74
+float fnvFloat_011dcec8;  // 0x011dcec8
+float fnvFloat_011dceec;  // 0x011dceec
+float fnvFloat_011dcf40;  // 0x011dcf40
+float fnvFloat_011dcf60;  // 0x011dcf60
+float fnvFloat_011dcff0;  // 0x011dcff0
+float fnvFloat_011dd05c;  // 0x011dd05c
+float fnvFloat_011dd398;  // 0x011dd398
+float fnvFloat_011dd3bc;  // 0x011dd3bc
+float fnvFloat_011dd568;  // 0x011dd568
+float fnvFloat_011dd5c8;  // 0x011dd5c8
+float fnvFloat_011dd8dc;  // 0x011dd8dc
+float fnvFloat_011dd978;  // 0x011dd978
+float fnvFloat_011ddd48;  // 0x011ddd48
+float fnvFloat_011ddd54;  // 0x011ddd54
+float fnvFloat_011ddd78;  // 0x011ddd78
+float fnvFloat_011ddd98;  // 0x011ddd98
+float fnvFloat_011dddfc;  // 0x011dddfc
+float fnvFloat_011dde1c;  // 0x011dde1c
+float fnvFloat_011dde64;  // 0x011dde64
+float fnvFloat_011dde70;  // 0x011dde70
+float fnvFloat_011dde94;  // 0x011dde94
+float fnvFloat_011ddeb4;  // 0x011ddeb4
+float fnvFloat_011ddf0c;  // 0x011ddf0c
+float fnvFloat_011ddf18;  // 0x011ddf18
+float fnvFloat_011ddf50;  // 0x011ddf50
+float fnvFloat_011ddf70;  // 0x011ddf70
+float fnvFloat_011ddfc8;  // 0x011ddfc8
+float fnvFloat_011ddfe8;  // 0x011ddfe8
+float fnvFloat_011de040;  // 0x011de040
+float fnvFloat_011de060;  // 0x011de060
+float fnvFloat_011de0cc;  // 0x011de0cc
+float fnvFloat_011de0ec;  // 0x011de0ec
+float fnvFloat_011de274;  // 0x011de274
+float fnvFloat_011de2dc;  // 0x011de2dc
+float fnvFloat_011de348;  // 0x011de348
+float fnvFloat_011de354;  // 0x011de354
+float fnvFloat_011de3f8;  // 0x011de3f8
+float fnvFloat_011de418;  // 0x011de418
+float fnvFloat_011de47c;  // 0x011de47c
+float fnvFloat_011de4b4;  // 0x011de4b4
+float fnvFloat_011de51c;  // 0x011de51c
+float fnvFloat_011de53c;  // 0x011de53c
+float fnvFloat_011de580;  // 0x011de580
+float fnvFloat_011de584;  // 0x011de584
+float fnvFloat_011de5a4;  // 0x011de5a4
+float fnvFloat_011de5c4;  // 0x011de5c4
+float fnvFloat_011de61c;  // 0x011de61c
+float fnvFloat_011de63c;  // 0x011de63c
+float fnvFloat_011de680;  // 0x011de680
+float fnvFloat_011de684;  // 0x011de684
+float fnvFloat_011de6ac;  // 0x011de6ac
+float fnvFloat_011de6cc;  // 0x011de6cc
+float fnvFloat_011de728;  // 0x011de728
+float fnvFloat_011de738;  // 0x011de738
+float fnvFloat_011de764;  // 0x011de764
+float fnvFloat_011de784;  // 0x011de784
+float fnvFloat_011de86c;  // 0x011de86c
+float fnvFloat_011de8cc;  // 0x011de8cc
+float fnvFloat_011deabc;  // 0x011deabc
+float fnvFloat_011decb8;  // 0x011decb8
+float fnvFloat_011defd0;  // 0x011defd0
+float fnvFloat_011df028;  // 0x011df028
+float fnvFloat_011df080;  // 0x011df080
+float fnvFloat_011df0a0;  // 0x011df0a0
+float fnvFloat_011df10c;  // 0x011df10c
+float fnvFloat_011df138;  // 0x011df138
+float fnvFloat_011df180;  // 0x011df180
+float fnvFloat_011df18c;  // 0x011df18c
+float fnvFloat_011df1dc;  // 0x011df1dc
+float fnvFloat_011df1fc;  // 0x011df1fc
+float fnvFloat_011df6ac;  // 0x011df6ac
+float fnvFloat_011df76c;  // 0x011df76c
+float fnvFloat_011df89c;  // 0x011df89c
+float fnvFloat_011df8bc;  // 0x011df8bc
+float fnvFloat_011df914;  // 0x011df914
+float fnvFloat_011df934;  // 0x011df934
+float fnvFloat_011df998;  // 0x011df998
+float fnvFloat_011df9b8;  // 0x011df9b8
+float fnvFloat_011dfa30;  // 0x011dfa30
+float fnvFloat_011dfae8;  // 0x011dfae8
+float fnvFloat_011dfb7c;  // 0x011dfb7c
+float fnvFloat_011dfc20;  // 0x011dfc20
+float fnvFloat_011dfcb4;  // 0x011dfcb4
+float fnvFloat_011dfcd4;  // 0x011dfcd4
+float fnvFloat_011dfd2c;  // 0x011dfd2c
+float fnvFloat_011dfd4c;  // 0x011dfd4c
+float fnvFloat_011dfda4;  // 0x011dfda4
+float fnvFloat_011dfdc4;  // 0x011dfdc4
+float fnvFloat_011dfe0c;  // 0x011dfe0c
+float fnvFloat_011dfe38;  // 0x011dfe38
+float fnvFloat_011dfe64;  // 0x011dfe64
+float fnvFloat_011dfe84;  // 0x011dfe84
+float fnvFloat_011dfee0;  // 0x011dfee0
+float fnvFloat_011dfee4;  // 0x011dfee4
+float fnvFloat_011dff04;  // 0x011dff04
+float fnvFloat_011dff24;  // 0x011dff24
+float fnvFloat_011dff84;  // 0x011dff84
+float fnvFloat_011dffa4;  // 0x011dffa4
+float fnvFloat_011e0000;  // 0x011e0000
+float fnvFloat_011e0020;  // 0x011e0020
+float fnvFloat_011e0078;  // 0x011e0078
+float fnvFloat_011e00a0;  // 0x011e00a0
+float fnvFloat_011e0148;  // 0x011e0148
+float fnvFloat_011e0154;  // 0x011e0154
+float fnvFloat_011e0174;  // 0x011e0174
+float fnvFloat_011e0194;  // 0x011e0194
+float fnvFloat_011e0210;  // 0x011e0210
+float fnvFloat_011e0258;  // 0x011e0258
+float fnvFloat_011e02ec;  // 0x011e02ec
+float fnvFloat_011e030c;  // 0x011e030c
+float fnvFloat_011e0378;  // 0x011e0378
+float fnvFloat_011e03c0;  // 0x011e03c0
+float fnvFloat_011e0430;  // 0x011e0430
+float fnvFloat_011e046c;  // 0x011e046c
+float fnvFloat_011e04e4;  // 0x011e04e4
+float fnvFloat_011e0504;  // 0x011e0504
+float fnvFloat_011e0568;  // 0x011e0568
+float fnvFloat_011e0594;  // 0x011e0594
+float fnvFloat_011e084c;  // 0x011e084c
+float fnvFloat_011e0a1c;  // 0x011e0a1c
+float fnvFloat_011e0da4;  // 0x011e0da4
+float fnvFloat_011e0dc4;  // 0x011e0dc4
+float fnvFloat_011e0e5c;  // 0x011e0e5c
+float fnvFloat_011f128c;  // 0x011f128c
+float fnvFloat_011f12f4;  // 0x011f12f4
+float fnvFloat_011f1314;  // 0x011f1314
+float fnvFloat_011f136c;  // 0x011f136c
+float fnvFloat_011f1390;  // 0x011f1390
+float fnvFloat_011f14a4;  // 0x011f14a4
+float fnvFloat_011f14c4;  // 0x011f14c4
+float fnvFloat_011f151c;  // 0x011f151c
+float fnvFloat_011f153c;  // 0x011f153c
+float fnvFloat_011f15c0;  // 0x011f15c0
+float fnvFloat_011f15fc;  // 0x011f15fc
+float fnvFloat_011f165c;  // 0x011f165c
+float fnvFloat_011f16a0;  // 0x011f16a0
+float fnvFloat_011f1724;  // 0x011f1724
+float fnvFloat_011f1744;  // 0x011f1744
+float fnvFloat_011f17e4;  // 0x011f17e4
+float fnvFloat_011f17e8;  // 0x011f17e8
+float fnvFloat_011f1808;  // 0x011f1808
+float fnvFloat_011f184c;  // 0x011f184c
+float fnvFloat_011f18e8;  // 0x011f18e8
+float fnvFloat_011f1908;  // 0x011f1908
+float fnvFloat_011f1970;  // 0x011f1970
+float fnvFloat_011f199c;  // 0x011f199c
+float fnvFloat_011f19ec;  // 0x011f19ec
+float fnvFloat_011f19f0;  // 0x011f19f0
+float fnvFloat_011f19fc;  // 0x011f19fc
+float fnvFloat_011f1a00;  // 0x011f1a00
+float fnvFloat_011f1a0c;  // 0x011f1a0c
+float fnvFloat_011f1a10;  // 0x011f1a10
+float fnvFloat_011f1a48;  // 0x011f1a48
+float fnvFloat_011f1a84;  // 0x011f1a84
+float fnvFloat_011f1b00;  // 0x011f1b00
+float fnvFloat_011f1b20;  // 0x011f1b20
+float fnvFloat_011f1b84;  // 0x011f1b84
+float fnvFloat_011f1bb0;  // 0x011f1bb0
+float fnvFloat_011f1c18;  // 0x011f1c18
+float fnvFloat_011f1c5c;  // 0x011f1c5c
+float fnvFloat_011f1ccc;  // 0x011f1ccc
+float fnvFloat_011f1cec;  // 0x011f1cec
+float fnvFloat_011f1d50;  // 0x011f1d50
+float fnvFloat_011f1d74;  // 0x011f1d74
+float fnvFloat_011f1dd8;  // 0x011f1dd8
+float fnvFloat_011f1df8;  // 0x011f1df8
+float fnvFloat_011f1e50;  // 0x011f1e50
+float fnvFloat_011f1e70;  // 0x011f1e70
+float fnvFloat_011f1ec8;  // 0x011f1ec8
+float fnvFloat_011f1ee8;  // 0x011f1ee8
+float fnvFloat_011f1f40;  // 0x011f1f40
+float fnvFloat_011f1f60;  // 0x011f1f60
+float fnvFloat_011f1fb8;  // 0x011f1fb8
+float fnvFloat_011f1fd8;  // 0x011f1fd8
+float fnvFloat_011f2040;  // 0x011f2040
+float fnvFloat_011f2060;  // 0x011f2060
+float fnvFloat_011f20c8;  // 0x011f20c8
+float fnvFloat_011f20e8;  // 0x011f20e8
+float fnvFloat_011f2154;  // 0x011f2154
+float fnvFloat_011f2174;  // 0x011f2174
+float fnvFloat_011f2238;  // 0x011f2238
+float fnvFloat_011f22b8;  // 0x011f22b8
+float fnvFloat_011f233c;  // 0x011f233c
+float fnvFloat_011f235c;  // 0x011f235c
+float fnvFloat_011f23b4;  // 0x011f23b4
+float fnvFloat_011f23d4;  // 0x011f23d4
+float fnvFloat_011f242c;  // 0x011f242c
+float fnvFloat_011f244c;  // 0x011f244c
+float fnvFloat_011f24a4;  // 0x011f24a4
+float fnvFloat_011f24c4;  // 0x011f24c4
+float fnvFloat_011f2528;  // 0x011f2528
+float fnvFloat_011f2548;  // 0x011f2548
+float fnvFloat_011f25ac;  // 0x011f25ac
+float fnvFloat_011f25cc;  // 0x011f25cc
+float fnvFloat_011f2630;  // 0x011f2630
+float fnvFloat_011f2650;  // 0x011f2650
+float fnvFloat_011f26b4;  // 0x011f26b4
+float fnvFloat_011f26d4;  // 0x011f26d4
+float fnvFloat_011f2738;  // 0x011f2738
+float fnvFloat_011f2758;  // 0x011f2758
+float fnvFloat_011f27bc;  // 0x011f27bc
+float fnvFloat_011f27dc;  // 0x011f27dc
+float fnvFloat_011f2840;  // 0x011f2840
+float fnvFloat_011f2860;  // 0x011f2860
+float fnvFloat_011f28c4;  // 0x011f28c4
+float fnvFloat_011f28e4;  // 0x011f28e4
+float fnvFloat_011f293c;  // 0x011f293c
+float fnvFloat_011f295c;  // 0x011f295c
+float fnvFloat_011f29b4;  // 0x011f29b4
+float fnvFloat_011f29d4;  // 0x011f29d4
+float fnvFloat_011f2a38;  // 0x011f2a38
+float fnvFloat_011f2a58;  // 0x011f2a58
+float fnvFloat_011f2ad4;  // 0x011f2ad4
+float fnvFloat_011f2b48;  // 0x011f2b48
+float fnvFloat_011f2c40;  // 0x011f2c40
+float fnvFloat_011f2c60;  // 0x011f2c60
+float fnvFloat_011f2cb8;  // 0x011f2cb8
+float fnvFloat_011f2cd8;  // 0x011f2cd8
+float fnvFloat_011f2d3c;  // 0x011f2d3c
+float fnvFloat_011f2d5c;  // 0x011f2d5c
+float fnvFloat_011f2db4;  // 0x011f2db4
+float fnvFloat_011f2dd4;  // 0x011f2dd4
+float fnvFloat_011f2e38;  // 0x011f2e38
+float fnvFloat_011f2e58;  // 0x011f2e58
+float fnvFloat_011f2eb0;  // 0x011f2eb0
+float fnvFloat_011f2ed0;  // 0x011f2ed0
+float fnvFloat_011f2f34;  // 0x011f2f34
+float fnvFloat_011f2f54;  // 0x011f2f54
+float fnvFloat_011f2fb8;  // 0x011f2fb8
+float fnvFloat_011f2fd8;  // 0x011f2fd8
+float fnvFloat_011f3030;  // 0x011f3030
+float fnvFloat_011f3050;  // 0x011f3050
+float fnvFloat_011f30a8;  // 0x011f30a8
+float fnvFloat_011f30c8;  // 0x011f30c8
+float fnvFloat_011f312c;  // 0x011f312c
+float fnvFloat_011f314c;  // 0x011f314c
+float fnvFloat_011f31b0;  // 0x011f31b0
+float fnvFloat_011f31dc;  // 0x011f31dc
+float fnvFloat_011f3234;  // 0x011f3234
+float fnvFloat_011f3254;  // 0x011f3254

@@ -18,11 +18,11 @@ int __cdecl hkpCylinderShape_ReturnConstant_0x12()
 
 // @fnv 0x00d571a0
 hkReal hkpCylinderShape::getCylinderRadius() const {
-    return m_fCylinderRadius;
+    return m_cylRadius;
 }
 
 extern char DAT_01268940[];
-void __cdecl hkReferencedObject_calcContentStatistics(void* item, const char* type);
+void __cdecl hkReferencedObject_calcContentStatistics(void* collector, const char* cls);
 // @fnv 0x00d571c0
 // src: XBOX_PDB 0x00d571c0
 void __cdecl hkpCylinderShape_calcContentStatistics(void* item, const char*)
@@ -71,6 +71,8 @@ struct S00d57b20_Obj {
 
 // @fnv 0x00d57b20
 // src: HAVOK_LIB 0x00d57b20
+// pdb: hkpCylinderShape::hkpCylinderShape | hkpCylinderShape.obj | retail, object-file run extension, low
+// pdb params: flag
 S00d57b20_Obj* __thiscall S00d57b20_Obj::hkpCylinderShape_hkpCylinderShape_00d57b20(int condition)
 {
     unk00 = &DAT_010305a8;
@@ -97,6 +99,19 @@ typedef union __declspec(intrin_type) __declspec(align(16)) {
     float m128_f32[4];
     unsigned __int64 m128_u64[2];
 } __m128, LocalM128;
+#ifdef __clang__   // clang: an extern "C" function is one function in every namespace; this unit's own SSE view stays its own
+extern "C++" LocalM128 _mm_setzero_ps(void);
+extern "C++" LocalM128 _mm_set_ss(float);
+extern "C++" LocalM128 _mm_mul_ps(LocalM128, LocalM128);
+extern "C++" LocalM128 _mm_sub_ps(LocalM128, LocalM128);
+extern "C++" LocalM128 _mm_mul_ss(LocalM128, LocalM128);
+extern "C++" LocalM128 _mm_add_ss(LocalM128, LocalM128);
+extern "C++" LocalM128 _mm_sub_ss(LocalM128, LocalM128);
+extern "C++" LocalM128 _mm_rsqrt_ss(LocalM128);
+extern "C++" LocalM128 _mm_cmpeq_ss(LocalM128, LocalM128);
+extern "C++" LocalM128 _mm_andnot_ps(LocalM128, LocalM128);
+extern "C++" LocalM128 _mm_shuffle_ps(LocalM128, LocalM128, unsigned int);
+#else
 extern "C" LocalM128 _mm_setzero_ps(void);
 extern "C" LocalM128 _mm_set_ss(float);
 extern "C" LocalM128 _mm_mul_ps(LocalM128, LocalM128);
@@ -108,6 +123,7 @@ extern "C" LocalM128 _mm_rsqrt_ss(LocalM128);
 extern "C" LocalM128 _mm_cmpeq_ss(LocalM128, LocalM128);
 extern "C" LocalM128 _mm_andnot_ps(LocalM128, LocalM128);
 extern "C" LocalM128 _mm_shuffle_ps(LocalM128, LocalM128, unsigned int);
+#endif
 
 struct Vec_d57220v {
     LocalM128 q;
@@ -177,6 +193,9 @@ struct Cyl_d57220 {
 
 // Computes the direction between m_kVertexA and m_kVertexB, then derives two perpendicular vectors stored in m_kPerpendicular1 and m_kPerpendicular2.
 // @fnv 0x00d57220
+// pdb: assertRoundUpThreshold | hkpCylinderShape.obj | debug, object-file run extension, low
+// pdb params: intRoundUpThreshold
+// pdb locals: assertBuf, ostr
 void Cyl_d57220::InitPerpendiculars()
 {
     Vec_d57220v dir;
@@ -253,6 +272,8 @@ namespace c571 { const float DAT_01056528 = 1.1f; }
 using namespace c571;
 // @fnv 0x00d571d0
 // src: HAVOK_LIB 0x00d571d0
+// pdb: minValueRoundedUpTo1 | hkpCylinderShape.obj | debug, upstream name already matches, high
+// pdb locals: assertBuf, ostr
 float __cdecl minValueRoundedUpTo1()
 {
     for (float fValue = 0.0f; fValue < DAT_01056528; fValue += 0.009999999776482582)

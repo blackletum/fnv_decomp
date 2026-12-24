@@ -115,6 +115,7 @@ class TESFileChunkData16 : public TESFile
 #include "../../include/TESSound.h"
 #include "../../include/TESObjectSTAT.h"
 #include "../../include/TESObjectIMOD.h"
+// pdb: class ModelLoader, size 0x30 (here 0x1), 12 members
 class ModelLoader
 {
   public:
@@ -135,8 +136,8 @@ namespace ActorValue
 }
 bool ActorValue_IsResistance(ActorValue__Index);
 int Warning(const char*, ...);
-extern "C" void* __cdecl memset(void*, int, unsigned int);
-extern "C" void* __cdecl _alloca(unsigned int);
+extern "C" void* __cdecl memset(void*, int, size_t);
+extern "C" void* __cdecl _alloca(size_t);
 
 
 class INISettingCollection;
