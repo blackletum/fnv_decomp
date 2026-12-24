@@ -10,6 +10,7 @@ class CPOutArray;
 class CPOutItem;
 class Owner;
 
+// pdb: class CombatPlanner, size 0x21d8, bases: AStarSearch<CombatPlanNode *, 4 members
 class CombatPlanner : public AStarSearch<CombatPlanNode *, CombatPlanLink *>
 {
 public:
@@ -64,7 +65,7 @@ public:
 
     CombatPlanner();
     virtual ~CombatPlanner();
-    virtual bool ExpandNode(CPNode* pkNode, CPOutArray* pkOut);
+    virtual bool ExpandNode(CPNode* apNode, CPOutArray* apRetNodes);
     virtual bool IsGoalNode_00995800(const AStarNode<CombatPlanNode *, CombatPlanLink *>* p);
 
     Owner* BuildPlan(void*, int);
@@ -86,7 +87,11 @@ public:
     PlanStorage field_20c8;
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 90
 typedef char CombatPlannerSizeCheck[sizeof(CombatPlanner) == 8664 ? 1 : -1];
+#endif
+#line 91
 typedef char CombatPlannerOwnerOffsetCheck[offsetof(CombatPlanner, field_2058) == 0x2058 ? 1 : -1];
 typedef char CombatPlannerWorldStateOffsetCheck[offsetof(CombatPlanner, field_205c) == 0x205c ? 1 : -1];
 typedef char CombatPlannerAllocatorOffsetCheck[offsetof(CombatPlanner, field_20b8) == 0x20b8 ? 1 : -1];

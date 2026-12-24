@@ -34,8 +34,8 @@ public:
     virtual void SaveGameLegacy(unsigned int changedFlags);
     virtual void LoadGameLegacy(unsigned int changedFlags, unsigned int currentFlags);
     virtual void InitItem(void);
-    virtual void CopyFrom(const TESForm* form);
-    virtual bool Compare(TESForm* form);
+    virtual void CopyFrom(const TESForm* apCopy);
+    virtual bool Compare(TESForm* apCompare);
     virtual bool Unk_49(void* arg0, void* arg1, void* arg2, void* arg3, void* arg4);
     virtual TESWaterForm* GetAssociatedWaterForm() const;
 
@@ -43,9 +43,9 @@ public:
 
     void ResetFormData();
     // Alternate name for LoadForm; it must not add a virtual slot.
-    bool Load(TESFile* file);
+    bool Load(TESFile* apFile);
     void SetLoopingSound(TESSound* sound);
-    void SetActivationPrompt(BSStringT<char> prompt);
+    void SetActivationPrompt(BSStringT<char> ActivateTextOverrideInput);
     void SetActivateSound(TESSound* sound);
     StringX GetActivateText();
 
@@ -63,7 +63,11 @@ public:
     BSStringT<char> m_kActivationPrompt;      // 0x88
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 66
 typedef char TESObjectACTI_size_check[(sizeof(TESObjectACTI) == 0x90) ? 1 : -1];
+#endif
+#line 67
 typedef char TESObjectACTI_sound_effect_offset_check[(offsetof(TESObjectACTI, m_pSoundEffect) == 0x74) ? 1 : -1];
 typedef char TESObjectACTI_loop_sound_offset_check[(offsetof(TESObjectACTI, m_pLoopSound) == 0x78) ? 1 : -1];
 typedef char TESObjectACTI_radio_template_offset_check[(offsetof(TESObjectACTI, pRadioTemplate) == 0x7C) ? 1 : -1];

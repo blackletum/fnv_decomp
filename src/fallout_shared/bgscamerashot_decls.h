@@ -12,6 +12,7 @@ class ValidBip01Names;
 class ScriptLocals;
 class NiAVObject;
 int __cdecl Warning(const char*, ...);
+// pdb: class VATS, size 0x48 (here 0x1), 17 members
 class VATS
 {
   public:
@@ -20,7 +21,7 @@ class VATS
 class StateNode
 {
   public:
-    void ResetCameraState();
+    void BGSCameraShot_FreeCamera();
 };
 class ImageSpaceModifierInstanceDOF;
 void ImageSpaceModifierInstance_Stop(ImageSpaceModifierInstanceDOF*);
@@ -46,7 +47,7 @@ struct CameraShotLegacyData
     float playerMult, globalMult, maxTime, minTime;
     void ProcessState_0058c2e0();
 };
-extern "C" void* __cdecl memset(void*, int, unsigned int);
-extern "C" void* __cdecl _alloca(unsigned int);
+extern "C" void* __cdecl memset(void*, int, size_t);
+extern "C" void* __cdecl _alloca(size_t);
 #pragma intrinsic(_alloca)
 #endif

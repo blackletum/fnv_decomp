@@ -9,7 +9,7 @@
 extern float DAT_01094c4c;
 extern const char DAT_01093f80[];
 extern "C" int __cdecl _stricmp(const char*, const char*);
-extern "C" int __cdecl memcmp(const void*, const void*, unsigned int);
+extern "C" int __cdecl memcmp(const void*, const void*, size_t);
 extern "C" int __cdecl tolower(int);
 extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(volatile long*);
 extern NiFixedString EmptyFS;
@@ -48,7 +48,7 @@ class Tile__BuildStorage
 {
   public:
     Tile__TileTemplate* pTemplate;
-    void SetTileTemplate(Tile__TileTemplate* newTemplate);
+    void SetTileTemplate(Tile__TileTemplate* apTemplate);
 };
 
 extern void FUN_00f1d2eb();

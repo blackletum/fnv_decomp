@@ -26,6 +26,7 @@ enum Interface__CONTAINER_MENU_MODE;
 enum ContainerMenu__FILTER_MODE;
 enum MENU_SOUNDS;
 
+// pdb: class ContainerMenu, size 0x10c, bases: Menu, 15 members
 class ContainerMenu : public Menu
 {
 public:
@@ -66,19 +67,23 @@ public:
     bool HasTiles();
     void PlayContainerSound(TESObjectREFR*, bool);
     void InitContainerMode();
-    void AttachAndDeliver(void*, void*, void*);
+    void UpdateItemInList(void*, void*, void*);
     void AttachAndDeliver(MenuForm*, void*, MenuList*);
     bool IsPlacingMine(InventoryEntry*, ExpectedReference*, ActorView*);
-    int GetContainerValue(ItemEntry*, int, bool);
+    int GetStolenValue(ItemEntry*, int, bool);
     bool PickpocketCheck(Actor*, int);
-    void SetLabelText(const char*);
-    void UpdatePaneTitle(TileObj*);
+    void SetContainerTitle(const char*);
+    void SetFilterModeTitle(TileObj*);
     void PlaySelectedTopicInfo(PlaybackTopic*);
     void ShowMessageWithSound(BSStringT<char>, PlaybackHandle);
     void ShowMessageWithSound(StrMem, BSSoundHandle);
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 82
 typedef char ContainerMenu_check_size[(sizeof(ContainerMenu) == 0x10C) ? 1 : -1];
+#endif
+#line 83
 typedef char ContainerMenu_check_m_pTiles[(offsetof(ContainerMenu, m_pTiles) == 0x28) ? 1 : -1];
 typedef char ContainerMenu_check_m_pContainer[(offsetof(ContainerMenu, m_pContainer) == 0x74) ? 1 : -1];
 typedef char ContainerMenu_check_m_kContainerItems[(offsetof(ContainerMenu, m_kContainerItems) == 0x78) ? 1 : -1];

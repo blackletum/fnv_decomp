@@ -5,11 +5,12 @@
 #include <stddef.h>
 
 #pragma pack(push, 4)
+// pdb: class SpeedTreeLeafShader, size 0x38c, bases: BSShader, 4 members
 class SpeedTreeLeafShader : public BSShader
 {
   public:
     SpeedTreeLeafShader();
-    void UpdateShaderConstants();
+    void CreateConstantMaps();
     float m_afShaderConstants[48][4];               // +0x6C, 768 bytes
     NiPointer<NiD3DVertexShader> pVertexShader[4];  // +0x36C, 16 bytes
     NiPointer<NiD3DPixelShader> pPixelShader[2];    // +0x37C, 8 bytes
@@ -37,7 +38,11 @@ class SpeedTreeLeafShader : public BSShader
     // void __cdecl SpeedTreeLeafShader::*()
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 41
 typedef char speedtree_leaf_size[(sizeof(SpeedTreeLeafShader) == 908) ? 1 : -1];
+#endif
+#line 42
 typedef char speedtree_leaf_constants_offset[(offsetof(SpeedTreeLeafShader, m_afShaderConstants) == 108) ? 1 : -1];
 typedef char speedtree_leaf_vertex_shaders_offset[(offsetof(SpeedTreeLeafShader, pVertexShader) == 876) ? 1 : -1];
 typedef char speedtree_leaf_pixel_shaders_offset[(offsetof(SpeedTreeLeafShader, pPixelShader) == 892) ? 1 : -1];

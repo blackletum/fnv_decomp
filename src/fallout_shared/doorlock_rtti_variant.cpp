@@ -18,7 +18,11 @@ class PathingActorData;
 
 // Local fallback: shared DoorAccessData.h lacks the Actor* ownership overload at 0x005021c0 (also bound by doorlock.cpp).
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 21
 FNV_STATIC_ASSERT(sizeof(DoorAccessData) == 24);
+#endif
+#line 22
 FNV_STATIC_ASSERT(offsetof(DoorAccessData, m_pSourceCell) == 0);
 FNV_STATIC_ASSERT(offsetof(DoorAccessData, m_pDestinationCell) == 4);
 FNV_STATIC_ASSERT(offsetof(DoorAccessData, m_pTeleportData) == 8);
@@ -30,6 +34,9 @@ extern Actor* g_thePlayer;
 
 // @fnv 0x005021c0
 // src: XBOX_PDB 0x005021c0
+// pdb: DoorLock::IsAnOwner | DoorLock.obj | debug, call graph, low
+// pdb params: apActor, abUseFaction
+// pdb locals: bretval, pbase, pactorbase, pfac, irank
 bool DoorAccessData::DoorLock_IsAnOwner(Actor* ref, bool b)
 {
     bool r7 = false;

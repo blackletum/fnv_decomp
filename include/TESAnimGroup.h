@@ -31,10 +31,11 @@ struct _AnimationGroupActionType
 };
 typedef _AnimationGroupActionType::Type ANIM_GROUP_ACTION_TYPE;
 
+// pdb: class TESAnimGroup, size 0x3c, bases: NiRefObject, 13 members
 class TESAnimGroup : public NiRefObject
 {
   public:
-    TESAnimGroup(unsigned short sGroup);
+    TESAnimGroup(unsigned short asType);
     virtual ~TESAnimGroup();
 
     void __thiscall FUN_005f22d0();
@@ -89,10 +90,10 @@ class TESAnimGroup : public NiRefObject
     static bool IsValidAnimationGroup(unsigned short);
     static bool IsIronSightsAction(unsigned short);
     static bool IsIronSightsAction(ANIM_GROUP_ENUM);
-    bool IsJumpAnimation() const;
+    bool IsJumpingLoopAnim() const;
     float GetAnimationSpeed() const;
-    static char* FindNextLine(char*);
-    void SetSoundsFromSequence(NiControllerSequence*);
+    static char* GetTextKey(char*);
+    void FillPriorityArray(NiControllerSequence*);
     void SetSpeed(NiPoint3* speed);
     bool SetActionTime(unsigned int action, float time);
     float GetActionTime(int action);
@@ -121,7 +122,11 @@ class TESAnimGroup : public NiRefObject
                                             ANIM_GROUP_WEAPON_ENUM& weapon, bool& flag);
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 125
 typedef char TESAnimGroup_size_check[(sizeof(TESAnimGroup) == 60) ? 1 : -1];
+#endif
+#line 126
 typedef char TESAnimGroup_priorities_offset_check[(offsetof(TESAnimGroup, m_ucSectionPriorities) == 8) ? 1 : -1];
 typedef char TESAnimGroup_type_offset_check[(offsetof(TESAnimGroup, sType) == 16) ? 1 : -1];
 typedef char TESAnimGroup_frameCount_offset_check[(offsetof(TESAnimGroup, frameCount) == 20) ? 1 : -1];
@@ -135,4 +140,8 @@ typedef char TESAnimGroup_decal_offset_check[(offsetof(TESAnimGroup, m_ucDecal) 
 typedef char TESAnimGroup_parentName_offset_check[(offsetof(TESAnimGroup, pParentName) == 48) ? 1 : -1];
 typedef char TESAnimGroup_soundCount_offset_check[(offsetof(TESAnimGroup, m_uiSoundEntryCount) == 52) ? 1 : -1];
 typedef char TESAnimGroup_sounds_offset_check[(offsetof(TESAnimGroup, sounds) == 56) ? 1 : -1];
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 139
 typedef char TESAnimGroup_sound_size_check[(sizeof(TESAnimGroup::AnimGroupSound) == 16) ? 1 : -1];
+#endif
+#line 140

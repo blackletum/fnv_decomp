@@ -11,13 +11,14 @@ class PathingActorData;
 
 #include "Pathing.h"
 
+// pdb: class NavMeshInfoSearch, size 0x209c, bases: AStarSearch<NavMeshInfo const *, 8 members
 class NavMeshInfoSearch : public AStarSearch<NavMeshInfo const *, TESObjectREFR *>
 {
 public:
     NavMeshInfoSearch();
     virtual ~NavMeshInfoSearch();
-    virtual bool CollectConnections(const AStarNodeType* pNode,
-        BSSimpleArray<AStarNodeType*, 1024>* pConnectionArray);
+    virtual bool CollectConnections(const AStarNodeType* apNode,
+        BSSimpleArray<AStarNodeType*, 1024>* apRetNodes);
     virtual bool HasReachedGoal(const AStarNodeType* pNode);
 
     void* DestroyAndFree(unsigned int flags);
@@ -38,7 +39,11 @@ public:
     DoorAccessData m_kDoorAccessData;
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 42
 typedef char NavMeshInfoSearch_size_check[(sizeof(NavMeshInfoSearch) == 0x209c) ? 1 : -1];
+#endif
+#line 43
 typedef char NavMeshInfoSearch_start_position_offset_check[(offsetof(NavMeshInfoSearch, m_kPathStartPosition) == 0x2058) ? 1 : -1];
 typedef char NavMeshInfoSearch_start_mesh_offset_check[(offsetof(NavMeshInfoSearch, m_pStartNavMeshInfo) == 0x2064) ? 1 : -1];
 typedef char NavMeshInfoSearch_goal_position_offset_check[(offsetof(NavMeshInfoSearch, m_kGoalPosition) == 0x2068) ? 1 : -1];

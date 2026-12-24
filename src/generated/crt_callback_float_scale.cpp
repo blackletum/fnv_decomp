@@ -138,11 +138,13 @@ void InitializeRuntimeFloatScale27()
     runtimeInitializationFloat610 = runtimeInitializationFloat15 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f36160
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | MagicItem.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale28()
 {
     runtimeInitializationFloat611 = runtimeInitializationFloat16 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f36180
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | MagicItem.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale29()
 {
     runtimeInitializationFloat612 = runtimeInitializationFloat16 * runtimeInitializationDouble2;
@@ -253,11 +255,13 @@ void InitializeRuntimeFloatScale50()
     runtimeInitializationFloat638 = runtimeInitializationFloat30 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f379d0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | ExtraDataObjects.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale51()
 {
     runtimeInitializationFloat639 = runtimeInitializationFloat31 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f379f0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | ExtraDataObjects.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale52()
 {
     runtimeInitializationFloat640 = runtimeInitializationFloat31 * runtimeInitializationDouble2;
@@ -303,16 +307,19 @@ void InitializeRuntimeFloatScale60()
     runtimeInitializationFloat651 = runtimeInitializationFloat36 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f37f10
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | ModelLoader.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale61()
 {
     runtimeInitializationFloat652 = runtimeInitializationFloat37 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f37fd0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | ModelLoader.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale62()
 {
     runtimeInitializationFloat653 = runtimeInitializationFloat38 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f37ff0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | ModelLoader.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale63()
 {
     runtimeInitializationFloat656 = runtimeInitializationFloat38 * runtimeInitializationDouble2;
@@ -323,21 +330,25 @@ void InitializeRuntimeFloatScale64()
     runtimeInitializationFloat658 = runtimeInitializationFloat39 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f38260
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | TES.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale65()
 {
     runtimeInitializationFloat655 = runtimeInitializationFloat40 * runtimeInitializationDouble5;
 }
 // @fnv 0x00f38280
+// pdb: `dynamic initializer for 'NiParticleSDMObject'' | TES.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale66()
 {
     runtimeInitializationFloat657 = runtimeInitializationFloat41 * runtimeInitializationDouble6;
 }
 // @fnv 0x00f38bb0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TES.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale67()
 {
     runtimeInitializationFloat659 = runtimeInitializationFloat42 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f38bd0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TES.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale68()
 {
     runtimeInitializationFloat662 = runtimeInitializationFloat42 * runtimeInitializationDouble2;
@@ -348,11 +359,13 @@ void InitializeRuntimeFloatScale69()
     runtimeInitializationFloat664 = runtimeInitializationFloat43 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f38e30
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | TESDataHandler.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale70()
 {
     runtimeInitializationFloat661 = runtimeInitializationFloat44 * runtimeInitializationDouble5;
 }
 // @fnv 0x00f38e50
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | TESDataHandler.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale71()
 {
     runtimeInitializationFloat663 = runtimeInitializationFloat45 * runtimeInitializationDouble6;
@@ -498,16 +511,19 @@ void InitializeRuntimeFloatScale99()
     runtimeInitializationFloat691 = runtimeInitializationFloat61 * runtimeInitializationDouble6;
 }
 // @fnv 0x00f39c50
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BGSOpenCloseForm.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale100()
 {
     runtimeInitializationFloat693 = runtimeInitializationFloat62 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f39c70
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BGSOpenCloseForm.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale101()
 {
     runtimeInitializationFloat694 = runtimeInitializationFloat62 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f39c90
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BGSOpenCloseForm.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale102()
 {
     runtimeInitializationFloat695 = runtimeInitializationFloat63 * runtimeInitializationDouble1;
@@ -523,11 +539,13 @@ void InitializeRuntimeFloatScale104()
     runtimeInitializationFloat698 = runtimeInitializationFloat64 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f81500
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSFaceGenAnimationData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale105()
 {
     runtimeInitializationFloat980 = runtimeInitializationFloat267 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f81520
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSFaceGenAnimationData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale106()
 {
     runtimeInitializationFloat982 = runtimeInitializationFloat267 * runtimeInitializationDouble2;
@@ -608,11 +626,13 @@ void InitializeRuntimeFloatScale121()
     runtimeInitializationFloat708 = runtimeInitializationFloat69 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f81c30
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSFaceGenManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale122()
 {
     runtimeInitializationFloat990 = runtimeInitializationFloat272 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f81c50
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSFaceGenManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale123()
 {
     runtimeInitializationFloat992 = runtimeInitializationFloat272 * runtimeInitializationDouble2;
@@ -623,11 +643,13 @@ void InitializeRuntimeFloatScale124()
     runtimeInitializationFloat993 = runtimeInitializationFloat273 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f81d50
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSFaceGenModel.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale125()
 {
     runtimeInitializationFloat994 = runtimeInitializationFloat274 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f81d70
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSFaceGenModel.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale126()
 {
     runtimeInitializationFloat995 = runtimeInitializationFloat274 * runtimeInitializationDouble2;
@@ -643,11 +665,13 @@ void InitializeRuntimeFloatScale128()
     runtimeInitializationFloat997 = runtimeInitializationFloat275 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f81f10
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSFaceGenMorphData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale129()
 {
     runtimeInitializationFloat998 = runtimeInitializationFloat276 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f81f30
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSFaceGenMorphData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale130()
 {
     runtimeInitializationFloat1000 = runtimeInitializationFloat276 * runtimeInitializationDouble2;
@@ -658,11 +682,13 @@ void InitializeRuntimeFloatScale131()
     runtimeInitializationFloat1001 = runtimeInitializationFloat277 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f82190
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSFaceGenNiNode.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale132()
 {
     runtimeInitializationFloat1002 = runtimeInitializationFloat278 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f821b0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSFaceGenNiNode.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale133()
 {
     runtimeInitializationFloat1004 = runtimeInitializationFloat278 * runtimeInitializationDouble2;
@@ -673,11 +699,13 @@ void InitializeRuntimeFloatScale134()
     runtimeInitializationFloat1005 = runtimeInitializationFloat279 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f3b550
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESActorBaseData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale135()
 {
     runtimeInitializationFloat709 = runtimeInitializationFloat70 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f3b570
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESActorBaseData.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale136()
 {
     runtimeInitializationFloat711 = runtimeInitializationFloat70 * runtimeInitializationDouble2;
@@ -688,11 +716,13 @@ void InitializeRuntimeFloatScale137()
     runtimeInitializationFloat712 = runtimeInitializationFloat71 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f82800
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSTreeManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale138()
 {
     runtimeInitializationFloat1006 = runtimeInitializationFloat280 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f82820
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSTreeManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale139()
 {
     runtimeInitializationFloat1010 = runtimeInitializationFloat280 * runtimeInitializationDouble2;
@@ -728,6 +758,7 @@ void InitializeRuntimeFloatScale145()
     runtimeInitializationFloat1015 = runtimeInitializationFloat283 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f3b8d0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESAIForm.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale146()
 {
     runtimeInitializationFloat713 = runtimeInitializationFloat72 * runtimeInitializationDouble1;
@@ -738,6 +769,7 @@ void InitializeRuntimeFloatScale147()
     runtimeInitializationFloat1016 = runtimeInitializationFloat284 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f3b8f0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESAIForm.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale148()
 {
     runtimeInitializationFloat714 = runtimeInitializationFloat72 * runtimeInitializationDouble2;
@@ -818,6 +850,7 @@ void InitializeRuntimeFloatScale163()
     runtimeInitializationFloat728 = runtimeInitializationFloat79 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f834d0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | ActionPoints.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale164()
 {
     runtimeInitializationFloat1021 = runtimeInitializationFloat287 * runtimeInitializationDouble1;
@@ -828,6 +861,7 @@ void InitializeRuntimeFloatScale165()
     runtimeInitializationFloat729 = runtimeInitializationFloat80 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f834f0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | ActionPoints.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale166()
 {
     runtimeInitializationFloat1023 = runtimeInitializationFloat287 * runtimeInitializationDouble2;
@@ -953,16 +987,19 @@ void InitializeRuntimeFloatScale190()
     runtimeInitializationFloat1028 = runtimeInitializationFloat290 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f3c470
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESModel.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale191()
 {
     runtimeInitializationFloat753 = runtimeInitializationFloat92 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f3c490
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESModel.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale192()
 {
     runtimeInitializationFloat754 = runtimeInitializationFloat92 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f3c4b0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESModel.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale193()
 {
     runtimeInitializationFloat755 = runtimeInitializationFloat93 * runtimeInitializationDouble1;
@@ -1183,26 +1220,31 @@ void InitializeRuntimeFloatScale236()
     runtimeInitializationFloat796 = runtimeInitializationFloat113 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f847e0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | Package.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale237()
 {
     runtimeInitializationFloat1037 = runtimeInitializationFloat295 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f3d1b0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | Animation.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale238()
 {
     runtimeInitializationFloat797 = runtimeInitializationFloat114 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f84800
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | Package.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale239()
 {
     runtimeInitializationFloat1038 = runtimeInitializationFloat295 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f3d1d0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | Animation.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale240()
 {
     runtimeInitializationFloat800 = runtimeInitializationFloat114 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f84820
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | Package.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale241()
 {
     runtimeInitializationFloat1039 = runtimeInitializationFloat296 * runtimeInitializationDouble1;
@@ -1343,6 +1385,7 @@ void InitializeRuntimeFloatScale268()
     runtimeInitializationFloat1063 = runtimeInitializationFloat308 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f3d860
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BGSDecalManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale269()
 {
     runtimeInitializationFloat807 = runtimeInitializationFloat120 * runtimeInitializationDouble1;
@@ -1353,6 +1396,7 @@ void InitializeRuntimeFloatScale270()
     runtimeInitializationFloat1065 = runtimeInitializationFloat308 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f3d880
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BGSDecalManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale271()
 {
     runtimeInitializationFloat808 = runtimeInitializationFloat120 * runtimeInitializationDouble2;
@@ -1433,11 +1477,13 @@ void InitializeRuntimeFloatScale286()
     runtimeInitializationFloat1080 = runtimeInitializationFloat316 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f3e5f0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BGSSceneInfo.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale287()
 {
     runtimeInitializationFloat813 = runtimeInitializationFloat123 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f3e610
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BGSSceneInfo.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale288()
 {
     runtimeInitializationFloat815 = runtimeInitializationFloat123 * runtimeInitializationDouble2;
@@ -1503,6 +1549,7 @@ void InitializeRuntimeFloatScale300()
     runtimeInitializationFloat1092 = runtimeInitializationFloat322 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f3e930
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | BipedAnim.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale301()
 {
     runtimeInitializationFloat820 = runtimeInitializationFloat126 * runtimeInitializationDouble4;
@@ -1538,11 +1585,13 @@ void InitializeRuntimeFloatScale307()
     runtimeInitializationFloat827 = runtimeInitializationFloat129 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f85d50
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSTempEffectDebris.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale308()
 {
     runtimeInitializationFloat1093 = runtimeInitializationFloat323 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f85d70
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSTempEffectDebris.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale309()
 {
     runtimeInitializationFloat1095 = runtimeInitializationFloat323 * runtimeInitializationDouble2;
@@ -1558,21 +1607,25 @@ void InitializeRuntimeFloatScale311()
     runtimeInitializationFloat1096 = runtimeInitializationFloat324 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f85fd0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSTempEffectGeometryDecal.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale312()
 {
     runtimeInitializationFloat1097 = runtimeInitializationFloat325 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f3ee90
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | GlobalFunc.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale313()
 {
     runtimeInitializationFloat829 = runtimeInitializationFloat131 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f85ff0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSTempEffectGeometryDecal.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale314()
 {
     runtimeInitializationFloat1099 = runtimeInitializationFloat325 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f3eeb0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | GlobalFunc.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale315()
 {
     runtimeInitializationFloat830 = runtimeInitializationFloat131 * runtimeInitializationDouble2;
@@ -1598,21 +1651,25 @@ void InitializeRuntimeFloatScale319()
     runtimeInitializationFloat834 = runtimeInitializationFloat133 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f86250
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSTempEffectParticle.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale320()
 {
     runtimeInitializationFloat1101 = runtimeInitializationFloat327 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f86270
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSTempEffectParticle.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale321()
 {
     runtimeInitializationFloat1103 = runtimeInitializationFloat327 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f3f1c0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | GridCell.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale322()
 {
     runtimeInitializationFloat835 = runtimeInitializationFloat134 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f3f1e0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | GridCell.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale323()
 {
     runtimeInitializationFloat837 = runtimeInitializationFloat134 * runtimeInitializationDouble2;
@@ -1628,11 +1685,13 @@ void InitializeRuntimeFloatScale325()
     runtimeInitializationFloat838 = runtimeInitializationFloat135 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f864f0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSTempEffectSimpleDecal.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale326()
 {
     runtimeInitializationFloat1105 = runtimeInitializationFloat329 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f86510
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSTempEffectSimpleDecal.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale327()
 {
     runtimeInitializationFloat1108 = runtimeInitializationFloat329 * runtimeInitializationDouble2;
@@ -1648,11 +1707,13 @@ void InitializeRuntimeFloatScale329()
     runtimeInitializationFloat1109 = runtimeInitializationFloat331 * runtimeInitializationDouble6;
 }
 // @fnv 0x00f3f490
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | InventoryChanges.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale330()
 {
     runtimeInitializationFloat839 = runtimeInitializationFloat136 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f3f4b0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | InventoryChanges.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale331()
 {
     runtimeInitializationFloat840 = runtimeInitializationFloat136 * runtimeInitializationDouble2;
@@ -1673,11 +1734,13 @@ void InitializeRuntimeFloatScale334()
     runtimeInitializationFloat1114 = runtimeInitializationFloat333 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f3f5c0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | LipSynchAnim.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale335()
 {
     runtimeInitializationFloat841 = runtimeInitializationFloat137 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f3f5e0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | LipSynchAnim.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale336()
 {
     runtimeInitializationFloat842 = runtimeInitializationFloat137 * runtimeInitializationDouble2;
@@ -2413,51 +2476,61 @@ void InitializeRuntimeFloatScale482()
     runtimeInitializationFloat2140 = runtimeInitializationFloat144 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f88e10
+// pdb: `dynamic initializer for 'NiPosKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale483()
 {
     runtimeInitializationFloat2902 = runtimeInitializationFloat1620 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f88e30
+// pdb: `dynamic initializer for 'NiBezPosKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale484()
 {
     runtimeInitializationFloat2906 = runtimeInitializationFloat1620 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f88e70
+// pdb: `dynamic initializer for 'NiBezRotKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale485()
 {
     runtimeInitializationFloat2905 = runtimeInitializationFloat1621 * runtimeInitializationDouble5;
 }
 // @fnv 0x00f88e90
+// pdb: `dynamic initializer for 'NiBoolKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale486()
 {
     runtimeInitializationFloat2907 = runtimeInitializationFloat1622 * runtimeInitializationDouble6;
 }
 // @fnv 0x00f88f50
+// pdb: `dynamic initializer for 'NiLinPosKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale487()
 {
     runtimeInitializationFloat2908 = runtimeInitializationFloat393 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f88f70
+// pdb: `dynamic initializer for 'NiLinRotKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale488()
 {
     runtimeInitializationFloat2909 = runtimeInitializationFloat1623 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f88f90
+// pdb: `dynamic initializer for 'NiTCBPosKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale489()
 {
     runtimeInitializationFloat2913 = runtimeInitializationFloat1623 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f88fd0
+// pdb: `dynamic initializer for 'NiTCBFloatKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale490()
 {
     runtimeInitializationFloat2912 = runtimeInitializationFloat1624 * runtimeInitializationDouble5;
 }
 // @fnv 0x00f88ff0
+// pdb: `dynamic initializer for 'NiStepBoolKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale491()
 {
     runtimeInitializationFloat2914 = runtimeInitializationFloat1625 * runtimeInitializationDouble6;
 }
 // @fnv 0x00f890b0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | PathBuilder.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale492()
 {
     runtimeInitializationFloat2915 = runtimeInitializationFloat394 * runtimeInitializationDouble4;
@@ -2488,16 +2561,19 @@ void InitializeRuntimeFloatScale497()
     runtimeInitializationFloat2922 = runtimeInitializationFloat395 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f89540
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | Pathfind.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale498()
 {
     runtimeInitializationFloat2923 = runtimeInitializationFloat1629 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f89560
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | Pathfind.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale499()
 {
     runtimeInitializationFloat2924 = runtimeInitializationFloat1629 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f89580
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | Pathfind.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale500()
 {
     runtimeInitializationFloat2925 = runtimeInitializationFloat1630 * runtimeInitializationDouble1;
@@ -2533,11 +2609,13 @@ void InitializeRuntimeFloatScale506()
     runtimeInitializationFloat2936 = runtimeInitializationFloat1633 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f42ae0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESWater.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale507()
 {
     runtimeInitializationFloat2141 = runtimeInitializationFloat1384 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f42b00
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESWater.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale508()
 {
     runtimeInitializationFloat2142 = runtimeInitializationFloat1384 * runtimeInitializationDouble2;
@@ -2593,11 +2671,13 @@ void InitializeRuntimeFloatScale518()
     runtimeInitializationFloat2944 = runtimeInitializationFloat1638 * runtimeInitializationDouble6;
 }
 // @fnv 0x00f42e40
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSAnimGroupSequence.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale519()
 {
     runtimeInitializationFloat2147 = runtimeInitializationFloat1386 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f42e60
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSAnimGroupSequence.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale520()
 {
     runtimeInitializationFloat2149 = runtimeInitializationFloat1386 * runtimeInitializationDouble2;
@@ -3418,6 +3498,7 @@ void InitializeRuntimeFloatScale683()
     runtimeInitializationFloat3063 = runtimeInitializationFloat1685 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f44f90
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BGSTerminal.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale684()
 {
     runtimeInitializationFloat2237 = runtimeInitializationFloat1418 * runtimeInitializationDouble1;
@@ -3428,6 +3509,7 @@ void InitializeRuntimeFloatScale685()
     runtimeInitializationFloat3064 = runtimeInitializationFloat1685 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f44fb0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BGSTerminal.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale686()
 {
     runtimeInitializationFloat2239 = runtimeInitializationFloat1418 * runtimeInitializationDouble2;
@@ -3583,11 +3665,13 @@ void InitializeRuntimeFloatScale716()
     runtimeInitializationFloat3082 = runtimeInitializationFloat420 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f45a40
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESFlora.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale717()
 {
     runtimeInitializationFloat2261 = runtimeInitializationFloat1424 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f45a60
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESFlora.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale718()
 {
     runtimeInitializationFloat2263 = runtimeInitializationFloat1424 * runtimeInitializationDouble2;
@@ -3598,11 +3682,13 @@ void InitializeRuntimeFloatScale719()
     runtimeInitializationFloat2264 = runtimeInitializationFloat166 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f8d0b0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | InterfaceManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale720()
 {
     runtimeInitializationFloat3083 = runtimeInitializationFloat1691 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f8d0d0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | InterfaceManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale721()
 {
     runtimeInitializationFloat3085 = runtimeInitializationFloat1691 * runtimeInitializationDouble2;
@@ -3723,11 +3809,13 @@ void InitializeRuntimeFloatScale744()
     runtimeInitializationFloat3114 = runtimeInitializationFloat427 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f47aa0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESFurniture.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale745()
 {
     runtimeInitializationFloat2265 = runtimeInitializationFloat1425 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f47ac0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESFurniture.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale746()
 {
     runtimeInitializationFloat2266 = runtimeInitializationFloat1425 * runtimeInitializationDouble2;
@@ -3773,6 +3861,7 @@ void InitializeRuntimeFloatScale754()
     runtimeInitializationFloat3118 = runtimeInitializationFloat428 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f47e40
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESLevCharacter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale755()
 {
     runtimeInitializationFloat2273 = runtimeInitializationFloat1428 * runtimeInitializationDouble1;
@@ -3783,6 +3872,7 @@ void InitializeRuntimeFloatScale756()
     runtimeInitializationFloat3119 = runtimeInitializationFloat1701 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f47e60
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESLevCharacter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale757()
 {
     runtimeInitializationFloat2275 = runtimeInitializationFloat1428 * runtimeInitializationDouble2;
@@ -3803,11 +3893,13 @@ void InitializeRuntimeFloatScale760()
     runtimeInitializationFloat3122 = runtimeInitializationFloat429 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f480d0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESLevCreature.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale761()
 {
     runtimeInitializationFloat2277 = runtimeInitializationFloat1429 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f480f0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESLevCreature.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale762()
 {
     runtimeInitializationFloat2279 = runtimeInitializationFloat1429 * runtimeInitializationDouble2;
@@ -3983,11 +4075,13 @@ void InitializeRuntimeFloatScale796()
     runtimeInitializationFloat2302 = runtimeInitializationFloat1436 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f8f0d0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | CreditsMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale797()
 {
     runtimeInitializationFloat3143 = runtimeInitializationFloat1707 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f8f0f0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | CreditsMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale798()
 {
     runtimeInitializationFloat3145 = runtimeInitializationFloat1707 * runtimeInitializationDouble2;
@@ -4028,16 +4122,19 @@ void InitializeRuntimeFloatScale805()
     runtimeInitializationFloat3150 = runtimeInitializationFloat436 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f49330
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESObjectBOOK.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale806()
 {
     runtimeInitializationFloat2307 = runtimeInitializationFloat1438 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f49350
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESObjectBOOK.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale807()
 {
     runtimeInitializationFloat2308 = runtimeInitializationFloat1438 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f49370
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | TESObjectBOOK.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale808()
 {
     runtimeInitializationFloat2309 = runtimeInitializationFloat1439 * runtimeInitializationDouble1;
@@ -4083,11 +4180,13 @@ void InitializeRuntimeFloatScale816()
     runtimeInitializationFloat2316 = runtimeInitializationFloat176 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f498c0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESObjectDOOR.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale817()
 {
     runtimeInitializationFloat2317 = runtimeInitializationFloat1441 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f498e0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESObjectDOOR.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale818()
 {
     runtimeInitializationFloat2319 = runtimeInitializationFloat1441 * runtimeInitializationDouble2;
@@ -4188,11 +4287,13 @@ void InitializeRuntimeFloatScale837()
     runtimeInitializationFloat3162 = runtimeInitializationFloat439 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f49fb0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESObjectWEAP.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale838()
 {
     runtimeInitializationFloat2337 = runtimeInitializationFloat1446 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f49fd0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESObjectWEAP.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale839()
 {
     runtimeInitializationFloat2339 = runtimeInitializationFloat1446 * runtimeInitializationDouble2;
@@ -4218,11 +4319,13 @@ void InitializeRuntimeFloatScale843()
     runtimeInitializationFloat3166 = runtimeInitializationFloat440 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f4a240
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BGSEncounterZone.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale844()
 {
     runtimeInitializationFloat2341 = runtimeInitializationFloat1447 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f4a260
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BGSEncounterZone.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale845()
 {
     runtimeInitializationFloat2343 = runtimeInitializationFloat1447 * runtimeInitializationDouble2;
@@ -4238,6 +4341,7 @@ void InitializeRuntimeFloatScale847()
     runtimeInitializationFloat2345 = runtimeInitializationFloat1448 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f90210
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | LevelUpMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale848()
 {
     runtimeInitializationFloat3167 = runtimeInitializationFloat1713 * runtimeInitializationDouble1;
@@ -4248,6 +4352,7 @@ void InitializeRuntimeFloatScale849()
     runtimeInitializationFloat2349 = runtimeInitializationFloat1448 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f90230
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | LevelUpMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale850()
 {
     runtimeInitializationFloat3169 = runtimeInitializationFloat1713 * runtimeInitializationDouble2;
@@ -4303,16 +4408,19 @@ void InitializeRuntimeFloatScale860()
     runtimeInitializationFloat2359 = runtimeInitializationFloat186 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f906f0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | LoadingMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale861()
 {
     runtimeInitializationFloat3171 = runtimeInitializationFloat1714 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f90710
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | LoadingMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale862()
 {
     runtimeInitializationFloat3173 = runtimeInitializationFloat1714 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f4a830
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | ExteriorCellLoader.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale863()
 {
     runtimeInitializationFloat2360 = runtimeInitializationFloat1453 * runtimeInitializationDouble1;
@@ -4323,6 +4431,7 @@ void InitializeRuntimeFloatScale864()
     runtimeInitializationFloat3174 = runtimeInitializationFloat442 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f4a850
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | ExteriorCellLoader.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale865()
 {
     runtimeInitializationFloat2362 = runtimeInitializationFloat1453 * runtimeInitializationDouble2;
@@ -4398,21 +4507,25 @@ void InitializeRuntimeFloatScale879()
     runtimeInitializationFloat3185 = runtimeInitializationFloat444 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f90ef0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | MapMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale880()
 {
     runtimeInitializationFloat3182 = runtimeInitializationFloat1717 * runtimeInitializationDouble5;
 }
 // @fnv 0x00f90f10
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | MapMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale881()
 {
     runtimeInitializationFloat3184 = runtimeInitializationFloat1718 * runtimeInitializationDouble6;
 }
 // @fnv 0x00f90f60
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | MapMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale882()
 {
     runtimeInitializationFloat3186 = runtimeInitializationFloat1719 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f90f80
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | MapMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale883()
 {
     runtimeInitializationFloat3188 = runtimeInitializationFloat1719 * runtimeInitializationDouble2;
@@ -4523,11 +4636,13 @@ void InitializeRuntimeFloatScale904()
     runtimeInitializationFloat3199 = runtimeInitializationFloat447 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f4b6f0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | TESObjectCELL.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale905()
 {
     runtimeInitializationFloat2387 = runtimeInitializationFloat1461 * runtimeInitializationDouble5;
 }
 // @fnv 0x00f4b710
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | TESObjectCELL.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale906()
 {
     runtimeInitializationFloat2389 = runtimeInitializationFloat1462 * runtimeInitializationDouble6;
@@ -4548,11 +4663,13 @@ void InitializeRuntimeFloatScale909()
     runtimeInitializationFloat3203 = runtimeInitializationFloat448 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f4b8f0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESObjectCELL.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale910()
 {
     runtimeInitializationFloat2391 = runtimeInitializationFloat1463 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f4b910
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESObjectCELL.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale911()
 {
     runtimeInitializationFloat2395 = runtimeInitializationFloat1463 * runtimeInitializationDouble2;
@@ -4633,11 +4750,13 @@ void InitializeRuntimeFloatScale926()
     runtimeInitializationFloat3215 = runtimeInitializationFloat451 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f4c3b0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESTerrainLODManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale927()
 {
     runtimeInitializationFloat2402 = runtimeInitializationFloat1467 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f4c3d0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESTerrainLODManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale928()
 {
     runtimeInitializationFloat2404 = runtimeInitializationFloat1467 * runtimeInitializationDouble2;
@@ -4663,11 +4782,13 @@ void InitializeRuntimeFloatScale932()
     runtimeInitializationFloat3219 = runtimeInitializationFloat452 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f4c640
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESWaterForm.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale933()
 {
     runtimeInitializationFloat2406 = runtimeInitializationFloat1468 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f4c660
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESWaterForm.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale934()
 {
     runtimeInitializationFloat2407 = runtimeInitializationFloat1468 * runtimeInitializationDouble2;
@@ -4793,16 +4914,19 @@ void InitializeRuntimeFloatScale958()
     runtimeInitializationFloat2429 = runtimeInitializationFloat199 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f4d190
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BGSCameraShot.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale959()
 {
     runtimeInitializationFloat2430 = runtimeInitializationFloat1476 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f4d1b0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BGSCameraShot.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale960()
 {
     runtimeInitializationFloat2431 = runtimeInitializationFloat1476 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f4d1d0
+// pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BGSCameraShot.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale961()
 {
     runtimeInitializationFloat2432 = runtimeInitializationFloat1477 * runtimeInitializationDouble1;
@@ -4968,11 +5092,13 @@ void InitializeRuntimeFloatScale993()
     runtimeInitializationFloat2461 = runtimeInitializationFloat202 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f93490
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | SurgeryMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale994()
 {
     runtimeInitializationFloat3236 = runtimeInitializationFloat1732 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f934b0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | SurgeryMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale995()
 {
     runtimeInitializationFloat3237 = runtimeInitializationFloat1732 * runtimeInitializationDouble2;
@@ -5173,21 +5299,25 @@ void InitializeRuntimeFloatScale1034()
     runtimeInitializationFloat2492 = runtimeInitializationFloat207 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f93fe0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | VATSMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1035()
 {
     runtimeInitializationFloat3255 = runtimeInitializationFloat1738 * runtimeInitializationDouble5;
 }
 // @fnv 0x00f94000
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | VATSMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1036()
 {
     runtimeInitializationFloat3257 = runtimeInitializationFloat1739 * runtimeInitializationDouble6;
 }
 // @fnv 0x00f94090
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | VATSMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1037()
 {
     runtimeInitializationFloat3259 = runtimeInitializationFloat1740 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f940b0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | VATSMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1038()
 {
     runtimeInitializationFloat3260 = runtimeInitializationFloat1740 * runtimeInitializationDouble2;
@@ -5223,11 +5353,13 @@ void InitializeRuntimeFloatScale1044()
     runtimeInitializationFloat3264 = runtimeInitializationFloat461 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f4ead0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESScript.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1045()
 {
     runtimeInitializationFloat2497 = runtimeInitializationFloat1501 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f4eaf0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESScript.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1046()
 {
     runtimeInitializationFloat2499 = runtimeInitializationFloat1501 * runtimeInitializationDouble2;
@@ -5238,11 +5370,13 @@ void InitializeRuntimeFloatScale1047()
     runtimeInitializationFloat2500 = runtimeInitializationFloat209 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f947e0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | FOPipboyManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1048()
 {
     runtimeInitializationFloat3265 = runtimeInitializationFloat1742 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f94800
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | FOPipboyManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1049()
 {
     runtimeInitializationFloat3267 = runtimeInitializationFloat1742 * runtimeInitializationDouble2;
@@ -5293,11 +5427,13 @@ void InitializeRuntimeFloatScale1058()
     runtimeInitializationFloat2511 = runtimeInitializationFloat211 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f94f50
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | FORenderedMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1059()
 {
     runtimeInitializationFloat3269 = runtimeInitializationFloat1743 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f94f70
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | FORenderedMenu.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1060()
 {
     runtimeInitializationFloat3271 = runtimeInitializationFloat1743 * runtimeInitializationDouble2;
@@ -5338,11 +5474,13 @@ void InitializeRuntimeFloatScale1067()
     runtimeInitializationFloat2519 = runtimeInitializationFloat213 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f952a0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | FORenderedMenuRaceSex.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1068()
 {
     runtimeInitializationFloat3273 = runtimeInitializationFloat1744 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f952c0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | FORenderedMenuRaceSex.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1069()
 {
     runtimeInitializationFloat3274 = runtimeInitializationFloat1744 * runtimeInitializationDouble2;
@@ -5358,11 +5496,13 @@ void InitializeRuntimeFloatScale1071()
     runtimeInitializationFloat3277 = runtimeInitializationFloat1745 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f4f640
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESSound.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1072()
 {
     runtimeInitializationFloat2520 = runtimeInitializationFloat1508 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f4f660
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESSound.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1073()
 {
     runtimeInitializationFloat2522 = runtimeInitializationFloat1508 * runtimeInitializationDouble2;
@@ -5393,16 +5533,19 @@ void InitializeRuntimeFloatScale1078()
     runtimeInitializationFloat2529 = runtimeInitializationFloat216 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f957b0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | FOVATSEffectManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1079()
 {
     runtimeInitializationFloat3278 = runtimeInitializationFloat464 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f95b90
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | FOVATSEffectManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1080()
 {
     runtimeInitializationFloat3279 = runtimeInitializationFloat1746 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f95bb0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | FOVATSEffectManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1081()
 {
     runtimeInitializationFloat3281 = runtimeInitializationFloat1746 * runtimeInitializationDouble2;
@@ -5658,11 +5801,13 @@ void InitializeRuntimeFloatScale1131()
     runtimeInitializationFloat2564 = runtimeInitializationFloat223 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f96c40
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | bhkCharacterListenerSpell.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1132()
 {
     runtimeInitializationFloat3310 = runtimeInitializationFloat1755 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f96c60
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | bhkCharacterListenerSpell.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1133()
 {
     runtimeInitializationFloat3312 = runtimeInitializationFloat1755 * runtimeInitializationDouble2;
@@ -5758,11 +5903,13 @@ void InitializeRuntimeFloatScale1151()
     runtimeInitializationFloat3321 = runtimeInitializationFloat474 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f51e70
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESCreature.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1152()
 {
     runtimeInitializationFloat2579 = runtimeInitializationFloat1526 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f51e90
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESCreature.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1153()
 {
     runtimeInitializationFloat2580 = runtimeInitializationFloat1526 * runtimeInitializationDouble2;
@@ -5873,6 +6020,7 @@ void InitializeRuntimeFloatScale1174()
     runtimeInitializationFloat3333 = runtimeInitializationFloat477 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f52790
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESNPC.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1175()
 {
     runtimeInitializationFloat2595 = runtimeInitializationFloat1532 * runtimeInitializationDouble1;
@@ -5883,6 +6031,7 @@ void InitializeRuntimeFloatScale1176()
     runtimeInitializationFloat3334 = runtimeInitializationFloat1761 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f527b0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESNPC.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1177()
 {
     runtimeInitializationFloat2597 = runtimeInitializationFloat1532 * runtimeInitializationDouble2;
@@ -5903,6 +6052,7 @@ void InitializeRuntimeFloatScale1180()
     runtimeInitializationFloat3337 = runtimeInitializationFloat478 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f52a20
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESQuest.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1181()
 {
     runtimeInitializationFloat2599 = runtimeInitializationFloat1533 * runtimeInitializationDouble1;
@@ -5913,6 +6063,7 @@ void InitializeRuntimeFloatScale1182()
     runtimeInitializationFloat3338 = runtimeInitializationFloat1762 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f52a40
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESQuest.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1183()
 {
     runtimeInitializationFloat2601 = runtimeInitializationFloat1533 * runtimeInitializationDouble2;
@@ -5993,11 +6144,13 @@ void InitializeRuntimeFloatScale1198()
     runtimeInitializationFloat3349 = runtimeInitializationFloat481 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f531d0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESRace.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1199()
 {
     runtimeInitializationFloat2611 = runtimeInitializationFloat1536 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f531f0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESRace.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1200()
 {
     runtimeInitializationFloat2613 = runtimeInitializationFloat1536 * runtimeInitializationDouble2;
@@ -6063,6 +6216,7 @@ void InitializeRuntimeFloatScale1212()
     runtimeInitializationFloat3364 = runtimeInitializationFloat1768 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f540f0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESReputation.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1213()
 {
     runtimeInitializationFloat2615 = runtimeInitializationFloat1537 * runtimeInitializationDouble1;
@@ -6073,6 +6227,7 @@ void InitializeRuntimeFloatScale1214()
     runtimeInitializationFloat3365 = runtimeInitializationFloat485 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f54110
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESReputation.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1215()
 {
     runtimeInitializationFloat2617 = runtimeInitializationFloat1537 * runtimeInitializationDouble2;
@@ -6098,11 +6253,13 @@ void InitializeRuntimeFloatScale1219()
     runtimeInitializationFloat3369 = runtimeInitializationFloat486 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f54440
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESResponse.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1220()
 {
     runtimeInitializationFloat2619 = runtimeInitializationFloat1538 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f54460
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESResponse.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1221()
 {
     runtimeInitializationFloat2621 = runtimeInitializationFloat1538 * runtimeInitializationDouble2;
@@ -6263,11 +6420,13 @@ void InitializeRuntimeFloatScale1252()
     runtimeInitializationFloat3389 = runtimeInitializationFloat491 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f55230
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | CameraCaster.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1253()
 {
     runtimeInitializationFloat2643 = runtimeInitializationFloat1544 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f55250
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | CameraCaster.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1254()
 {
     runtimeInitializationFloat2645 = runtimeInitializationFloat1544 * runtimeInitializationDouble2;
@@ -6323,11 +6482,13 @@ void InitializeRuntimeFloatScale1264()
     runtimeInitializationFloat3393 = runtimeInitializationFloat492 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f556f0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | FOCollisionListener.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1265()
 {
     runtimeInitializationFloat2655 = runtimeInitializationFloat1547 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f55710
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | FOCollisionListener.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1266()
 {
     runtimeInitializationFloat2657 = runtimeInitializationFloat1547 * runtimeInitializationDouble2;
@@ -6508,11 +6669,13 @@ void InitializeRuntimeFloatScale1301()
     runtimeInitializationFloat2688 = runtimeInitializationFloat1556 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f9aa70
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | MagicHitEffect.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1302()
 {
     runtimeInitializationFloat3410 = runtimeInitializationFloat1780 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f9aa90
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | MagicHitEffect.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1303()
 {
     runtimeInitializationFloat3412 = runtimeInitializationFloat1780 * runtimeInitializationDouble2;
@@ -6558,11 +6721,13 @@ void InitializeRuntimeFloatScale1311()
     runtimeInitializationFloat2693 = runtimeInitializationFloat252 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f9adf0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | MagicModelHitEffect.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1312()
 {
     runtimeInitializationFloat3418 = runtimeInitializationFloat1782 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f9ae10
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | MagicModelHitEffect.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1313()
 {
     runtimeInitializationFloat3420 = runtimeInitializationFloat1782 * runtimeInitializationDouble2;
@@ -6573,11 +6738,13 @@ void InitializeRuntimeFloatScale1314()
     runtimeInitializationFloat3421 = runtimeInitializationFloat499 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f56830
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESWaterListener.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1315()
 {
     runtimeInitializationFloat2694 = runtimeInitializationFloat1558 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f56850
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESWaterListener.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1316()
 {
     runtimeInitializationFloat2696 = runtimeInitializationFloat1558 * runtimeInitializationDouble2;
@@ -6603,21 +6770,25 @@ void InitializeRuntimeFloatScale1320()
     runtimeInitializationFloat3425 = runtimeInitializationFloat500 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f56b50
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | ViewCaster.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1321()
 {
     runtimeInitializationFloat2698 = runtimeInitializationFloat1559 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f56b70
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | ViewCaster.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1322()
 {
     runtimeInitializationFloat2700 = runtimeInitializationFloat1559 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f9b2d0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | MagicShaderHitEffect.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1323()
 {
     runtimeInitializationFloat3426 = runtimeInitializationFloat1784 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f9b2f0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | MagicShaderHitEffect.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1324()
 {
     runtimeInitializationFloat3428 = runtimeInitializationFloat1784 * runtimeInitializationDouble2;
@@ -6723,11 +6894,13 @@ void InitializeRuntimeFloatScale1344()
     runtimeInitializationFloat3446 = runtimeInitializationFloat1789 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f57c60
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | Clouds.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1345()
 {
     runtimeInitializationFloat2709 = runtimeInitializationFloat1562 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f57c80
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | Clouds.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1346()
 {
     runtimeInitializationFloat2711 = runtimeInitializationFloat1562 * runtimeInitializationDouble2;
@@ -6898,11 +7071,13 @@ void InitializeRuntimeFloatScale1379()
     runtimeInitializationFloat3469 = runtimeInitializationFloat510 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f58de0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | Stars.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1380()
 {
     runtimeInitializationFloat2731 = runtimeInitializationFloat1568 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f58e00
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | Stars.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1381()
 {
     runtimeInitializationFloat2733 = runtimeInitializationFloat1568 * runtimeInitializationDouble2;
@@ -6938,11 +7113,13 @@ void InitializeRuntimeFloatScale1387()
     runtimeInitializationFloat3476 = runtimeInitializationFloat1797 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f591c0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | Sun.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1388()
 {
     runtimeInitializationFloat2735 = runtimeInitializationFloat1569 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f591e0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | Sun.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1389()
 {
     runtimeInitializationFloat2737 = runtimeInitializationFloat1569 * runtimeInitializationDouble2;
@@ -7013,16 +7190,19 @@ void InitializeRuntimeFloatScale1402()
     runtimeInitializationFloat3492 = runtimeInitializationFloat1801 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f9db90
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | FalloutAudio.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1403()
 {
     runtimeInitializationFloat3493 = runtimeInitializationFloat516 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f9de50
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | FalloutAudio.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1404()
 {
     runtimeInitializationFloat3494 = runtimeInitializationFloat1802 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f9de70
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | FalloutAudio.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1405()
 {
     runtimeInitializationFloat3496 = runtimeInitializationFloat1802 * runtimeInitializationDouble2;
@@ -7048,11 +7228,13 @@ void InitializeRuntimeFloatScale1409()
     runtimeInitializationFloat3501 = runtimeInitializationFloat518 * runtimeInitializationDouble4;
 }
 // @fnv 0x00f9e540
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | FalloutRadio.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1410()
 {
     runtimeInitializationFloat3502 = runtimeInitializationFloat1804 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f9e560
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | FalloutRadio.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1411()
 {
     runtimeInitializationFloat3504 = runtimeInitializationFloat1804 * runtimeInitializationDouble2;
@@ -7143,11 +7325,13 @@ void InitializeRuntimeFloatScale1428()
     runtimeInitializationFloat3528 = runtimeInitializationFloat1810 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f5d5e0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | AiFormulas.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1429()
 {
     runtimeInitializationFloat2739 = runtimeInitializationFloat1570 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f5d600
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | AiFormulas.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1430()
 {
     runtimeInitializationFloat2741 = runtimeInitializationFloat1570 * runtimeInitializationDouble2;
@@ -7168,6 +7352,7 @@ void InitializeRuntimeFloatScale1433()
     runtimeInitializationFloat3529 = runtimeInitializationFloat1812 * runtimeInitializationDouble6;
 }
 // @fnv 0x00f5d820
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | CombatFormulas.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1434()
 {
     runtimeInitializationFloat2742 = runtimeInitializationFloat264 * runtimeInitializationDouble4;
@@ -7303,21 +7488,25 @@ void InitializeRuntimeFloatScale1460()
     runtimeInitializationFloat3565 = runtimeInitializationFloat530 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa04d0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | BGSSaveLoadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1461()
 {
     runtimeInitializationFloat3562 = runtimeInitializationFloat1823 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fa04f0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | BGSSaveLoadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1462()
 {
     runtimeInitializationFloat3564 = runtimeInitializationFloat1824 * runtimeInitializationDouble6;
 }
 // @fnv 0x00fa0690
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BGSSaveLoadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1463()
 {
     runtimeInitializationFloat3566 = runtimeInitializationFloat1825 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa06b0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BGSSaveLoadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1464()
 {
     runtimeInitializationFloat3568 = runtimeInitializationFloat1825 * runtimeInitializationDouble2;
@@ -7358,11 +7547,13 @@ void InitializeRuntimeFloatScale1471()
     runtimeInitializationFloat3577 = runtimeInitializationFloat533 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa0ca0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TESSaveLoadGame.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1472()
 {
     runtimeInitializationFloat3578 = runtimeInitializationFloat1828 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa0cc0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TESSaveLoadGame.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1473()
 {
     runtimeInitializationFloat3580 = runtimeInitializationFloat1828 * runtimeInitializationDouble2;
@@ -7538,11 +7729,13 @@ void InitializeRuntimeFloatScale1507()
     runtimeInitializationFloat3615 = runtimeInitializationFloat1843 * runtimeInitializationDouble2;
 }
 // @fnv 0x00fa33c0
+// pdb: `dynamic initializer for 'std::num_put<char,std::ostreambuf_iterator<char,std::char_traits<char> > >::id'' | Main.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1508()
 {
     runtimeInitializationFloat3623 = runtimeInitializationFloat1844 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa33e0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | Main.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1509()
 {
     runtimeInitializationFloat3625 = runtimeInitializationFloat1844 * runtimeInitializationDouble2;
@@ -7553,21 +7746,25 @@ void InitializeRuntimeFloatScale1510()
     runtimeInitializationFloat3626 = runtimeInitializationFloat541 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa3670
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | MemoryLevelManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1511()
 {
     runtimeInitializationFloat3627 = runtimeInitializationFloat1845 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa3690
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | MemoryLevelManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1512()
 {
     runtimeInitializationFloat3629 = runtimeInitializationFloat1845 * runtimeInitializationDouble2;
 }
 // @fnv 0x00f65010
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | CombatFormulas.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1513()
 {
     runtimeInitializationFloat2743 = runtimeInitializationFloat1571 * runtimeInitializationDouble1;
 }
 // @fnv 0x00f65030
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | CombatFormulas.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1514()
 {
     runtimeInitializationFloat2744 = runtimeInitializationFloat1571 * runtimeInitializationDouble2;
@@ -7578,11 +7775,13 @@ void InitializeRuntimeFloatScale1515()
     runtimeInitializationFloat3630 = runtimeInitializationFloat542 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa38f0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | SceneGraph.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1516()
 {
     runtimeInitializationFloat3631 = runtimeInitializationFloat1846 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa3910
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | SceneGraph.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1517()
 {
     runtimeInitializationFloat3633 = runtimeInitializationFloat1846 * runtimeInitializationDouble2;
@@ -7623,21 +7822,25 @@ void InitializeRuntimeFloatScale1524()
     runtimeInitializationFloat3645 = runtimeInitializationFloat545 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa3f60
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | TaskQueueInterface.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1525()
 {
     runtimeInitializationFloat3642 = runtimeInitializationFloat1849 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fa3f80
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | TaskQueueInterface.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1526()
 {
     runtimeInitializationFloat3644 = runtimeInitializationFloat1850 * runtimeInitializationDouble6;
 }
 // @fnv 0x00fa4040
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | TaskQueueInterface.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1527()
 {
     runtimeInitializationFloat3646 = runtimeInitializationFloat1851 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa4060
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | TaskQueueInterface.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1528()
 {
     runtimeInitializationFloat3650 = runtimeInitializationFloat1851 * runtimeInitializationDouble2;
@@ -7648,11 +7851,13 @@ void InitializeRuntimeFloatScale1529()
     runtimeInitializationFloat3652 = runtimeInitializationFloat546 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa42c0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | Actor.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1530()
 {
     runtimeInitializationFloat3649 = runtimeInitializationFloat1852 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fa42e0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | Actor.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1531()
 {
     runtimeInitializationFloat3651 = runtimeInitializationFloat1853 * runtimeInitializationDouble6;
@@ -7748,21 +7953,25 @@ void InitializeRuntimeFloatScale1549()
     runtimeInitializationFloat3677 = runtimeInitializationFloat550 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa5310
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | AILinearTaskThreadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1550()
 {
     runtimeInitializationFloat3674 = runtimeInitializationFloat1861 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fa5330
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | AILinearTaskThreadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1551()
 {
     runtimeInitializationFloat3676 = runtimeInitializationFloat1862 * runtimeInitializationDouble6;
 }
 // @fnv 0x00fa53f0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | AILinearTaskThreadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1552()
 {
     runtimeInitializationFloat3678 = runtimeInitializationFloat1863 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa5410
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | AILinearTaskThreadManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1553()
 {
     runtimeInitializationFloat3680 = runtimeInitializationFloat1863 * runtimeInitializationDouble2;
@@ -7848,11 +8057,13 @@ void InitializeRuntimeFloatScale1569()
     runtimeInitializationFloat3701 = runtimeInitializationFloat556 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa6270
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | BSPlayerDistanceCheckController.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1570()
 {
     runtimeInitializationFloat3702 = runtimeInitializationFloat1869 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa6290
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | BSPlayerDistanceCheckController.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1571()
 {
     runtimeInitializationFloat3703 = runtimeInitializationFloat1869 * runtimeInitializationDouble2;
@@ -8023,56 +8234,67 @@ void InitializeRuntimeFloatScale1604()
     runtimeInitializationFloat3744 = runtimeInitializationFloat1881 * runtimeInitializationDouble2;
 }
 // @fnv 0x00fa7990
+// pdb: `dynamic initializer for 'NiStepFloatKeyregisterloaderreturn'' | LowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1605()
 {
     runtimeInitializationFloat3746 = runtimeInitializationFloat565 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa79d0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | LowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1606()
 {
     runtimeInitializationFloat3743 = runtimeInitializationFloat1882 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fa79f0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | LowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1607()
 {
     runtimeInitializationFloat3745 = runtimeInitializationFloat1883 * runtimeInitializationDouble6;
 }
 // @fnv 0x00fa7a70
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | LowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1608()
 {
     runtimeInitializationFloat3747 = runtimeInitializationFloat1884 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa7a90
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | LowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1609()
 {
     runtimeInitializationFloat3749 = runtimeInitializationFloat1884 * runtimeInitializationDouble2;
 }
 // @fnv 0x00fa7cb0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | MiddleHighProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1610()
 {
     runtimeInitializationFloat3750 = runtimeInitializationFloat566 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa7dc0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | MiddleHighProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1611()
 {
     runtimeInitializationFloat3751 = runtimeInitializationFloat1885 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa7de0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | MiddleHighProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1612()
 {
     runtimeInitializationFloat3753 = runtimeInitializationFloat1885 * runtimeInitializationDouble2;
 }
 // @fnv 0x00fa8000
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | MiddleLowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1613()
 {
     runtimeInitializationFloat3754 = runtimeInitializationFloat567 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa8040
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | MiddleLowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1614()
 {
     runtimeInitializationFloat3755 = runtimeInitializationFloat1886 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa8060
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | MiddleLowProcess.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1615()
 {
     runtimeInitializationFloat3759 = runtimeInitializationFloat1886 * runtimeInitializationDouble2;
@@ -8083,11 +8305,13 @@ void InitializeRuntimeFloatScale1616()
     runtimeInitializationFloat3761 = runtimeInitializationFloat568 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa82c0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | MobileObject.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1617()
 {
     runtimeInitializationFloat3758 = runtimeInitializationFloat1887 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fa82e0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | MobileObject.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1618()
 {
     runtimeInitializationFloat3760 = runtimeInitializationFloat1888 * runtimeInitializationDouble6;
@@ -8118,21 +8342,25 @@ void InitializeRuntimeFloatScale1623()
     runtimeInitializationFloat3770 = runtimeInitializationFloat569 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa86a0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | PlayerCharacter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1624()
 {
     runtimeInitializationFloat3767 = runtimeInitializationFloat1891 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fa86c0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | PlayerCharacter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1625()
 {
     runtimeInitializationFloat3769 = runtimeInitializationFloat1892 * runtimeInitializationDouble6;
 }
 // @fnv 0x00fa9280
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | PlayerCharacter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1626()
 {
     runtimeInitializationFloat3771 = runtimeInitializationFloat1893 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa92a0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | PlayerCharacter.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1627()
 {
     runtimeInitializationFloat3773 = runtimeInitializationFloat1893 * runtimeInitializationDouble2;
@@ -8158,21 +8386,25 @@ void InitializeRuntimeFloatScale1631()
     runtimeInitializationFloat3781 = runtimeInitializationFloat571 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fa9760
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | ProcessLists.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1632()
 {
     runtimeInitializationFloat3778 = runtimeInitializationFloat1895 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fa9780
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | ProcessLists.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1633()
 {
     runtimeInitializationFloat3780 = runtimeInitializationFloat1896 * runtimeInitializationDouble6;
 }
 // @fnv 0x00fa98b0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | ProcessLists.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1634()
 {
     runtimeInitializationFloat3782 = runtimeInitializationFloat1897 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fa98d0
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | ProcessLists.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1635()
 {
     runtimeInitializationFloat3784 = runtimeInitializationFloat1897 * runtimeInitializationDouble2;
@@ -8253,21 +8485,25 @@ void InitializeRuntimeFloatScale1650()
     runtimeInitializationFloat3807 = runtimeInitializationFloat576 * runtimeInitializationDouble4;
 }
 // @fnv 0x00faa520
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | CombatController.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1651()
 {
     runtimeInitializationFloat3804 = runtimeInitializationFloat1904 * runtimeInitializationDouble5;
 }
 // @fnv 0x00faa540
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | CombatController.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1652()
 {
     runtimeInitializationFloat3806 = runtimeInitializationFloat1905 * runtimeInitializationDouble6;
 }
 // @fnv 0x00faa640
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | CombatController.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1653()
 {
     runtimeInitializationFloat3808 = runtimeInitializationFloat1906 * runtimeInitializationDouble1;
 }
 // @fnv 0x00faa660
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | CombatController.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1654()
 {
     runtimeInitializationFloat3812 = runtimeInitializationFloat1906 * runtimeInitializationDouble2;
@@ -8303,21 +8539,25 @@ void InitializeRuntimeFloatScale1660()
     runtimeInitializationFloat3821 = runtimeInitializationFloat578 * runtimeInitializationDouble4;
 }
 // @fnv 0x00faac70
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | CombatDialogueManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1661()
 {
     runtimeInitializationFloat3818 = runtimeInitializationFloat1910 * runtimeInitializationDouble5;
 }
 // @fnv 0x00faac90
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | CombatDialogueManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1662()
 {
     runtimeInitializationFloat3820 = runtimeInitializationFloat1911 * runtimeInitializationDouble6;
 }
 // @fnv 0x00faace0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | CombatDialogueManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1663()
 {
     runtimeInitializationFloat3822 = runtimeInitializationFloat1912 * runtimeInitializationDouble1;
 }
 // @fnv 0x00faad00
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | CombatDialogueManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1664()
 {
     runtimeInitializationFloat3823 = runtimeInitializationFloat1912 * runtimeInitializationDouble2;
@@ -8348,11 +8588,13 @@ void InitializeRuntimeFloatScale1669()
     runtimeInitializationFloat3830 = runtimeInitializationFloat579 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fab130
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | CombatGroup.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1670()
 {
     runtimeInitializationFloat3831 = runtimeInitializationFloat1916 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fab150
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | CombatGroup.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1671()
 {
     runtimeInitializationFloat3835 = runtimeInitializationFloat1916 * runtimeInitializationDouble2;
@@ -8363,11 +8605,13 @@ void InitializeRuntimeFloatScale1672()
     runtimeInitializationFloat3837 = runtimeInitializationFloat580 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fab3b0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | CombatGroupStrategy.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1673()
 {
     runtimeInitializationFloat3834 = runtimeInitializationFloat1917 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fab3d0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | CombatGroupStrategy.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1674()
 {
     runtimeInitializationFloat3836 = runtimeInitializationFloat1918 * runtimeInitializationDouble6;
@@ -8388,21 +8632,25 @@ void InitializeRuntimeFloatScale1677()
     runtimeInitializationFloat3845 = runtimeInitializationFloat1920 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fab6a0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | CombatManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1678()
 {
     runtimeInitializationFloat3842 = runtimeInitializationFloat1921 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fab6c0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | CombatManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1679()
 {
     runtimeInitializationFloat3844 = runtimeInitializationFloat1922 * runtimeInitializationDouble6;
 }
 // @fnv 0x00fab710
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | CombatManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1680()
 {
     runtimeInitializationFloat3846 = runtimeInitializationFloat1923 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fab730
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | CombatManager.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1681()
 {
     runtimeInitializationFloat3847 = runtimeInitializationFloat1923 * runtimeInitializationDouble2;
@@ -8453,11 +8701,13 @@ void InitializeRuntimeFloatScale1690()
     runtimeInitializationFloat3859 = runtimeInitializationFloat1929 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fabd30
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | CombatState.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1691()
 {
     runtimeInitializationFloat3860 = runtimeInitializationFloat1930 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fabd50
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | CombatState.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1692()
 {
     runtimeInitializationFloat3863 = runtimeInitializationFloat1930 * runtimeInitializationDouble2;
@@ -8648,16 +8898,19 @@ void InitializeRuntimeFloatScale1729()
     runtimeInitializationFloat3923 = runtimeInitializationFloat1955 * runtimeInitializationDouble2;
 }
 // @fnv 0x00fadbb0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | Projectile.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1730()
 {
     runtimeInitializationFloat3924 = runtimeInitializationFloat1956 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fadc60
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | Projectile.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1731()
 {
     runtimeInitializationFloat3925 = runtimeInitializationFloat1957 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fadc80
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | Projectile.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1732()
 {
     runtimeInitializationFloat3928 = runtimeInitializationFloat1957 * runtimeInitializationDouble2;
@@ -8683,21 +8936,25 @@ void InitializeRuntimeFloatScale1736()
     runtimeInitializationFloat3937 = runtimeInitializationFloat1960 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fae140
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | VATS.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1737()
 {
     runtimeInitializationFloat3934 = runtimeInitializationFloat1961 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fae160
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | VATS.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1738()
 {
     runtimeInitializationFloat3936 = runtimeInitializationFloat1962 * runtimeInitializationDouble6;
 }
 // @fnv 0x00fae320
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | VATS.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1739()
 {
     runtimeInitializationFloat3938 = runtimeInitializationFloat1963 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fae340
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | VATS.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1740()
 {
     runtimeInitializationFloat3941 = runtimeInitializationFloat1963 * runtimeInitializationDouble2;
@@ -9023,21 +9280,25 @@ void InitializeRuntimeFloatScale1804()
     runtimeInitializationFloat4047 = runtimeInitializationFloat2012 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fb0cc0
+// pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | DetailedActorPathHandler.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1805()
 {
     runtimeInitializationFloat4044 = runtimeInitializationFloat2013 * runtimeInitializationDouble5;
 }
 // @fnv 0x00fb0ce0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | DetailedActorPathHandler.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1806()
 {
     runtimeInitializationFloat4046 = runtimeInitializationFloat2014 * runtimeInitializationDouble6;
 }
 // @fnv 0x00fb10e0
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | DetailedActorPathHandler.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1807()
 {
     runtimeInitializationFloat4048 = runtimeInitializationFloat2015 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fb1100
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | DetailedActorPathHandler.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1808()
 {
     runtimeInitializationFloat4051 = runtimeInitializationFloat2015 * runtimeInitializationDouble2;
@@ -9248,16 +9509,19 @@ void InitializeRuntimeFloatScale1849()
     runtimeInitializationFloat4118 = runtimeInitializationFloat2045 * runtimeInitializationDouble2;
 }
 // @fnv 0x00fb2ec0
+// pdb: `dynamic initializer for 'NiAnimationSDMObject'' | SpectatorPackage.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1850()
 {
     runtimeInitializationFloat4119 = runtimeInitializationFloat2046 * runtimeInitializationDouble4;
 }
 // @fnv 0x00fb2f10
+// pdb: `dynamic initializer for 'std::codecvt<char,char,int>::id'' | SpectatorPackage.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1851()
 {
     runtimeInitializationFloat4120 = runtimeInitializationFloat2047 * runtimeInitializationDouble1;
 }
 // @fnv 0x00fb2f30
+// pdb: `dynamic initializer for 'std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > >::id'' | SpectatorPackage.obj | debug, object-file run extension, low
 void InitializeRuntimeFloatScale1852()
 {
     runtimeInitializationFloat4123 = runtimeInitializationFloat2047 * runtimeInitializationDouble2;
@@ -9757,3 +10021,1956 @@ void InitializeRuntimeFloatScale1951()
 {
     runtimeInitializationFloat4222 = runtimeInitializationFloat2087 * runtimeInitializationDouble2;
 }
+
+// ---- data these initializers set at startup: zero until they run, as in the original's .bss ----
+float runtimeInitializationFloat581;  // 0x011c3188
+float runtimeInitializationFloat582;  // 0x011c3194
+float runtimeInitializationFloat583;  // 0x011c31a0
+float runtimeInitializationFloat584;  // 0x011c31ac
+float runtimeInitializationFloat585;  // 0x011c31b8
+float runtimeInitializationFloat586;  // 0x011c31c4
+float runtimeInitializationFloat587;  // 0x011c31c8
+float runtimeInitializationFloat588;  // 0x011c31d4
+float runtimeInitializationFloat589;  // 0x011c31d8
+float runtimeInitializationFloat590;  // 0x011c31e4
+float runtimeInitializationFloat591;  // 0x011c31ec
+float runtimeInitializationFloat593;  // 0x011c32a8
+float runtimeInitializationFloat594;  // 0x011c32d0
+float runtimeInitializationFloat595;  // 0x011c333c
+float runtimeInitializationFloat597;  // 0x011c3380
+float runtimeInitializationFloat598;  // 0x011c33a8
+float runtimeInitializationFloat599;  // 0x011c33e4
+float runtimeInitializationFloat600;  // 0x011c33f0
+float runtimeInitializationFloat601;  // 0x011c33f8
+float runtimeInitializationFloat602;  // 0x011c340c
+float runtimeInitializationFloat603;  // 0x011c3414
+float runtimeInitializationFloat604;  // 0x011c3420
+float runtimeInitializationFloat605;  // 0x011c3424
+float runtimeInitializationFloat606;  // 0x011c3430
+float runtimeInitializationFloat607;  // 0x011c343c
+float runtimeInitializationFloat609;  // 0x011c34b0
+float runtimeInitializationFloat610;  // 0x011c34e4
+float runtimeInitializationFloat611;  // 0x011c3510
+float runtimeInitializationFloat612;  // 0x011c351c
+float runtimeInitializationFloat613;  // 0x011c3520
+float runtimeInitializationFloat614;  // 0x011c352c
+float runtimeInitializationFloat615;  // 0x011c3590
+float runtimeInitializationFloat617;  // 0x011c3700
+float runtimeInitializationFloat618;  // 0x011c3788
+float runtimeInitializationFloat619;  // 0x011c3824
+float runtimeInitializationFloat621;  // 0x011c385c
+float runtimeInitializationFloat622;  // 0x011c3878
+float runtimeInitializationFloat623;  // 0x011c3898
+float runtimeInitializationFloat624;  // 0x011c38a4
+float runtimeInitializationFloat625;  // 0x011c38ac
+float runtimeInitializationFloat627;  // 0x011c38c0
+float runtimeInitializationFloat628;  // 0x011c38c4
+float runtimeInitializationFloat629;  // 0x011c38e8
+float runtimeInitializationFloat631;  // 0x011c3944
+float runtimeInitializationFloat632;  // 0x011c3948
+float runtimeInitializationFloat633;  // 0x011c394c
+float runtimeInitializationFloat634;  // 0x011c3968
+float runtimeInitializationFloat635;  // 0x011c398c
+float runtimeInitializationFloat637;  // 0x011c3a3c
+float runtimeInitializationFloat638;  // 0x011c3aa0
+float runtimeInitializationFloat639;  // 0x011c3acc
+float runtimeInitializationFloat640;  // 0x011c3ad8
+float runtimeInitializationFloat641;  // 0x011c3ae0
+float runtimeInitializationFloat643;  // 0x011c3b10
+float runtimeInitializationFloat644;  // 0x011c3b14
+float runtimeInitializationFloat645;  // 0x011c3b1c
+float runtimeInitializationFloat647;  // 0x011c3b30
+float runtimeInitializationFloat648;  // 0x011c3b34
+float runtimeInitializationFloat649;  // 0x011c3b40
+float runtimeInitializationFloat651;  // 0x011c3ba8
+float runtimeInitializationFloat652;  // 0x011c3bd0
+float runtimeInitializationFloat653;  // 0x011c3c1c
+float runtimeInitializationFloat655;  // 0x011c3d6c
+float runtimeInitializationFloat656;  // 0x011c3d70
+float runtimeInitializationFloat657;  // 0x011c3d74
+float runtimeInitializationFloat658;  // 0x011c3e08
+float runtimeInitializationFloat659;  // 0x011c3f48
+float runtimeInitializationFloat661;  // 0x011c3fc0
+float runtimeInitializationFloat662;  // 0x011c3fc4
+float runtimeInitializationFloat663;  // 0x011c3fc8
+float runtimeInitializationFloat664;  // 0x011c3ff0
+float runtimeInitializationFloat665;  // 0x011c40b8
+float runtimeInitializationFloat666;  // 0x011c40c4
+float runtimeInitializationFloat667;  // 0x011c40cc
+float runtimeInitializationFloat668;  // 0x011c40d0
+float runtimeInitializationFloat669;  // 0x011c40d8
+float runtimeInitializationFloat670;  // 0x011c40dc
+float runtimeInitializationFloat671;  // 0x011c40e0
+float runtimeInitializationFloat672;  // 0x011c40e4
+float runtimeInitializationFloat673;  // 0x011c40f0
+float runtimeInitializationFloat675;  // 0x011c413c
+float runtimeInitializationFloat676;  // 0x011c4140
+float runtimeInitializationFloat677;  // 0x011c4144
+float runtimeInitializationFloat678;  // 0x011c4160
+float runtimeInitializationFloat679;  // 0x011c4b8c
+float runtimeInitializationFloat680;  // 0x011c4b98
+float runtimeInitializationFloat681;  // 0x011c4ba8
+float runtimeInitializationFloat683;  // 0x011c4be0
+float runtimeInitializationFloat684;  // 0x011c4bfc
+float runtimeInitializationFloat685;  // 0x011c4c1c
+float runtimeInitializationFloat686;  // 0x011c4c28
+float runtimeInitializationFloat687;  // 0x011c4c30
+float runtimeInitializationFloat689;  // 0x011c4c78
+float runtimeInitializationFloat690;  // 0x011c4c7c
+float runtimeInitializationFloat691;  // 0x011c4c80
+float runtimeInitializationFloat692;  // 0x011c4c9c
+float runtimeInitializationFloat693;  // 0x011c4cbc
+float runtimeInitializationFloat694;  // 0x011c4cc0
+float runtimeInitializationFloat695;  // 0x011c4cc8
+float runtimeInitializationFloat697;  // 0x011c4d00
+float runtimeInitializationFloat698;  // 0x011c4d1c
+float runtimeInitializationFloat699;  // 0x011c4d3c
+float runtimeInitializationFloat700;  // 0x011c4d40
+float runtimeInitializationFloat701;  // 0x011c4d44
+float runtimeInitializationFloat702;  // 0x011c4d50
+float runtimeInitializationFloat703;  // 0x011c4d58
+float runtimeInitializationFloat704;  // 0x011c4d5c
+float runtimeInitializationFloat705;  // 0x011c4d78
+float runtimeInitializationFloat707;  // 0x011c5008
+float runtimeInitializationFloat708;  // 0x011c515c
+float runtimeInitializationFloat709;  // 0x011c52c4
+float runtimeInitializationFloat711;  // 0x011c532c
+float runtimeInitializationFloat712;  // 0x011c5360
+float runtimeInitializationFloat713;  // 0x011c5380
+float runtimeInitializationFloat714;  // 0x011c538c
+float runtimeInitializationFloat715;  // 0x011c5390
+float runtimeInitializationFloat716;  // 0x011c5394
+float runtimeInitializationFloat717;  // 0x011c5398
+float runtimeInitializationFloat718;  // 0x011c539c
+float runtimeInitializationFloat719;  // 0x011c53a4
+float runtimeInitializationFloat721;  // 0x011c53dc
+float runtimeInitializationFloat722;  // 0x011c53f8
+float runtimeInitializationFloat723;  // 0x011c541c
+float runtimeInitializationFloat725;  // 0x011c5454
+float runtimeInitializationFloat726;  // 0x011c5470
+float runtimeInitializationFloat727;  // 0x011c5494
+float runtimeInitializationFloat728;  // 0x011c54a0
+float runtimeInitializationFloat729;  // 0x011c54a4
+float runtimeInitializationFloat730;  // 0x011c54b0
+float runtimeInitializationFloat731;  // 0x011c54d4
+float runtimeInitializationFloat733;  // 0x011c54e8
+float runtimeInitializationFloat734;  // 0x011c54ec
+float runtimeInitializationFloat735;  // 0x011c54f8
+float runtimeInitializationFloat736;  // 0x011c54fc
+float runtimeInitializationFloat737;  // 0x011c5504
+float runtimeInitializationFloat738;  // 0x011c5508
+float runtimeInitializationFloat739;  // 0x011c550c
+float runtimeInitializationFloat740;  // 0x011c5510
+float runtimeInitializationFloat741;  // 0x011c5514
+float runtimeInitializationFloat742;  // 0x011c5518
+float runtimeInitializationFloat743;  // 0x011c551c
+float runtimeInitializationFloat744;  // 0x011c5520
+float runtimeInitializationFloat745;  // 0x011c5530
+float runtimeInitializationFloat747;  // 0x011c5544
+float runtimeInitializationFloat748;  // 0x011c5548
+float runtimeInitializationFloat749;  // 0x011c5550
+float runtimeInitializationFloat751;  // 0x011c5570
+float runtimeInitializationFloat752;  // 0x011c5580
+float runtimeInitializationFloat753;  // 0x011c5584
+float runtimeInitializationFloat754;  // 0x011c5588
+float runtimeInitializationFloat755;  // 0x011c5590
+float runtimeInitializationFloat756;  // 0x011c559c
+float runtimeInitializationFloat757;  // 0x011c55a0
+float runtimeInitializationFloat758;  // 0x011c55a4
+float runtimeInitializationFloat759;  // 0x011c55a8
+float runtimeInitializationFloat760;  // 0x011c55ac
+float runtimeInitializationFloat761;  // 0x011c55b4
+float runtimeInitializationFloat763;  // 0x011c55c8
+float runtimeInitializationFloat764;  // 0x011c55cc
+float runtimeInitializationFloat765;  // 0x011c55d0
+float runtimeInitializationFloat766;  // 0x011c55d4
+float runtimeInitializationFloat767;  // 0x011c55d8
+float runtimeInitializationFloat768;  // 0x011c55e4
+float runtimeInitializationFloat769;  // 0x011c55e8
+float runtimeInitializationFloat770;  // 0x011c55ec
+float runtimeInitializationFloat771;  // 0x011c55f4
+float runtimeInitializationFloat772;  // 0x011c5600
+float runtimeInitializationFloat773;  // 0x011c5604
+float runtimeInitializationFloat774;  // 0x011c5608
+float runtimeInitializationFloat775;  // 0x011c560c
+float runtimeInitializationFloat776;  // 0x011c5610
+float runtimeInitializationFloat777;  // 0x011c5614
+float runtimeInitializationFloat778;  // 0x011c5618
+float runtimeInitializationFloat779;  // 0x011c5620
+float runtimeInitializationFloat781;  // 0x011c5658
+float runtimeInitializationFloat782;  // 0x011c5674
+float runtimeInitializationFloat783;  // 0x011c5698
+float runtimeInitializationFloat785;  // 0x011c56ac
+float runtimeInitializationFloat786;  // 0x011c56b0
+float runtimeInitializationFloat787;  // 0x011c56b4
+float runtimeInitializationFloat788;  // 0x011c56b8
+float runtimeInitializationFloat789;  // 0x011c56bc
+float runtimeInitializationFloat790;  // 0x011c56c8
+float runtimeInitializationFloat791;  // 0x011c56d0
+float runtimeInitializationFloat792;  // 0x011c56dc
+float runtimeInitializationFloat793;  // 0x011c56ec
+float runtimeInitializationFloat795;  // 0x011c5760
+float runtimeInitializationFloat796;  // 0x011c5788
+float runtimeInitializationFloat797;  // 0x011c57b4
+float runtimeInitializationFloat799;  // 0x011c57cc
+float runtimeInitializationFloat800;  // 0x011c57d0
+float runtimeInitializationFloat801;  // 0x011c57d4
+float runtimeInitializationFloat802;  // 0x011c57d8
+float runtimeInitializationFloat803;  // 0x011c5808
+float runtimeInitializationFloat805;  // 0x011c58b8
+float runtimeInitializationFloat806;  // 0x011c58fc
+float runtimeInitializationFloat807;  // 0x011c592c
+float runtimeInitializationFloat808;  // 0x011c5938
+float runtimeInitializationFloat809;  // 0x011c5960
+float runtimeInitializationFloat811;  // 0x011c5b38
+float runtimeInitializationFloat812;  // 0x011c5bc8
+float runtimeInitializationFloat813;  // 0x011c5c90
+float runtimeInitializationFloat815;  // 0x011c5ca4
+float runtimeInitializationFloat816;  // 0x011c5ca8
+float runtimeInitializationFloat817;  // 0x011c5cb8
+float runtimeInitializationFloat819;  // 0x011c5f00
+float runtimeInitializationFloat820;  // 0x011c5f1c
+float runtimeInitializationFloat821;  // 0x011c5f44
+float runtimeInitializationFloat822;  // 0x011c5f50
+float runtimeInitializationFloat823;  // 0x011c5f5c
+float runtimeInitializationFloat824;  // 0x011c5f70
+float runtimeInitializationFloat825;  // 0x011c627c
+float runtimeInitializationFloat827;  // 0x011c62d8
+float runtimeInitializationFloat828;  // 0x011c62f4
+float runtimeInitializationFloat829;  // 0x011c6398
+float runtimeInitializationFloat830;  // 0x011c63a4
+float runtimeInitializationFloat831;  // 0x011c63ac
+float runtimeInitializationFloat833;  // 0x011c63f0
+float runtimeInitializationFloat834;  // 0x011c640c
+float runtimeInitializationFloat835;  // 0x011c644c
+float runtimeInitializationFloat837;  // 0x011c6490
+float runtimeInitializationFloat838;  // 0x011c64b8
+float runtimeInitializationFloat839;  // 0x011c6514
+float runtimeInitializationFloat840;  // 0x011c6544
+float runtimeInitializationFloat841;  // 0x011c6dfc
+float runtimeInitializationFloat842;  // 0x011c6e0c
+float runtimeInitializationFloat843;  // 0x011c6f1c
+float runtimeInitializationFloat845;  // 0x011c6f54
+float runtimeInitializationFloat846;  // 0x011c6f70
+float runtimeInitializationFloat847;  // 0x011c6f94
+float runtimeInitializationFloat849;  // 0x011c6fa8
+float runtimeInitializationFloat850;  // 0x011c6fac
+float runtimeInitializationFloat851;  // 0x011c70fc
+float runtimeInitializationFloat853;  // 0x011c751c
+float runtimeInitializationFloat854;  // 0x011c767c
+float runtimeInitializationFloat2133;  // 0x011c77f0
+float runtimeInitializationFloat2134;  // 0x011c7818
+float runtimeInitializationFloat2135;  // 0x011c7838
+float runtimeInitializationFloat2136;  // 0x011c785c
+float runtimeInitializationFloat2137;  // 0x011c7a78
+float runtimeInitializationFloat2139;  // 0x011c7be4
+float runtimeInitializationFloat2140;  // 0x011c7c9c
+float runtimeInitializationFloat2141;  // 0x011c7d28
+float runtimeInitializationFloat2142;  // 0x011c7d3c
+float runtimeInitializationFloat2143;  // 0x011c7d44
+float runtimeInitializationFloat2145;  // 0x011c7d84
+float runtimeInitializationFloat2146;  // 0x011c7da0
+float runtimeInitializationFloat2147;  // 0x011c7dc4
+float runtimeInitializationFloat2149;  // 0x011c7ddc
+float runtimeInitializationFloat2150;  // 0x011c7de8
+float runtimeInitializationFloat2152;  // 0x011c7e20
+float runtimeInitializationFloat2153;  // 0x011c7e3c
+float runtimeInitializationFloat2154;  // 0x011c7e5c
+float runtimeInitializationFloat2155;  // 0x011c7e60
+float runtimeInitializationFloat2156;  // 0x011c7e68
+float runtimeInitializationFloat2157;  // 0x011c7e6c
+float runtimeInitializationFloat2158;  // 0x011c7e74
+float runtimeInitializationFloat2160;  // 0x011c7eac
+float runtimeInitializationFloat2161;  // 0x011c7ec8
+float runtimeInitializationFloat2162;  // 0x011c7eec
+float runtimeInitializationFloat2164;  // 0x011c7f04
+float runtimeInitializationFloat2165;  // 0x011c7f08
+float runtimeInitializationFloat2166;  // 0x011c7f14
+float runtimeInitializationFloat2167;  // 0x011c7f18
+float runtimeInitializationFloat2168;  // 0x011c7f1c
+float runtimeInitializationFloat2169;  // 0x011c7f20
+float runtimeInitializationFloat2170;  // 0x011c7f28
+float runtimeInitializationFloat2171;  // 0x011c7f34
+float runtimeInitializationFloat2172;  // 0x011c7f38
+float runtimeInitializationFloat2173;  // 0x011c7f44
+float runtimeInitializationFloat2174;  // 0x011c7f48
+float runtimeInitializationFloat2175;  // 0x011c7f4c
+float runtimeInitializationFloat2176;  // 0x011c7f54
+float runtimeInitializationFloat2178;  // 0x011c7f68
+float runtimeInitializationFloat2179;  // 0x011c7f6c
+float runtimeInitializationFloat2180;  // 0x011c7f74
+float runtimeInitializationFloat2181;  // 0x011c7f78
+float runtimeInitializationFloat2182;  // 0x011c7fcc
+float runtimeInitializationFloat2183;  // 0x011c7fd0
+float runtimeInitializationFloat2184;  // 0x011c7fd4
+float runtimeInitializationFloat2185;  // 0x011c7fe0
+float runtimeInitializationFloat2186;  // 0x011c7fe8
+float runtimeInitializationFloat2188;  // 0x011c7ffc
+float runtimeInitializationFloat2189;  // 0x011c8000
+float runtimeInitializationFloat2190;  // 0x011c8008
+float runtimeInitializationFloat2191;  // 0x011c8014
+float runtimeInitializationFloat2192;  // 0x011c8018
+float runtimeInitializationFloat2193;  // 0x011c8024
+float runtimeInitializationFloat2194;  // 0x011c802c
+float runtimeInitializationFloat2196;  // 0x011c8040
+float runtimeInitializationFloat2197;  // 0x011c8044
+float runtimeInitializationFloat2198;  // 0x011c804c
+float runtimeInitializationFloat2199;  // 0x011c8050
+float runtimeInitializationFloat2200;  // 0x011c805c
+float runtimeInitializationFloat2201;  // 0x011c8068
+float runtimeInitializationFloat2202;  // 0x011c8078
+float runtimeInitializationFloat2204;  // 0x011c808c
+float runtimeInitializationFloat2205;  // 0x011c8090
+float runtimeInitializationFloat2206;  // 0x011c8098
+float runtimeInitializationFloat2208;  // 0x011c80d0
+float runtimeInitializationFloat2209;  // 0x011c80ec
+float runtimeInitializationFloat2210;  // 0x011c8110
+float runtimeInitializationFloat2212;  // 0x011c8124
+float runtimeInitializationFloat2213;  // 0x011c812c
+float runtimeInitializationFloat2214;  // 0x011c8134
+float runtimeInitializationFloat2215;  // 0x011c8138
+float runtimeInitializationFloat2216;  // 0x011c8140
+float runtimeInitializationFloat2218;  // 0x011c8178
+float runtimeInitializationFloat2219;  // 0x011c8194
+float runtimeInitializationFloat2220;  // 0x011c81b8
+float runtimeInitializationFloat2222;  // 0x011c81f0
+float runtimeInitializationFloat2223;  // 0x011c820c
+float runtimeInitializationFloat2224;  // 0x011c822c
+float runtimeInitializationFloat2225;  // 0x011c8230
+float runtimeInitializationFloat2226;  // 0x011c8238
+float runtimeInitializationFloat2229;  // 0x011c827c
+float runtimeInitializationFloat2230;  // 0x011c8280
+float runtimeInitializationFloat2231;  // 0x011c8284
+float runtimeInitializationFloat2232;  // 0x011c82a0
+float runtimeInitializationFloat2233;  // 0x011c82c4
+float runtimeInitializationFloat2235;  // 0x011c8344
+float runtimeInitializationFloat2236;  // 0x011c8378
+float runtimeInitializationFloat2237;  // 0x011c83dc
+float runtimeInitializationFloat2239;  // 0x011c8414
+float runtimeInitializationFloat2240;  // 0x011c8430
+float runtimeInitializationFloat2241;  // 0x011c8454
+float runtimeInitializationFloat2243;  // 0x011c8468
+float runtimeInitializationFloat2244;  // 0x011c8478
+float runtimeInitializationFloat2245;  // 0x011c8480
+float runtimeInitializationFloat2247;  // 0x011c8494
+float runtimeInitializationFloat2248;  // 0x011c8498
+float runtimeInitializationFloat2249;  // 0x011c84a0
+float runtimeInitializationFloat2251;  // 0x011c84b4
+float runtimeInitializationFloat2252;  // 0x011c84b8
+float runtimeInitializationFloat2253;  // 0x011c84c0
+float runtimeInitializationFloat2255;  // 0x011c84f8
+float runtimeInitializationFloat2256;  // 0x011c8514
+float runtimeInitializationFloat2257;  // 0x011c8538
+float runtimeInitializationFloat2259;  // 0x011c857c
+float runtimeInitializationFloat2260;  // 0x011c85a4
+float runtimeInitializationFloat2261;  // 0x011c85e0
+float runtimeInitializationFloat2263;  // 0x011c8a2c
+float runtimeInitializationFloat2264;  // 0x011c8c40
+float runtimeInitializationFloat2265;  // 0x011c8dbc
+float runtimeInitializationFloat2266;  // 0x011c8dc8
+float runtimeInitializationFloat2267;  // 0x011c8dd8
+float runtimeInitializationFloat2268;  // 0x011c8ddc
+float runtimeInitializationFloat2269;  // 0x011c8de4
+float runtimeInitializationFloat2271;  // 0x011c8e28
+float runtimeInitializationFloat2272;  // 0x011c8e44
+float runtimeInitializationFloat2273;  // 0x011c8e6c
+float runtimeInitializationFloat2275;  // 0x011c8ea4
+float runtimeInitializationFloat2276;  // 0x011c8ec0
+float runtimeInitializationFloat2277;  // 0x011c8ef4
+float runtimeInitializationFloat2279;  // 0x011c8f14
+float runtimeInitializationFloat2280;  // 0x011c8f18
+float runtimeInitializationFloat2281;  // 0x011c8f24
+float runtimeInitializationFloat2283;  // 0x011c8f5c
+float runtimeInitializationFloat2284;  // 0x011c8f78
+float runtimeInitializationFloat2285;  // 0x011c8fa4
+float runtimeInitializationFloat2287;  // 0x011c9018
+float runtimeInitializationFloat2288;  // 0x011c904c
+float runtimeInitializationFloat2289;  // 0x011c90b0
+float runtimeInitializationFloat2291;  // 0x011c90e8
+float runtimeInitializationFloat2292;  // 0x011c9104
+float runtimeInitializationFloat2293;  // 0x011c9134
+float runtimeInitializationFloat2295;  // 0x011c916c
+float runtimeInitializationFloat2296;  // 0x011c9188
+float runtimeInitializationFloat2297;  // 0x011c91a8
+float runtimeInitializationFloat2298;  // 0x011c91ac
+float runtimeInitializationFloat2299;  // 0x011c91b4
+float runtimeInitializationFloat2300;  // 0x011c91b8
+float runtimeInitializationFloat2301;  // 0x011c91cc
+float runtimeInitializationFloat2302;  // 0x011c922c
+float runtimeInitializationFloat2303;  // 0x011c9240
+float runtimeInitializationFloat2305;  // 0x011c9278
+float runtimeInitializationFloat2306;  // 0x011c92a0
+float runtimeInitializationFloat2307;  // 0x011c92c4
+float runtimeInitializationFloat2308;  // 0x011c92c8
+float runtimeInitializationFloat2309;  // 0x011c92d4
+float runtimeInitializationFloat2311;  // 0x011c930c
+float runtimeInitializationFloat2312;  // 0x011c9328
+float runtimeInitializationFloat2313;  // 0x011c9358
+float runtimeInitializationFloat2315;  // 0x011c93a8
+float runtimeInitializationFloat2316;  // 0x011c93d0
+float runtimeInitializationFloat2317;  // 0x011c93f0
+float runtimeInitializationFloat2319;  // 0x011c9404
+float runtimeInitializationFloat2320;  // 0x011c9408
+float runtimeInitializationFloat2321;  // 0x011c9410
+float runtimeInitializationFloat2323;  // 0x011c9424
+float runtimeInitializationFloat2324;  // 0x011c9428
+float runtimeInitializationFloat2325;  // 0x011c9430
+float runtimeInitializationFloat2327;  // 0x011c9444
+float runtimeInitializationFloat2328;  // 0x011c9448
+float runtimeInitializationFloat2329;  // 0x011c9450
+float runtimeInitializationFloat2331;  // 0x011c9464
+float runtimeInitializationFloat2332;  // 0x011c9468
+float runtimeInitializationFloat2333;  // 0x011c9470
+float runtimeInitializationFloat2335;  // 0x011c94c0
+float runtimeInitializationFloat2336;  // 0x011c94e8
+float runtimeInitializationFloat2337;  // 0x011c9524
+float runtimeInitializationFloat2339;  // 0x011c9568
+float runtimeInitializationFloat2340;  // 0x011c9584
+float runtimeInitializationFloat2341;  // 0x011c95a8
+float runtimeInitializationFloat2343;  // 0x011c95bc
+float runtimeInitializationFloat2344;  // 0x011c95c0
+float runtimeInitializationFloat2345;  // 0x011c95cc
+float runtimeInitializationFloat2348;  // 0x011c95e4
+float runtimeInitializationFloat2349;  // 0x011c95e8
+float runtimeInitializationFloat2350;  // 0x011c95ec
+float runtimeInitializationFloat2351;  // 0x011c95f0
+float runtimeInitializationFloat2352;  // 0x011c95f8
+float runtimeInitializationFloat2354;  // 0x011c960c
+float runtimeInitializationFloat2355;  // 0x011c9610
+float runtimeInitializationFloat2356;  // 0x011c961c
+float runtimeInitializationFloat2358;  // 0x011c9654
+float runtimeInitializationFloat2359;  // 0x011c967c
+float runtimeInitializationFloat2360;  // 0x011c96a0
+float runtimeInitializationFloat2362;  // 0x011c96b4
+float runtimeInitializationFloat2363;  // 0x011c96bc
+float runtimeInitializationFloat2364;  // 0x011c96c8
+float runtimeInitializationFloat2365;  // 0x011c96d4
+float runtimeInitializationFloat2366;  // 0x011c96e4
+float runtimeInitializationFloat2367;  // 0x011c96f0
+float runtimeInitializationFloat2368;  // 0x011c9710
+float runtimeInitializationFloat2370;  // 0x011c9748
+float runtimeInitializationFloat2371;  // 0x011c9e94
+float runtimeInitializationFloat2372;  // 0x011c9f10
+float runtimeInitializationFloat2374;  // 0x011c9fc4
+float runtimeInitializationFloat2375;  // 0x011c9fec
+float runtimeInitializationFloat2376;  // 0x011ca038
+float runtimeInitializationFloat2378;  // 0x011ca04c
+float runtimeInitializationFloat2379;  // 0x011ca050
+float runtimeInitializationFloat2380;  // 0x011ca058
+float runtimeInitializationFloat2382;  // 0x011ca06c
+float runtimeInitializationFloat2383;  // 0x011ca070
+float runtimeInitializationFloat2384;  // 0x011ca0a0
+float runtimeInitializationFloat2387;  // 0x011ca10c
+float runtimeInitializationFloat2388;  // 0x011ca110
+float runtimeInitializationFloat2389;  // 0x011ca114
+float runtimeInitializationFloat2390;  // 0x011ca158
+float runtimeInitializationFloat2391;  // 0x011ca290
+float runtimeInitializationFloat2394;  // 0x011ca350
+float runtimeInitializationFloat2395;  // 0x011ca354
+float runtimeInitializationFloat2396;  // 0x011ca358
+float runtimeInitializationFloat2397;  // 0x011ca3a8
+float runtimeInitializationFloat2398;  // 0x011ca448
+float runtimeInitializationFloat2400;  // 0x011ca4bc
+float runtimeInitializationFloat2401;  // 0x011ca4fc
+float runtimeInitializationFloat2402;  // 0x011ca540
+float runtimeInitializationFloat2404;  // 0x011ca584
+float runtimeInitializationFloat2405;  // 0x011ca5a0
+float runtimeInitializationFloat2406;  // 0x011ca5c4
+float runtimeInitializationFloat2407;  // 0x011ca5d0
+float runtimeInitializationFloat2408;  // 0x011ca5e0
+float runtimeInitializationFloat2409;  // 0x011ca5ec
+float runtimeInitializationFloat2410;  // 0x011ca5fc
+float runtimeInitializationFloat2412;  // 0x011ca628
+float runtimeInitializationFloat2413;  // 0x011ca638
+float runtimeInitializationFloat2414;  // 0x011ca668
+float runtimeInitializationFloat2416;  // 0x011ca6a0
+float runtimeInitializationFloat2417;  // 0x011ca6bc
+float runtimeInitializationFloat2418;  // 0x011ca6dc
+float runtimeInitializationFloat2419;  // 0x011ca6e8
+float runtimeInitializationFloat2420;  // 0x011ca6ec
+float runtimeInitializationFloat2421;  // 0x011ca6f8
+float runtimeInitializationFloat2422;  // 0x011ca708
+float runtimeInitializationFloat2424;  // 0x011ca71c
+float runtimeInitializationFloat2425;  // 0x011ca720
+float runtimeInitializationFloat2426;  // 0x011ca744
+float runtimeInitializationFloat2428;  // 0x011ca7b8
+float runtimeInitializationFloat2429;  // 0x011ca7ec
+float runtimeInitializationFloat2430;  // 0x011ca810
+float runtimeInitializationFloat2431;  // 0x011ca814
+float runtimeInitializationFloat2432;  // 0x011ca81c
+float runtimeInitializationFloat2433;  // 0x011ca828
+float runtimeInitializationFloat2434;  // 0x011ca838
+float runtimeInitializationFloat2435;  // 0x011ca844
+float runtimeInitializationFloat2436;  // 0x011ca848
+float runtimeInitializationFloat2437;  // 0x011ca84c
+float runtimeInitializationFloat2438;  // 0x011ca850
+float runtimeInitializationFloat2439;  // 0x011ca854
+float runtimeInitializationFloat2440;  // 0x011ca858
+float runtimeInitializationFloat2441;  // 0x011ca85c
+float runtimeInitializationFloat2442;  // 0x011ca86c
+float runtimeInitializationFloat2443;  // 0x011ca878
+float runtimeInitializationFloat2444;  // 0x011ca884
+float runtimeInitializationFloat2445;  // 0x011ca890
+float runtimeInitializationFloat2446;  // 0x011ca89c
+float runtimeInitializationFloat2447;  // 0x011ca8a8
+float runtimeInitializationFloat2448;  // 0x011ca8ac
+float runtimeInitializationFloat2449;  // 0x011ca8b0
+float runtimeInitializationFloat2450;  // 0x011ca8dc
+float runtimeInitializationFloat2452;  // 0x011ca8f0
+float runtimeInitializationFloat2453;  // 0x011ca8f4
+float runtimeInitializationFloat2454;  // 0x011ca8fc
+float runtimeInitializationFloat2456;  // 0x011ca934
+float runtimeInitializationFloat2457;  // 0x011ca950
+float runtimeInitializationFloat2458;  // 0x011ca974
+float runtimeInitializationFloat2460;  // 0x011ca9ac
+float runtimeInitializationFloat2461;  // 0x011ca9c8
+float runtimeInitializationFloat2462;  // 0x011caa00
+float runtimeInitializationFloat2464;  // 0x011caa38
+float runtimeInitializationFloat2465;  // 0x011caa54
+float runtimeInitializationFloat2466;  // 0x011caa74
+float runtimeInitializationFloat2467;  // 0x011caa90
+float runtimeInitializationFloat2468;  // 0x011caac8
+float runtimeInitializationFloat2470;  // 0x011caadc
+float runtimeInitializationFloat2471;  // 0x011caae0
+float runtimeInitializationFloat2472;  // 0x011cab28
+float runtimeInitializationFloat2475;  // 0x011cab64
+float runtimeInitializationFloat2476;  // 0x011cab68
+float runtimeInitializationFloat2477;  // 0x011cab6c
+float runtimeInitializationFloat2478;  // 0x011cab88
+float runtimeInitializationFloat2479;  // 0x011caba4
+float runtimeInitializationFloat2480;  // 0x011caba8
+float runtimeInitializationFloat2481;  // 0x011cabac
+float runtimeInitializationFloat2482;  // 0x011cabb0
+float runtimeInitializationFloat2483;  // 0x011cabbc
+float runtimeInitializationFloat2485;  // 0x011cabd0
+float runtimeInitializationFloat2486;  // 0x011cabd4
+float runtimeInitializationFloat2487;  // 0x011cabd8
+float runtimeInitializationFloat2488;  // 0x011cabdc
+float runtimeInitializationFloat2489;  // 0x011cabec
+float runtimeInitializationFloat2491;  // 0x011cac24
+float runtimeInitializationFloat2492;  // 0x011cac40
+float runtimeInitializationFloat2493;  // 0x011cac74
+float runtimeInitializationFloat2495;  // 0x011cacc4
+float runtimeInitializationFloat2496;  // 0x011cace0
+float runtimeInitializationFloat2497;  // 0x011cad48
+float runtimeInitializationFloat2499;  // 0x011cad80
+float runtimeInitializationFloat2500;  // 0x011cad9c
+float runtimeInitializationFloat2501;  // 0x011cadc4
+float runtimeInitializationFloat2504;  // 0x011cae00
+float runtimeInitializationFloat2505;  // 0x011cae04
+float runtimeInitializationFloat2506;  // 0x011cae08
+float runtimeInitializationFloat2507;  // 0x011cae24
+float runtimeInitializationFloat2508;  // 0x011cae54
+float runtimeInitializationFloat2510;  // 0x011cae8c
+float runtimeInitializationFloat2511;  // 0x011caea8
+float runtimeInitializationFloat2512;  // 0x011caee4
+float runtimeInitializationFloat2514;  // 0x011caef8
+float runtimeInitializationFloat2515;  // 0x011caefc
+float runtimeInitializationFloat2516;  // 0x011caf38
+float runtimeInitializationFloat2518;  // 0x011caf94
+float runtimeInitializationFloat2519;  // 0x011cafb0
+float runtimeInitializationFloat2520;  // 0x011cafd0
+float runtimeInitializationFloat2522;  // 0x011cafe4
+float runtimeInitializationFloat2523;  // 0x011caff4
+float runtimeInitializationFloat2525;  // 0x011cb008
+float runtimeInitializationFloat2526;  // 0x011cb010
+float runtimeInitializationFloat2528;  // 0x011cb048
+float runtimeInitializationFloat2529;  // 0x011cb064
+float runtimeInitializationFloat2530;  // 0x011cb088
+float runtimeInitializationFloat2532;  // 0x011cb0c0
+float runtimeInitializationFloat2533;  // 0x011cb0dc
+float runtimeInitializationFloat2534;  // 0x011cb100
+float runtimeInitializationFloat2535;  // 0x011cb104
+float runtimeInitializationFloat2536;  // 0x011cb108
+float runtimeInitializationFloat2537;  // 0x011cb114
+float runtimeInitializationFloat2538;  // 0x011cb11c
+float runtimeInitializationFloat2540;  // 0x011cb154
+float runtimeInitializationFloat2541;  // 0x011cb170
+float runtimeInitializationFloat2542;  // 0x011cb194
+float runtimeInitializationFloat2544;  // 0x011cb1cc
+float runtimeInitializationFloat2545;  // 0x011cb1e8
+float runtimeInitializationFloat2546;  // 0x011cb20c
+float runtimeInitializationFloat2548;  // 0x011cb244
+float runtimeInitializationFloat2549;  // 0x011cb260
+float runtimeInitializationFloat2550;  // 0x011cb280
+float runtimeInitializationFloat2552;  // 0x011cb294
+float runtimeInitializationFloat2553;  // 0x011cb2a0
+float runtimeInitializationFloat2554;  // 0x011cb2a4
+float runtimeInitializationFloat2555;  // 0x011cb2a8
+float runtimeInitializationFloat2556;  // 0x011cb2b4
+float runtimeInitializationFloat2557;  // 0x011cb2bc
+float runtimeInitializationFloat2559;  // 0x011cb2f4
+float runtimeInitializationFloat2560;  // 0x011cb310
+float runtimeInitializationFloat2561;  // 0x011cb334
+float runtimeInitializationFloat2563;  // 0x011cb36c
+float runtimeInitializationFloat2564;  // 0x011cb388
+float runtimeInitializationFloat2565;  // 0x011cb3a8
+float runtimeInitializationFloat2566;  // 0x011cb3ac
+float runtimeInitializationFloat2567;  // 0x011cb3b4
+float runtimeInitializationFloat2569;  // 0x011cb4e4
+float runtimeInitializationFloat2570;  // 0x011cb50c
+float runtimeInitializationFloat2571;  // 0x011cb530
+float runtimeInitializationFloat2573;  // 0x011cb544
+float runtimeInitializationFloat2574;  // 0x011cb548
+float runtimeInitializationFloat2575;  // 0x011cb554
+float runtimeInitializationFloat2577;  // 0x011cb5a4
+float runtimeInitializationFloat2578;  // 0x011cb5cc
+float runtimeInitializationFloat2579;  // 0x011cb604
+float runtimeInitializationFloat2580;  // 0x011cb610
+float runtimeInitializationFloat2581;  // 0x011cb614
+float runtimeInitializationFloat2582;  // 0x011cb618
+float runtimeInitializationFloat2583;  // 0x011cb620
+float runtimeInitializationFloat2584;  // 0x011cb62c
+float runtimeInitializationFloat2585;  // 0x011cb634
+float runtimeInitializationFloat2586;  // 0x011cb664
+float runtimeInitializationFloat2587;  // 0x011cb6ac
+float runtimeInitializationFloat2589;  // 0x011cb6e4
+float runtimeInitializationFloat2590;  // 0x011cb700
+float runtimeInitializationFloat2591;  // 0x011cb72c
+float runtimeInitializationFloat2593;  // 0x011cb778
+float runtimeInitializationFloat2594;  // 0x011cb794
+float runtimeInitializationFloat2595;  // 0x011cb7e8
+float runtimeInitializationFloat2597;  // 0x011cb82c
+float runtimeInitializationFloat2598;  // 0x011cb848
+float runtimeInitializationFloat2599;  // 0x011cb870
+float runtimeInitializationFloat2601;  // 0x011cb8b0
+float runtimeInitializationFloat2602;  // 0x011cb8cc
+float runtimeInitializationFloat2603;  // 0x011cb8f4
+float runtimeInitializationFloat2605;  // 0x011cb92c
+float runtimeInitializationFloat2606;  // 0x011cb948
+float runtimeInitializationFloat2607;  // 0x011cb970
+float runtimeInitializationFloat2609;  // 0x011cb9c0
+float runtimeInitializationFloat2610;  // 0x011cb9dc
+float runtimeInitializationFloat2611;  // 0x011cba24
+float runtimeInitializationFloat2613;  // 0x011cbc18
+float runtimeInitializationFloat2614;  // 0x011cbcc4
+float runtimeInitializationFloat2615;  // 0x011cbda8
+float runtimeInitializationFloat2617;  // 0x011cbe04
+float runtimeInitializationFloat2618;  // 0x011cbe2c
+float runtimeInitializationFloat2619;  // 0x011cbe5c
+float runtimeInitializationFloat2621;  // 0x011cbe88
+float runtimeInitializationFloat2622;  // 0x011cbe98
+float runtimeInitializationFloat2623;  // 0x011cbeb4
+float runtimeInitializationFloat2625;  // 0x011cbeec
+float runtimeInitializationFloat2626;  // 0x011cbf10
+float runtimeInitializationFloat2627;  // 0x011cbf44
+float runtimeInitializationFloat2629;  // 0x011cc048
+float runtimeInitializationFloat2630;  // 0x011cc080
+float runtimeInitializationFloat2631;  // 0x011cc0ac
+float runtimeInitializationFloat2633;  // 0x011cc0e4
+float runtimeInitializationFloat2634;  // 0x011cc100
+float runtimeInitializationFloat2635;  // 0x011cc124
+float runtimeInitializationFloat2637;  // 0x011cc138
+float runtimeInitializationFloat2638;  // 0x011cc13c
+float runtimeInitializationFloat2639;  // 0x011cc144
+float runtimeInitializationFloat2641;  // 0x011cc17c
+float runtimeInitializationFloat2642;  // 0x011cc1a4
+float runtimeInitializationFloat2643;  // 0x011cc1cc
+float runtimeInitializationFloat2645;  // 0x011cc1ec
+float runtimeInitializationFloat2646;  // 0x011cc1f0
+float runtimeInitializationFloat2647;  // 0x011cc204
+float runtimeInitializationFloat2649;  // 0x011cc218
+float runtimeInitializationFloat2650;  // 0x011cc21c
+float runtimeInitializationFloat2651;  // 0x011cc228
+float runtimeInitializationFloat2653;  // 0x011cc260
+float runtimeInitializationFloat2654;  // 0x011cc288
+float runtimeInitializationFloat2655;  // 0x011cc2ac
+float runtimeInitializationFloat2657;  // 0x011cc2c0
+float runtimeInitializationFloat2658;  // 0x011cc2c4
+float runtimeInitializationFloat2659;  // 0x011cc2cc
+float runtimeInitializationFloat2661;  // 0x011cc2e0
+float runtimeInitializationFloat2662;  // 0x011cc2e4
+float runtimeInitializationFloat2663;  // 0x011cc300
+float runtimeInitializationFloat2665;  // 0x011cc32c
+float runtimeInitializationFloat2666;  // 0x011cc330
+float runtimeInitializationFloat2667;  // 0x011cc338
+float runtimeInitializationFloat2670;  // 0x011cc374
+float runtimeInitializationFloat2671;  // 0x011cc378
+float runtimeInitializationFloat2672;  // 0x011cc37c
+float runtimeInitializationFloat2673;  // 0x011cc398
+float runtimeInitializationFloat2674;  // 0x011cc3bc
+float runtimeInitializationFloat2676;  // 0x011cc3d0
+float runtimeInitializationFloat2677;  // 0x011cc3d4
+float runtimeInitializationFloat2678;  // 0x011cc3dc
+float runtimeInitializationFloat2680;  // 0x011cc41c
+float runtimeInitializationFloat2681;  // 0x011cc438
+float runtimeInitializationFloat2682;  // 0x011cc45c
+float runtimeInitializationFloat2684;  // 0x011cc494
+float runtimeInitializationFloat2685;  // 0x011cc4b0
+float runtimeInitializationFloat2686;  // 0x011cc4d4
+float runtimeInitializationFloat2688;  // 0x011cc50c
+float runtimeInitializationFloat2689;  // 0x011cc528
+float runtimeInitializationFloat2690;  // 0x011cc550
+float runtimeInitializationFloat2692;  // 0x011cc598
+float runtimeInitializationFloat2693;  // 0x011cc5c0
+float runtimeInitializationFloat2694;  // 0x011cc5f0
+float runtimeInitializationFloat2696;  // 0x011cc640
+float runtimeInitializationFloat2697;  // 0x011cc674
+float runtimeInitializationFloat2698;  // 0x011cc6a4
+float runtimeInitializationFloat2700;  // 0x011cc7d8
+float runtimeInitializationFloat2701;  // 0x011cc984
+float runtimeInitializationFloat2703;  // 0x011cc9bc
+float runtimeInitializationFloat2704;  // 0x011cc9d8
+float runtimeInitializationFloat2705;  // 0x011cc9fc
+float runtimeInitializationFloat2707;  // 0x011cca34
+float runtimeInitializationFloat2708;  // 0x011cca50
+float runtimeInitializationFloat2709;  // 0x011cca84
+float runtimeInitializationFloat2711;  // 0x011ccabc
+float runtimeInitializationFloat2712;  // 0x011ccad8
+float runtimeInitializationFloat2713;  // 0x011ccafc
+float runtimeInitializationFloat2715;  // 0x011ccb34
+float runtimeInitializationFloat2716;  // 0x011ccb50
+float runtimeInitializationFloat2717;  // 0x011ccb7c
+float runtimeInitializationFloat2719;  // 0x011ccc50
+float runtimeInitializationFloat2720;  // 0x011cccc4
+float runtimeInitializationFloat2721;  // 0x011ccd0c
+float runtimeInitializationFloat2723;  // 0x011ccd44
+float runtimeInitializationFloat2724;  // 0x011ccd60
+float runtimeInitializationFloat2725;  // 0x011ccd84
+float runtimeInitializationFloat2726;  // 0x011ccd90
+float runtimeInitializationFloat2727;  // 0x011ccd98
+float runtimeInitializationFloat2729;  // 0x011ccde8
+float runtimeInitializationFloat2730;  // 0x011cce04
+float runtimeInitializationFloat2731;  // 0x011cce5c
+float runtimeInitializationFloat2733;  // 0x011cced0
+float runtimeInitializationFloat2734;  // 0x011ccef8
+float runtimeInitializationFloat2735;  // 0x011ccf68
+float runtimeInitializationFloat2737;  // 0x011cd88c
+float runtimeInitializationFloat2738;  // 0x011cdcd4
+float runtimeInitializationFloat2739;  // 0x011ce088
+float runtimeInitializationFloat2741;  // 0x011cf0d4
+float runtimeInitializationFloat2742;  // 0x011cf894
+float runtimeInitializationFloat2743;  // 0x011cfedc
+float runtimeInitializationFloat2744;  // 0x011d0bf0
+float runtimeInitializationFloat2745;  // 0x011d157c
+float runtimeInitializationFloat2746;  // 0x011d1a2c
+float runtimeInitializationFloat2747;  // 0x011d1dfc
+float runtimeInitializationFloat2748;  // 0x011d3aec
+float runtimeInitializationFloat976;  // 0x011d5748
+float runtimeInitializationFloat978;  // 0x011d5884
+float runtimeInitializationFloat979;  // 0x011d5900
+float runtimeInitializationFloat980;  // 0x011d59a0
+float runtimeInitializationFloat982;  // 0x011d59c0
+float runtimeInitializationFloat983;  // 0x011d59c4
+float runtimeInitializationFloat984;  // 0x011d59cc
+float runtimeInitializationFloat985;  // 0x011d59d8
+float runtimeInitializationFloat986;  // 0x011d5a00
+float runtimeInitializationFloat988;  // 0x011d5aec
+float runtimeInitializationFloat989;  // 0x011d5b14
+float runtimeInitializationFloat990;  // 0x011d5b54
+float runtimeInitializationFloat992;  // 0x011d5b70
+float runtimeInitializationFloat993;  // 0x011d5b74
+float runtimeInitializationFloat994;  // 0x011d5b78
+float runtimeInitializationFloat995;  // 0x011d5b84
+float runtimeInitializationFloat996;  // 0x011d5b90
+float runtimeInitializationFloat997;  // 0x011d5bb4
+float runtimeInitializationFloat998;  // 0x011d5bc4
+float runtimeInitializationFloat1000;  // 0x011d5c04
+float runtimeInitializationFloat1001;  // 0x011d5c20
+float runtimeInitializationFloat1002;  // 0x011d5c4c
+float runtimeInitializationFloat1004;  // 0x011d5cfc
+float runtimeInitializationFloat1005;  // 0x011d5d60
+float runtimeInitializationFloat1006;  // 0x011d5df4
+float runtimeInitializationFloat1007;  // 0x011d5e18
+float runtimeInitializationFloat1009;  // 0x011d5e20
+float runtimeInitializationFloat1010;  // 0x011d5e28
+float runtimeInitializationFloat1011;  // 0x011d5e2c
+float runtimeInitializationFloat1012;  // 0x011d5e30
+float runtimeInitializationFloat1013;  // 0x011d5e40
+float runtimeInitializationFloat1015;  // 0x011d5e80
+float runtimeInitializationFloat1016;  // 0x011d5e90
+float runtimeInitializationFloat1017;  // 0x011d5eb0
+float runtimeInitializationFloat1019;  // 0x011d5fe4
+float runtimeInitializationFloat1020;  // 0x011d6054
+float runtimeInitializationFloat1021;  // 0x011d60d0
+float runtimeInitializationFloat1023;  // 0x011d6108
+float runtimeInitializationFloat1024;  // 0x011d612c
+float runtimeInitializationFloat1025;  // 0x011d6158
+float runtimeInitializationFloat1027;  // 0x011d6190
+float runtimeInitializationFloat1028;  // 0x011d61ac
+float runtimeInitializationFloat1029;  // 0x011d62fc
+float runtimeInitializationFloat1031;  // 0x011d6448
+float runtimeInitializationFloat1032;  // 0x011d6518
+float runtimeInitializationFloat1033;  // 0x011d6590
+float runtimeInitializationFloat1035;  // 0x011d65ec
+float runtimeInitializationFloat1036;  // 0x011d6620
+float runtimeInitializationFloat1037;  // 0x011d6640
+float runtimeInitializationFloat1038;  // 0x011d6644
+float runtimeInitializationFloat1039;  // 0x011d6648
+float runtimeInitializationFloat1040;  // 0x011d664c
+float runtimeInitializationFloat1041;  // 0x011d6650
+float runtimeInitializationFloat1042;  // 0x011d6654
+float runtimeInitializationFloat1043;  // 0x011d6658
+float runtimeInitializationFloat1044;  // 0x011d665c
+float runtimeInitializationFloat1045;  // 0x011d6660
+float runtimeInitializationFloat1046;  // 0x011d6664
+float runtimeInitializationFloat1047;  // 0x011d6668
+float runtimeInitializationFloat1049;  // 0x011d667c
+float runtimeInitializationFloat1050;  // 0x011d6680
+float runtimeInitializationFloat1051;  // 0x011d6684
+float runtimeInitializationFloat1052;  // 0x011d6688
+float runtimeInitializationFloat1053;  // 0x011d6690
+float runtimeInitializationFloat1055;  // 0x011d66a4
+float runtimeInitializationFloat1056;  // 0x011d66a8
+float runtimeInitializationFloat1057;  // 0x011d66b0
+float runtimeInitializationFloat1058;  // 0x011d66b4
+float runtimeInitializationFloat1059;  // 0x011d66bc
+float runtimeInitializationFloat1061;  // 0x011d66f4
+float runtimeInitializationFloat1062;  // 0x011d6710
+float runtimeInitializationFloat1063;  // 0x011d6734
+float runtimeInitializationFloat1065;  // 0x011d676c
+float runtimeInitializationFloat1066;  // 0x011d6788
+float runtimeInitializationFloat1067;  // 0x011d67a8
+float runtimeInitializationFloat1068;  // 0x011d67ac
+float runtimeInitializationFloat1069;  // 0x011d67b4
+float runtimeInitializationFloat1071;  // 0x011d67c8
+float runtimeInitializationFloat1072;  // 0x011d67cc
+float runtimeInitializationFloat1073;  // 0x011d6840
+float runtimeInitializationFloat1075;  // 0x011d6878
+float runtimeInitializationFloat1076;  // 0x011d6894
+float runtimeInitializationFloat1077;  // 0x011d68b8
+float runtimeInitializationFloat1079;  // 0x011d68f0
+float runtimeInitializationFloat1080;  // 0x011d690c
+float runtimeInitializationFloat1081;  // 0x011d6930
+float runtimeInitializationFloat1083;  // 0x011d6944
+float runtimeInitializationFloat1084;  // 0x011d6948
+float runtimeInitializationFloat1085;  // 0x011d6a24
+float runtimeInitializationFloat1087;  // 0x011d6a40
+float runtimeInitializationFloat1088;  // 0x011d6a4c
+float runtimeInitializationFloat1089;  // 0x011d6a54
+float runtimeInitializationFloat1091;  // 0x011d6aa4
+float runtimeInitializationFloat1092;  // 0x011d6ac0
+float runtimeInitializationFloat1093;  // 0x011d6ae8
+float runtimeInitializationFloat1095;  // 0x011d6b28
+float runtimeInitializationFloat1096;  // 0x011d6b44
+float runtimeInitializationFloat1097;  // 0x011d6b64
+float runtimeInitializationFloat1099;  // 0x011d6ba4
+float runtimeInitializationFloat1100;  // 0x011d6bc0
+float runtimeInitializationFloat1101;  // 0x011d6be8
+float runtimeInitializationFloat1103;  // 0x011d6c28
+float runtimeInitializationFloat1104;  // 0x011d6c48
+float runtimeInitializationFloat1105;  // 0x011d6c6c
+float runtimeInitializationFloat1107;  // 0x011d6c84
+float runtimeInitializationFloat1108;  // 0x011d6c88
+float runtimeInitializationFloat1109;  // 0x011d6c8c
+float runtimeInitializationFloat1110;  // 0x011d6c90
+float runtimeInitializationFloat1111;  // 0x011d6c98
+float runtimeInitializationFloat1113;  // 0x011d6cbc
+float runtimeInitializationFloat1114;  // 0x011d6cc0
+float runtimeInitializationFloat1115;  // 0x011d6cc4
+float runtimeInitializationFloat1116;  // 0x011d6cc8
+float runtimeInitializationFloat1117;  // 0x011d6cd0
+float runtimeInitializationFloat1119;  // 0x011d6ce8
+float runtimeInitializationFloat1120;  // 0x011d6cec
+float runtimeInitializationFloat1121;  // 0x011d6cf0
+float runtimeInitializationFloat1122;  // 0x011d6cf4
+float runtimeInitializationFloat1123;  // 0x011d6cf8
+float runtimeInitializationFloat1125;  // 0x011d6d10
+float runtimeInitializationFloat1126;  // 0x011d6d14
+float runtimeInitializationFloat1127;  // 0x011d6d18
+float runtimeInitializationFloat1128;  // 0x011d6d20
+float runtimeInitializationFloat1130;  // 0x011d6d38
+float runtimeInitializationFloat1131;  // 0x011d6d3c
+float runtimeInitializationFloat1132;  // 0x011d6d40
+float runtimeInitializationFloat1133;  // 0x011d6d48
+float runtimeInitializationFloat1135;  // 0x011d6d5c
+float runtimeInitializationFloat1136;  // 0x011d6d60
+float runtimeInitializationFloat1137;  // 0x011d6d64
+float runtimeInitializationFloat1138;  // 0x011d6d70
+float runtimeInitializationFloat1139;  // 0x011d6d74
+float runtimeInitializationFloat1141;  // 0x011d6d8c
+float runtimeInitializationFloat1142;  // 0x011d6d90
+float runtimeInitializationFloat1143;  // 0x011d6d94
+float runtimeInitializationFloat1144;  // 0x011d6d98
+float runtimeInitializationFloat1145;  // 0x011d6da0
+float runtimeInitializationFloat1147;  // 0x011d6db8
+float runtimeInitializationFloat1148;  // 0x011d6dbc
+float runtimeInitializationFloat1149;  // 0x011d6dc0
+float runtimeInitializationFloat1150;  // 0x011d6dc4
+float runtimeInitializationFloat1151;  // 0x011d6dd0
+float runtimeInitializationFloat1153;  // 0x011d6dec
+float runtimeInitializationFloat1154;  // 0x011d6df0
+float runtimeInitializationFloat1155;  // 0x011d6df4
+float runtimeInitializationFloat1156;  // 0x011d6df8
+float runtimeInitializationFloat1157;  // 0x011d6dfc
+float runtimeInitializationFloat1159;  // 0x011d6e14
+float runtimeInitializationFloat1160;  // 0x011d6e18
+float runtimeInitializationFloat1161;  // 0x011d6e1c
+float runtimeInitializationFloat1162;  // 0x011d6e30
+float runtimeInitializationFloat1164;  // 0x011d6e7c
+float runtimeInitializationFloat1165;  // 0x011d6e80
+float runtimeInitializationFloat1166;  // 0x011d6e84
+float runtimeInitializationFloat1167;  // 0x011d6ea0
+float runtimeInitializationFloat1168;  // 0x011d6ec8
+float runtimeInitializationFloat1170;  // 0x011d6ee0
+float runtimeInitializationFloat1171;  // 0x011d6ee4
+float runtimeInitializationFloat1172;  // 0x011d6ee8
+float runtimeInitializationFloat1173;  // 0x011d6eec
+float runtimeInitializationFloat1174;  // 0x011d6f00
+float runtimeInitializationFloat1176;  // 0x011d6f18
+float runtimeInitializationFloat1177;  // 0x011d6f1c
+float runtimeInitializationFloat1178;  // 0x011d6f20
+float runtimeInitializationFloat1179;  // 0x011d6f24
+float runtimeInitializationFloat2800;  // 0x011d6f28
+float runtimeInitializationFloat2803;  // 0x011d6f40
+float runtimeInitializationFloat2804;  // 0x011d6f44
+float runtimeInitializationFloat2805;  // 0x011d6f48
+float runtimeInitializationFloat2806;  // 0x011d6f50
+float runtimeInitializationFloat2809;  // 0x011d6f68
+float runtimeInitializationFloat2810;  // 0x011d6f6c
+float runtimeInitializationFloat2811;  // 0x011d6f70
+float runtimeInitializationFloat2812;  // 0x011d6f74
+float runtimeInitializationFloat2813;  // 0x011d6f7c
+float runtimeInitializationFloat2816;  // 0x011d6f94
+float runtimeInitializationFloat2817;  // 0x011d6f98
+float runtimeInitializationFloat2818;  // 0x011d6f9c
+float runtimeInitializationFloat2819;  // 0x011d6fa0
+float runtimeInitializationFloat2820;  // 0x011d6fa8
+float runtimeInitializationFloat2823;  // 0x011d6fc0
+float runtimeInitializationFloat2824;  // 0x011d6fc4
+float runtimeInitializationFloat2825;  // 0x011d6fc8
+float runtimeInitializationFloat2826;  // 0x011d6fcc
+float runtimeInitializationFloat2827;  // 0x011d6fd4
+float runtimeInitializationFloat2830;  // 0x011d6fec
+float runtimeInitializationFloat2831;  // 0x011d6ff0
+float runtimeInitializationFloat2832;  // 0x011d6ff4
+float runtimeInitializationFloat2833;  // 0x011d6ff8
+float runtimeInitializationFloat2834;  // 0x011d6ffc
+float runtimeInitializationFloat2837;  // 0x011d7014
+float runtimeInitializationFloat2838;  // 0x011d7018
+float runtimeInitializationFloat2839;  // 0x011d701c
+float runtimeInitializationFloat2840;  // 0x011d7020
+float runtimeInitializationFloat2843;  // 0x011d7038
+float runtimeInitializationFloat2844;  // 0x011d703c
+float runtimeInitializationFloat2845;  // 0x011d7040
+float runtimeInitializationFloat2846;  // 0x011d7044
+float runtimeInitializationFloat2847;  // 0x011d7048
+float runtimeInitializationFloat2849;  // 0x011d7058
+float runtimeInitializationFloat2850;  // 0x011d705c
+float runtimeInitializationFloat2851;  // 0x011d7060
+float runtimeInitializationFloat2852;  // 0x011d7064
+float runtimeInitializationFloat2853;  // 0x011d7068
+float runtimeInitializationFloat2854;  // 0x011d7070
+float runtimeInitializationFloat2857;  // 0x011d7098
+float runtimeInitializationFloat2858;  // 0x011d709c
+float runtimeInitializationFloat2859;  // 0x011d70a0
+float runtimeInitializationFloat2860;  // 0x011d70a4
+float runtimeInitializationFloat2861;  // 0x011d70ac
+float runtimeInitializationFloat2864;  // 0x011d70c4
+float runtimeInitializationFloat2865;  // 0x011d70c8
+float runtimeInitializationFloat2866;  // 0x011d70cc
+float runtimeInitializationFloat2867;  // 0x011d70d0
+float runtimeInitializationFloat2868;  // 0x011d70d8
+float runtimeInitializationFloat2871;  // 0x011d70f0
+float runtimeInitializationFloat2872;  // 0x011d70f4
+float runtimeInitializationFloat2873;  // 0x011d70f8
+float runtimeInitializationFloat2874;  // 0x011d70fc
+float runtimeInitializationFloat2875;  // 0x011d7104
+float runtimeInitializationFloat2878;  // 0x011d711c
+float runtimeInitializationFloat2879;  // 0x011d7120
+float runtimeInitializationFloat2880;  // 0x011d7124
+float runtimeInitializationFloat2881;  // 0x011d7128
+float runtimeInitializationFloat2882;  // 0x011d712c
+float runtimeInitializationFloat2883;  // 0x011d7130
+float runtimeInitializationFloat2884;  // 0x011d7134
+float runtimeInitializationFloat2885;  // 0x011d7140
+float runtimeInitializationFloat2886;  // 0x011d7144
+float runtimeInitializationFloat2887;  // 0x011d7148
+float runtimeInitializationFloat2888;  // 0x011d714c
+float runtimeInitializationFloat2891;  // 0x011d7164
+float runtimeInitializationFloat2892;  // 0x011d7168
+float runtimeInitializationFloat2893;  // 0x011d716c
+float runtimeInitializationFloat2894;  // 0x011d7170
+float runtimeInitializationFloat2895;  // 0x011d717c
+float runtimeInitializationFloat2898;  // 0x011d71c4
+float runtimeInitializationFloat2899;  // 0x011d71c8
+float runtimeInitializationFloat2900;  // 0x011d71cc
+float runtimeInitializationFloat2901;  // 0x011d71d0
+float runtimeInitializationFloat2902;  // 0x011d73a4
+float runtimeInitializationFloat2905;  // 0x011d73bc
+float runtimeInitializationFloat2906;  // 0x011d73c0
+float runtimeInitializationFloat2907;  // 0x011d73c4
+float runtimeInitializationFloat2908;  // 0x011d73c8
+float runtimeInitializationFloat2909;  // 0x011d73d4
+float runtimeInitializationFloat2912;  // 0x011d741c
+float runtimeInitializationFloat2913;  // 0x011d7420
+float runtimeInitializationFloat2914;  // 0x011d7424
+float runtimeInitializationFloat2915;  // 0x011d7440
+float runtimeInitializationFloat2916;  // 0x011d7460
+float runtimeInitializationFloat2919;  // 0x011d749c
+float runtimeInitializationFloat2920;  // 0x011d74a0
+float runtimeInitializationFloat2921;  // 0x011d74a4
+float runtimeInitializationFloat2922;  // 0x011d74c0
+float runtimeInitializationFloat2923;  // 0x011d74f0
+float runtimeInitializationFloat2924;  // 0x011d74f4
+float runtimeInitializationFloat2925;  // 0x011d74fc
+float runtimeInitializationFloat2928;  // 0x011d7514
+float runtimeInitializationFloat2929;  // 0x011d7518
+float runtimeInitializationFloat2930;  // 0x011d751c
+float runtimeInitializationFloat2931;  // 0x011d7520
+float runtimeInitializationFloat2932;  // 0x011d7528
+float runtimeInitializationFloat2935;  // 0x011d7564
+float runtimeInitializationFloat2936;  // 0x011d7568
+float runtimeInitializationFloat2937;  // 0x011d756c
+float runtimeInitializationFloat2938;  // 0x011d7588
+float runtimeInitializationFloat2939;  // 0x011d75ac
+float runtimeInitializationFloat2942;  // 0x011d75c4
+float runtimeInitializationFloat2943;  // 0x011d75c8
+float runtimeInitializationFloat2944;  // 0x011d75cc
+float runtimeInitializationFloat2945;  // 0x011d75d0
+float runtimeInitializationFloat2946;  // 0x011d75d8
+float runtimeInitializationFloat2949;  // 0x011d75f0
+float runtimeInitializationFloat2950;  // 0x011d75f4
+float runtimeInitializationFloat2951;  // 0x011d75f8
+float runtimeInitializationFloat2952;  // 0x011d75fc
+float runtimeInitializationFloat2953;  // 0x011d7604
+float runtimeInitializationFloat2956;  // 0x011d761c
+float runtimeInitializationFloat2957;  // 0x011d7620
+float runtimeInitializationFloat2958;  // 0x011d7624
+float runtimeInitializationFloat2959;  // 0x011d7628
+float runtimeInitializationFloat2960;  // 0x011d7630
+float runtimeInitializationFloat2963;  // 0x011d766c
+float runtimeInitializationFloat2964;  // 0x011d7670
+float runtimeInitializationFloat2965;  // 0x011d7674
+float runtimeInitializationFloat2966;  // 0x011d7690
+float runtimeInitializationFloat2967;  // 0x011d76b0
+float runtimeInitializationFloat2968;  // 0x011d76b4
+float runtimeInitializationFloat2969;  // 0x011d76bc
+float runtimeInitializationFloat2972;  // 0x011d76d4
+float runtimeInitializationFloat2973;  // 0x011d76d8
+float runtimeInitializationFloat2974;  // 0x011d76dc
+float runtimeInitializationFloat2975;  // 0x011d76e0
+float runtimeInitializationFloat2976;  // 0x011d76e4
+float runtimeInitializationFloat2977;  // 0x011d76f0
+float runtimeInitializationFloat2978;  // 0x011d76f4
+float runtimeInitializationFloat2979;  // 0x011d76f8
+float runtimeInitializationFloat2980;  // 0x011d76fc
+float runtimeInitializationFloat2981;  // 0x011d7700
+float runtimeInitializationFloat2982;  // 0x011d7704
+float runtimeInitializationFloat2985;  // 0x011d771c
+float runtimeInitializationFloat2986;  // 0x011d7720
+float runtimeInitializationFloat2987;  // 0x011d7724
+float runtimeInitializationFloat2988;  // 0x011d7728
+float runtimeInitializationFloat2989;  // 0x011d772c
+float runtimeInitializationFloat2990;  // 0x011d7730
+float runtimeInitializationFloat2991;  // 0x011d7738
+float runtimeInitializationFloat2993;  // 0x011d774c
+float runtimeInitializationFloat2994;  // 0x011d7750
+float runtimeInitializationFloat2995;  // 0x011d7758
+float runtimeInitializationFloat2998;  // 0x011d7774
+float runtimeInitializationFloat2999;  // 0x011d7778
+float runtimeInitializationFloat3000;  // 0x011d777c
+float runtimeInitializationFloat3001;  // 0x011d7780
+float runtimeInitializationFloat3002;  // 0x011d7788
+float runtimeInitializationFloat3005;  // 0x011d77a0
+float runtimeInitializationFloat3006;  // 0x011d77a4
+float runtimeInitializationFloat3007;  // 0x011d77a8
+float runtimeInitializationFloat3008;  // 0x011d77ac
+float runtimeInitializationFloat3009;  // 0x011d77b0
+float runtimeInitializationFloat3010;  // 0x011d77bc
+float runtimeInitializationFloat3011;  // 0x011d77c4
+float runtimeInitializationFloat3014;  // 0x011d8418
+float runtimeInitializationFloat3015;  // 0x011d841c
+float runtimeInitializationFloat3016;  // 0x011d8420
+float runtimeInitializationFloat3017;  // 0x011d843c
+float runtimeInitializationFloat3018;  // 0x011d8460
+float runtimeInitializationFloat3021;  // 0x011d8484
+float runtimeInitializationFloat3022;  // 0x011d8488
+float runtimeInitializationFloat3023;  // 0x011d848c
+float runtimeInitializationFloat3024;  // 0x011d8490
+float runtimeInitializationFloat3025;  // 0x011d8498
+float runtimeInitializationFloat3028;  // 0x011d84b0
+float runtimeInitializationFloat3029;  // 0x011d84b4
+float runtimeInitializationFloat3030;  // 0x011d84b8
+float runtimeInitializationFloat3031;  // 0x011d84bc
+float runtimeInitializationFloat3032;  // 0x011d84c4
+float runtimeInitializationFloat3034;  // 0x011d84d8
+float runtimeInitializationFloat3035;  // 0x011d84dc
+float runtimeInitializationFloat3036;  // 0x011d84e4
+float runtimeInitializationFloat3039;  // 0x011d84fc
+float runtimeInitializationFloat3040;  // 0x011d8500
+float runtimeInitializationFloat3041;  // 0x011d8504
+float runtimeInitializationFloat3042;  // 0x011d8508
+float runtimeInitializationFloat3043;  // 0x011d8518
+float runtimeInitializationFloat3045;  // 0x011d8558
+float runtimeInitializationFloat3046;  // 0x011d8574
+float runtimeInitializationFloat3047;  // 0x011d85a4
+float runtimeInitializationFloat3049;  // 0x011d85cc
+float runtimeInitializationFloat3050;  // 0x011d85e4
+float runtimeInitializationFloat3051;  // 0x011d85f0
+float runtimeInitializationFloat3053;  // 0x011d8630
+float runtimeInitializationFloat3054;  // 0x011d864c
+float runtimeInitializationFloat3055;  // 0x011d8674
+float runtimeInitializationFloat3057;  // 0x011d8698
+float runtimeInitializationFloat3058;  // 0x011d86b8
+float runtimeInitializationFloat3059;  // 0x011d86d0
+float runtimeInitializationFloat3061;  // 0x011d8750
+float runtimeInitializationFloat3062;  // 0x011d876c
+float runtimeInitializationFloat3063;  // 0x011d87c0
+float runtimeInitializationFloat3064;  // 0x011d87cc
+float runtimeInitializationFloat3065;  // 0x011d87d4
+float runtimeInitializationFloat3066;  // 0x011d87ec
+float runtimeInitializationFloat3067;  // 0x011d880c
+float runtimeInitializationFloat3069;  // 0x011d8820
+float runtimeInitializationFloat3070;  // 0x011d8824
+float runtimeInitializationFloat3071;  // 0x011d8880
+float runtimeInitializationFloat3073;  // 0x011d88b8
+float runtimeInitializationFloat3074;  // 0x011d88d4
+float runtimeInitializationFloat3075;  // 0x011d8918
+float runtimeInitializationFloat3077;  // 0x011d89bc
+float runtimeInitializationFloat3078;  // 0x011d8a04
+float runtimeInitializationFloat3079;  // 0x011d8a94
+float runtimeInitializationFloat3081;  // 0x011d8bbc
+float runtimeInitializationFloat3082;  // 0x011d8c14
+float runtimeInitializationFloat3083;  // 0x011d8c90
+float runtimeInitializationFloat3085;  // 0x011d8ca4
+float runtimeInitializationFloat3086;  // 0x011d8ca8
+float runtimeInitializationFloat3087;  // 0x011d8cb0
+float runtimeInitializationFloat3089;  // 0x011d8cc4
+float runtimeInitializationFloat3090;  // 0x011d8cc8
+float runtimeInitializationFloat3091;  // 0x011d8cec
+float runtimeInitializationFloat3093;  // 0x011d8d30
+float runtimeInitializationFloat3094;  // 0x011d8d34
+float runtimeInitializationFloat3095;  // 0x011d8d58
+float runtimeInitializationFloat3097;  // 0x011d8d90
+float runtimeInitializationFloat3098;  // 0x011d8dac
+float runtimeInitializationFloat3099;  // 0x011d8e74
+float runtimeInitializationFloat3100;  // 0x011d8e78
+float runtimeInitializationFloat3101;  // 0x011d8e7c
+float runtimeInitializationFloat3102;  // 0x011d8e88
+float runtimeInitializationFloat3103;  // 0x011d8ec0
+float runtimeInitializationFloat3105;  // 0x011d8ef8
+float runtimeInitializationFloat3106;  // 0x011d8f24
+float runtimeInitializationFloat3107;  // 0x011d8fc4
+float runtimeInitializationFloat3109;  // 0x011d8ffc
+float runtimeInitializationFloat3110;  // 0x011d9018
+float runtimeInitializationFloat3111;  // 0x011d905c
+float runtimeInitializationFloat3113;  // 0x011d9094
+float runtimeInitializationFloat3114;  // 0x011d90b4
+float runtimeInitializationFloat3115;  // 0x011d90f8
+float runtimeInitializationFloat3117;  // 0x011d9130
+float runtimeInitializationFloat3118;  // 0x011d914c
+float runtimeInitializationFloat3119;  // 0x011d9188
+float runtimeInitializationFloat3121;  // 0x011d91c4
+float runtimeInitializationFloat3122;  // 0x011d91e0
+float runtimeInitializationFloat3123;  // 0x011d922c
+float runtimeInitializationFloat3125;  // 0x011d9264
+float runtimeInitializationFloat3126;  // 0x011d9280
+float runtimeInitializationFloat3127;  // 0x011d92bc
+float runtimeInitializationFloat3129;  // 0x011d92f4
+float runtimeInitializationFloat3130;  // 0x011d9310
+float runtimeInitializationFloat3131;  // 0x011d933c
+float runtimeInitializationFloat3133;  // 0x011d9384
+float runtimeInitializationFloat3134;  // 0x011d93a0
+float runtimeInitializationFloat3135;  // 0x011d9400
+float runtimeInitializationFloat3137;  // 0x011d9438
+float runtimeInitializationFloat3138;  // 0x011d9454
+float runtimeInitializationFloat3139;  // 0x011d9480
+float runtimeInitializationFloat3141;  // 0x011d94b8
+float runtimeInitializationFloat3142;  // 0x011d94d4
+float runtimeInitializationFloat3143;  // 0x011d9520
+float runtimeInitializationFloat3145;  // 0x011d9558
+float runtimeInitializationFloat3146;  // 0x011d9574
+float runtimeInitializationFloat3147;  // 0x011d95c4
+float runtimeInitializationFloat3149;  // 0x011d9618
+float runtimeInitializationFloat3150;  // 0x011d964c
+float runtimeInitializationFloat3151;  // 0x011d96c8
+float runtimeInitializationFloat3153;  // 0x011d9760
+float runtimeInitializationFloat3154;  // 0x011d978c
+float runtimeInitializationFloat3155;  // 0x011d9ec0
+float runtimeInitializationFloat3157;  // 0x011d9ef8
+float runtimeInitializationFloat3158;  // 0x011d9f14
+float runtimeInitializationFloat3159;  // 0x011d9f5c
+float runtimeInitializationFloat3161;  // 0x011d9f94
+float runtimeInitializationFloat3162;  // 0x011d9fb0
+float runtimeInitializationFloat3163;  // 0x011da000
+float runtimeInitializationFloat3165;  // 0x011da044
+float runtimeInitializationFloat3166;  // 0x011da070
+float runtimeInitializationFloat3167;  // 0x011da0cc
+float runtimeInitializationFloat3169;  // 0x011da134
+float runtimeInitializationFloat3170;  // 0x011da174
+float runtimeInitializationFloat3171;  // 0x011da210
+float runtimeInitializationFloat3173;  // 0x011da250
+float runtimeInitializationFloat3174;  // 0x011da26c
+float runtimeInitializationFloat3175;  // 0x011da2cc
+float runtimeInitializationFloat3177;  // 0x011da308
+float runtimeInitializationFloat3178;  // 0x011da324
+float runtimeInitializationFloat3179;  // 0x011da374
+float runtimeInitializationFloat3182;  // 0x011da3b0
+float runtimeInitializationFloat3183;  // 0x011da3b4
+float runtimeInitializationFloat3184;  // 0x011da3c4
+float runtimeInitializationFloat3185;  // 0x011da3e0
+float runtimeInitializationFloat3186;  // 0x011da4f8
+float runtimeInitializationFloat3188;  // 0x011da550
+float runtimeInitializationFloat3189;  // 0x011da56c
+float runtimeInitializationFloat3190;  // 0x011da59c
+float runtimeInitializationFloat3192;  // 0x011da5d4
+float runtimeInitializationFloat3193;  // 0x011da5f0
+float runtimeInitializationFloat3194;  // 0x011da61c
+float runtimeInitializationFloat3195;  // 0x011da628
+float runtimeInitializationFloat3196;  // 0x011da68c
+float runtimeInitializationFloat3198;  // 0x011da6e8
+float runtimeInitializationFloat3199;  // 0x011da71c
+float runtimeInitializationFloat3200;  // 0x011da764
+float runtimeInitializationFloat3202;  // 0x011da79c
+float runtimeInitializationFloat3203;  // 0x011da7b8
+float runtimeInitializationFloat3204;  // 0x011da7f8
+float runtimeInitializationFloat3206;  // 0x011da830
+float runtimeInitializationFloat3207;  // 0x011da84c
+float runtimeInitializationFloat3208;  // 0x011da884
+float runtimeInitializationFloat3210;  // 0x011da8c0
+float runtimeInitializationFloat3211;  // 0x011da8e0
+float runtimeInitializationFloat3212;  // 0x011da924
+float runtimeInitializationFloat3214;  // 0x011da95c
+float runtimeInitializationFloat3215;  // 0x011da978
+float runtimeInitializationFloat3216;  // 0x011da9b0
+float runtimeInitializationFloat3218;  // 0x011da9ec
+float runtimeInitializationFloat3219;  // 0x011daa0c
+float runtimeInitializationFloat3220;  // 0x011daa3c
+float runtimeInitializationFloat3222;  // 0x011daa74
+float runtimeInitializationFloat3223;  // 0x011daa90
+float runtimeInitializationFloat3224;  // 0x011daad8
+float runtimeInitializationFloat3226;  // 0x011dabd4
+float runtimeInitializationFloat3227;  // 0x011dac1c
+float runtimeInitializationFloat3228;  // 0x011dace8
+float runtimeInitializationFloat3230;  // 0x011dad20
+float runtimeInitializationFloat3231;  // 0x011dad3c
+float runtimeInitializationFloat3232;  // 0x011dada8
+float runtimeInitializationFloat3234;  // 0x011dae18
+float runtimeInitializationFloat3235;  // 0x011dae54
+float runtimeInitializationFloat3236;  // 0x011daec8
+float runtimeInitializationFloat3237;  // 0x011daed4
+float runtimeInitializationFloat3238;  // 0x011daee4
+float runtimeInitializationFloat3240;  // 0x011daf1c
+float runtimeInitializationFloat3241;  // 0x011daf38
+float runtimeInitializationFloat3242;  // 0x011daf80
+float runtimeInitializationFloat3244;  // 0x011dafb8
+float runtimeInitializationFloat3245;  // 0x011dafd4
+float runtimeInitializationFloat3246;  // 0x011db010
+float runtimeInitializationFloat3248;  // 0x011db048
+float runtimeInitializationFloat3249;  // 0x011db064
+float runtimeInitializationFloat3250;  // 0x011db08c
+float runtimeInitializationFloat3251;  // 0x011db0a4
+float runtimeInitializationFloat3252;  // 0x011db0e0
+float runtimeInitializationFloat3255;  // 0x011db130
+float runtimeInitializationFloat3256;  // 0x011db134
+float runtimeInitializationFloat3257;  // 0x011db138
+float runtimeInitializationFloat3258;  // 0x011db15c
+float runtimeInitializationFloat3259;  // 0x011db1ec
+float runtimeInitializationFloat3260;  // 0x011db234
+float runtimeInitializationFloat3261;  // 0x011db26c
+float runtimeInitializationFloat3263;  // 0x011db2ec
+float runtimeInitializationFloat3264;  // 0x011db320
+float runtimeInitializationFloat3265;  // 0x011db388
+float runtimeInitializationFloat3267;  // 0x011db48c
+float runtimeInitializationFloat3268;  // 0x011db4cc
+float runtimeInitializationFloat3269;  // 0x011db534
+float runtimeInitializationFloat3271;  // 0x011db584
+float runtimeInitializationFloat3272;  // 0x011db5ac
+float runtimeInitializationFloat3273;  // 0x011db5e8
+float runtimeInitializationFloat3274;  // 0x011db640
+float runtimeInitializationFloat3275;  // 0x011db684
+float runtimeInitializationFloat3277;  // 0x011db710
+float runtimeInitializationFloat3278;  // 0x011db798
+float runtimeInitializationFloat3279;  // 0x011db7e8
+float runtimeInitializationFloat3281;  // 0x011db7fc
+float runtimeInitializationFloat3282;  // 0x011db804
+float runtimeInitializationFloat3283;  // 0x011db810
+float runtimeInitializationFloat3284;  // 0x011db818
+float runtimeInitializationFloat3286;  // 0x011db850
+float runtimeInitializationFloat3287;  // 0x011db86c
+float runtimeInitializationFloat3288;  // 0x011db890
+float runtimeInitializationFloat3290;  // 0x011db8c8
+float runtimeInitializationFloat3291;  // 0x011db8e4
+float runtimeInitializationFloat3292;  // 0x011db908
+float runtimeInitializationFloat3294;  // 0x011db940
+float runtimeInitializationFloat3295;  // 0x011db95c
+float runtimeInitializationFloat3296;  // 0x011db980
+float runtimeInitializationFloat3298;  // 0x011db9b8
+float runtimeInitializationFloat3299;  // 0x011db9d8
+float runtimeInitializationFloat3300;  // 0x011db9fc
+float runtimeInitializationFloat3302;  // 0x011dba34
+float runtimeInitializationFloat3303;  // 0x011dba50
+float runtimeInitializationFloat3304;  // 0x011dba70
+float runtimeInitializationFloat3305;  // 0x011dba7c
+float runtimeInitializationFloat3306;  // 0x011dba84
+float runtimeInitializationFloat3308;  // 0x011dbac8
+float runtimeInitializationFloat3309;  // 0x011dbae4
+float runtimeInitializationFloat3310;  // 0x011dbb08
+float runtimeInitializationFloat3312;  // 0x011dbb40
+float runtimeInitializationFloat3313;  // 0x011dbb5c
+float runtimeInitializationFloat3314;  // 0x011dbb80
+float runtimeInitializationFloat3316;  // 0x011dbbb8
+float runtimeInitializationFloat3317;  // 0x011dbbd8
+float runtimeInitializationFloat3318;  // 0x011dbbf8
+float runtimeInitializationFloat3320;  // 0x011dbc30
+float runtimeInitializationFloat3321;  // 0x011dbc50
+float runtimeInitializationFloat3322;  // 0x011dbc70
+float runtimeInitializationFloat3324;  // 0x011dbcac
+float runtimeInitializationFloat3325;  // 0x011dbcc8
+float runtimeInitializationFloat3326;  // 0x011dbce8
+float runtimeInitializationFloat3328;  // 0x011dbd24
+float runtimeInitializationFloat3329;  // 0x011dbd40
+float runtimeInitializationFloat3330;  // 0x011dbd60
+float runtimeInitializationFloat3332;  // 0x011dbd98
+float runtimeInitializationFloat3333;  // 0x011dbdb4
+float runtimeInitializationFloat3334;  // 0x011dbdd8
+float runtimeInitializationFloat3336;  // 0x011dbe14
+float runtimeInitializationFloat3337;  // 0x011dbe30
+float runtimeInitializationFloat3338;  // 0x011dbe54
+float runtimeInitializationFloat3340;  // 0x011dbe8c
+float runtimeInitializationFloat3341;  // 0x011dbea8
+float runtimeInitializationFloat3342;  // 0x011dbec8
+float runtimeInitializationFloat3344;  // 0x011dbf04
+float runtimeInitializationFloat3345;  // 0x011dbf20
+float runtimeInitializationFloat3346;  // 0x011dbf44
+float runtimeInitializationFloat3348;  // 0x011dbf80
+float runtimeInitializationFloat3349;  // 0x011dbf9c
+float runtimeInitializationFloat3350;  // 0x011dbfbc
+float runtimeInitializationFloat3352;  // 0x011dbff4
+float runtimeInitializationFloat3353;  // 0x011dc014
+float runtimeInitializationFloat3354;  // 0x011dc038
+float runtimeInitializationFloat3356;  // 0x011dc070
+float runtimeInitializationFloat3357;  // 0x011dc08c
+float runtimeInitializationFloat3358;  // 0x011dc0ac
+float runtimeInitializationFloat3360;  // 0x011dc0e4
+float runtimeInitializationFloat3361;  // 0x011dc100
+float runtimeInitializationFloat3362;  // 0x011dc124
+float runtimeInitializationFloat3364;  // 0x011dc160
+float runtimeInitializationFloat3365;  // 0x011dc17c
+float runtimeInitializationFloat3366;  // 0x011dc19c
+float runtimeInitializationFloat3368;  // 0x011dc1d4
+float runtimeInitializationFloat3369;  // 0x011dc1f4
+float runtimeInitializationFloat3370;  // 0x011dc214
+float runtimeInitializationFloat3372;  // 0x011dc250
+float runtimeInitializationFloat3373;  // 0x011dc26c
+float runtimeInitializationFloat3374;  // 0x011dc28c
+float runtimeInitializationFloat3376;  // 0x011dc2c4
+float runtimeInitializationFloat3377;  // 0x011dc2e0
+float runtimeInitializationFloat3378;  // 0x011dc308
+float runtimeInitializationFloat3380;  // 0x011dc344
+float runtimeInitializationFloat3381;  // 0x011dc360
+float runtimeInitializationFloat3382;  // 0x011dc380
+float runtimeInitializationFloat3384;  // 0x011dc3b8
+float runtimeInitializationFloat3385;  // 0x011dc3d4
+float runtimeInitializationFloat3386;  // 0x011dc3f8
+float runtimeInitializationFloat3388;  // 0x011dc430
+float runtimeInitializationFloat3389;  // 0x011dc44c
+float runtimeInitializationFloat3390;  // 0x011dc470
+float runtimeInitializationFloat3392;  // 0x011dc4a8
+float runtimeInitializationFloat3393;  // 0x011dc4c4
+float runtimeInitializationFloat3394;  // 0x011dc4e8
+float runtimeInitializationFloat3396;  // 0x011dc520
+float runtimeInitializationFloat3397;  // 0x011dc53c
+float runtimeInitializationFloat3398;  // 0x011dc564
+float runtimeInitializationFloat3400;  // 0x011dc59c
+float runtimeInitializationFloat3401;  // 0x011dc5b8
+float runtimeInitializationFloat3402;  // 0x011dc5dc
+float runtimeInitializationFloat3404;  // 0x011dc618
+float runtimeInitializationFloat3405;  // 0x011dc634
+float runtimeInitializationFloat3406;  // 0x011dc654
+float runtimeInitializationFloat3408;  // 0x011dc68c
+float runtimeInitializationFloat3409;  // 0x011dc6a8
+float runtimeInitializationFloat3410;  // 0x011dc6d4
+float runtimeInitializationFloat3412;  // 0x011dc6e8
+float runtimeInitializationFloat3413;  // 0x011dc6ec
+float runtimeInitializationFloat3414;  // 0x011dc6f4
+float runtimeInitializationFloat3416;  // 0x011dc734
+float runtimeInitializationFloat3417;  // 0x011dc750
+float runtimeInitializationFloat3418;  // 0x011dc77c
+float runtimeInitializationFloat3420;  // 0x011dc7b4
+float runtimeInitializationFloat3421;  // 0x011dc7d0
+float runtimeInitializationFloat3422;  // 0x011dc7f4
+float runtimeInitializationFloat3424;  // 0x011dc834
+float runtimeInitializationFloat3425;  // 0x011dc850
+float runtimeInitializationFloat3426;  // 0x011dc874
+float runtimeInitializationFloat3428;  // 0x011dc8ac
+float runtimeInitializationFloat3429;  // 0x011dc8c8
+float runtimeInitializationFloat3430;  // 0x011dc8ec
+float runtimeInitializationFloat3432;  // 0x011dc924
+float runtimeInitializationFloat3433;  // 0x011dc940
+float runtimeInitializationFloat3434;  // 0x011dc964
+float runtimeInitializationFloat3436;  // 0x011dc9a0
+float runtimeInitializationFloat3437;  // 0x011dc9bc
+float runtimeInitializationFloat3438;  // 0x011dc9dc
+float runtimeInitializationFloat3440;  // 0x011dca14
+float runtimeInitializationFloat3441;  // 0x011dca30
+float runtimeInitializationFloat3442;  // 0x011dca50
+float runtimeInitializationFloat3443;  // 0x011dca5c
+float runtimeInitializationFloat3444;  // 0x011dca64
+float runtimeInitializationFloat3446;  // 0x011dca9c
+float runtimeInitializationFloat3447;  // 0x011dcab8
+float runtimeInitializationFloat3448;  // 0x011dcadc
+float runtimeInitializationFloat3450;  // 0x011dcb18
+float runtimeInitializationFloat3451;  // 0x011dcb34
+float runtimeInitializationFloat3452;  // 0x011dcb54
+float runtimeInitializationFloat3454;  // 0x011dcb90
+float runtimeInitializationFloat3455;  // 0x011dcbac
+float runtimeInitializationFloat3456;  // 0x011dcbc8
+float runtimeInitializationFloat3457;  // 0x011dcbd8
+float runtimeInitializationFloat3458;  // 0x011dcbe0
+float runtimeInitializationFloat3460;  // 0x011dcc18
+float runtimeInitializationFloat3461;  // 0x011dcc34
+float runtimeInitializationFloat3462;  // 0x011dcc5c
+float runtimeInitializationFloat3464;  // 0x011dcc94
+float runtimeInitializationFloat3465;  // 0x011dccb4
+float runtimeInitializationFloat3466;  // 0x011dccd4
+float runtimeInitializationFloat3468;  // 0x011dcd10
+float runtimeInitializationFloat3469;  // 0x011dcd2c
+float runtimeInitializationFloat3470;  // 0x011dcd4c
+float runtimeInitializationFloat3472;  // 0x011dcd88
+float runtimeInitializationFloat3473;  // 0x011dcda4
+float runtimeInitializationFloat3474;  // 0x011dcdc4
+float runtimeInitializationFloat3476;  // 0x011dcdfc
+float runtimeInitializationFloat3477;  // 0x011dce18
+float runtimeInitializationFloat3478;  // 0x011dce3c
+float runtimeInitializationFloat3480;  // 0x011dce78
+float runtimeInitializationFloat3481;  // 0x011dce94
+float runtimeInitializationFloat3482;  // 0x011dceb4
+float runtimeInitializationFloat3484;  // 0x011dcef0
+float runtimeInitializationFloat3485;  // 0x011dcf0c
+float runtimeInitializationFloat3486;  // 0x011dcf2c
+float runtimeInitializationFloat3488;  // 0x011dcf64
+float runtimeInitializationFloat3489;  // 0x011dcf84
+float runtimeInitializationFloat3490;  // 0x011dcfc4
+float runtimeInitializationFloat3492;  // 0x011dd078
+float runtimeInitializationFloat3493;  // 0x011dd0c4
+float runtimeInitializationFloat3494;  // 0x011dd384
+float runtimeInitializationFloat3496;  // 0x011dd3c0
+float runtimeInitializationFloat3497;  // 0x011dd3fc
+float runtimeInitializationFloat3498;  // 0x011dd54c
+float runtimeInitializationFloat3500;  // 0x011dd5d8
+float runtimeInitializationFloat3501;  // 0x011dd60c
+float runtimeInitializationFloat3502;  // 0x011dd8b0
+float runtimeInitializationFloat3504;  // 0x011dd994
+float runtimeInitializationFloat3505;  // 0x011ddcf8
+float runtimeInitializationFloat3506;  // 0x011ddd44
+float runtimeInitializationFloat3508;  // 0x011ddd58
+float runtimeInitializationFloat3509;  // 0x011ddd5c
+float runtimeInitializationFloat3510;  // 0x011ddd64
+float runtimeInitializationFloat3512;  // 0x011ddd9c
+float runtimeInitializationFloat3513;  // 0x011dddb8
+float runtimeInitializationFloat3514;  // 0x011dddd8
+float runtimeInitializationFloat3515;  // 0x011ddddc
+float runtimeInitializationFloat3516;  // 0x011ddde8
+float runtimeInitializationFloat3518;  // 0x011dde20
+float runtimeInitializationFloat3519;  // 0x011dde3c
+float runtimeInitializationFloat3520;  // 0x011dde60
+float runtimeInitializationFloat3522;  // 0x011dde74
+float runtimeInitializationFloat3523;  // 0x011dde78
+float runtimeInitializationFloat3524;  // 0x011dde80
+float runtimeInitializationFloat3527;  // 0x011ddebc
+float runtimeInitializationFloat3528;  // 0x011ddec0
+float runtimeInitializationFloat3529;  // 0x011ddec4
+float runtimeInitializationFloat3530;  // 0x011ddee0
+float runtimeInitializationFloat3531;  // 0x011ddf00
+float runtimeInitializationFloat3532;  // 0x011ddf04
+float runtimeInitializationFloat3533;  // 0x011ddf08
+float runtimeInitializationFloat3535;  // 0x011ddf1c
+float runtimeInitializationFloat3536;  // 0x011ddf20
+float runtimeInitializationFloat3537;  // 0x011ddf24
+float runtimeInitializationFloat3538;  // 0x011ddf28
+float runtimeInitializationFloat3539;  // 0x011ddf2c
+float runtimeInitializationFloat3540;  // 0x011ddf30
+float runtimeInitializationFloat3541;  // 0x011ddf3c
+float runtimeInitializationFloat3543;  // 0x011ddf74
+float runtimeInitializationFloat3544;  // 0x011ddf90
+float runtimeInitializationFloat3545;  // 0x011ddfb4
+float runtimeInitializationFloat3547;  // 0x011ddfec
+float runtimeInitializationFloat3548;  // 0x011de008
+float runtimeInitializationFloat3549;  // 0x011de02c
+float runtimeInitializationFloat3551;  // 0x011de064
+float runtimeInitializationFloat3552;  // 0x011de080
+float runtimeInitializationFloat3553;  // 0x011de0a0
+float runtimeInitializationFloat3554;  // 0x011de0b0
+float runtimeInitializationFloat3555;  // 0x011de0b8
+float runtimeInitializationFloat3557;  // 0x011de0f0
+float runtimeInitializationFloat3558;  // 0x011de10c
+float runtimeInitializationFloat3559;  // 0x011de240
+float runtimeInitializationFloat3562;  // 0x011de2e4
+float runtimeInitializationFloat3563;  // 0x011de2e8
+float runtimeInitializationFloat3564;  // 0x011de2ec
+float runtimeInitializationFloat3565;  // 0x011de328
+float runtimeInitializationFloat3566;  // 0x011de344
+float runtimeInitializationFloat3568;  // 0x011de358
+float runtimeInitializationFloat3569;  // 0x011de35c
+float runtimeInitializationFloat3570;  // 0x011de3e4
+float runtimeInitializationFloat3572;  // 0x011de41c
+float runtimeInitializationFloat3573;  // 0x011de438
+float runtimeInitializationFloat3574;  // 0x011de468
+float runtimeInitializationFloat3576;  // 0x011de4b8
+float runtimeInitializationFloat3577;  // 0x011de4d4
+float runtimeInitializationFloat3578;  // 0x011de508
+float runtimeInitializationFloat3580;  // 0x011de540
+float runtimeInitializationFloat3581;  // 0x011de55c
+float runtimeInitializationFloat3582;  // 0x011de57c
+float runtimeInitializationFloat3583;  // 0x011de588
+float runtimeInitializationFloat3584;  // 0x011de590
+float runtimeInitializationFloat3586;  // 0x011de5c8
+float runtimeInitializationFloat3587;  // 0x011de5e4
+float runtimeInitializationFloat3588;  // 0x011de608
+float runtimeInitializationFloat3590;  // 0x011de640
+float runtimeInitializationFloat3591;  // 0x011de65c
+float runtimeInitializationFloat3592;  // 0x011de67c
+float runtimeInitializationFloat3593;  // 0x011de688
+float runtimeInitializationFloat3594;  // 0x011de68c
+float runtimeInitializationFloat3595;  // 0x011de690
+float runtimeInitializationFloat3596;  // 0x011de698
+float runtimeInitializationFloat3598;  // 0x011de6d0
+float runtimeInitializationFloat3599;  // 0x011de6ec
+float runtimeInitializationFloat3600;  // 0x011de718
+float runtimeInitializationFloat3601;  // 0x011de73c
+float runtimeInitializationFloat3602;  // 0x011de750
+float runtimeInitializationFloat3604;  // 0x011de788
+float runtimeInitializationFloat3605;  // 0x011de7a4
+float runtimeInitializationFloat3606;  // 0x011de818
+float runtimeInitializationFloat3609;  // 0x011de8d4
+float runtimeInitializationFloat3610;  // 0x011de8d8
+float runtimeInitializationFloat3611;  // 0x011de8dc
+float runtimeInitializationFloat3612;  // 0x011de938
+float runtimeInitializationFloat3613;  // 0x011dea64
+float runtimeInitializationFloat3615;  // 0x011debec
+float runtimeInitializationFloat3616;  // 0x011deca8
+float runtimeInitializationFloat3618;  // 0x011decf0
+float runtimeInitializationFloat3619;  // 0x011decf4
+float runtimeInitializationFloat3620;  // 0x011ded04
+float runtimeInitializationFloat3621;  // 0x011ded40
+float runtimeInitializationFloat3622;  // 0x011dedd4
+float runtimeInitializationFloat3623;  // 0x011defbc
+float runtimeInitializationFloat3625;  // 0x011df02c
+float runtimeInitializationFloat3626;  // 0x011df048
+float runtimeInitializationFloat3627;  // 0x011df06c
+float runtimeInitializationFloat3629;  // 0x011df0a4
+float runtimeInitializationFloat3630;  // 0x011df0c8
+float runtimeInitializationFloat3631;  // 0x011df0ec
+float runtimeInitializationFloat3633;  // 0x011df13c
+float runtimeInitializationFloat3634;  // 0x011df158
+float runtimeInitializationFloat3635;  // 0x011df17c
+float runtimeInitializationFloat3637;  // 0x011df190
+float runtimeInitializationFloat3638;  // 0x011df194
+float runtimeInitializationFloat3639;  // 0x011df1ac
+float runtimeInitializationFloat3642;  // 0x011df204
+float runtimeInitializationFloat3643;  // 0x011df208
+float runtimeInitializationFloat3644;  // 0x011df20c
+float runtimeInitializationFloat3645;  // 0x011df234
+float runtimeInitializationFloat3646;  // 0x011df688
+float runtimeInitializationFloat3649;  // 0x011df774
+float runtimeInitializationFloat3650;  // 0x011df778
+float runtimeInitializationFloat3651;  // 0x011df77c
+float runtimeInitializationFloat3652;  // 0x011df834
+float runtimeInitializationFloat3653;  // 0x011df888
+float runtimeInitializationFloat3655;  // 0x011df8c0
+float runtimeInitializationFloat3656;  // 0x011df8dc
+float runtimeInitializationFloat3657;  // 0x011df900
+float runtimeInitializationFloat3659;  // 0x011df938
+float runtimeInitializationFloat3660;  // 0x011df960
+float runtimeInitializationFloat3661;  // 0x011df984
+float runtimeInitializationFloat3663;  // 0x011df9bc
+float runtimeInitializationFloat3664;  // 0x011df9d8
+float runtimeInitializationFloat3665;  // 0x011df9f8
+float runtimeInitializationFloat3666;  // 0x011df9fc
+float runtimeInitializationFloat3667;  // 0x011dfa00
+float runtimeInitializationFloat3668;  // 0x011dfa04
+float runtimeInitializationFloat3669;  // 0x011dfa08
+float runtimeInitializationFloat3670;  // 0x011dfa0c
+float runtimeInitializationFloat3671;  // 0x011dfa1c
+float runtimeInitializationFloat3674;  // 0x011dfaf0
+float runtimeInitializationFloat3675;  // 0x011dfaf4
+float runtimeInitializationFloat3676;  // 0x011dfaf8
+float runtimeInitializationFloat3677;  // 0x011dfb2c
+float runtimeInitializationFloat3678;  // 0x011dfb5c
+float runtimeInitializationFloat3680;  // 0x011dfc34
+float runtimeInitializationFloat3681;  // 0x011dfc68
+float runtimeInitializationFloat3682;  // 0x011dfca0
+float runtimeInitializationFloat3684;  // 0x011dfcd8
+float runtimeInitializationFloat3685;  // 0x011dfcf4
+float runtimeInitializationFloat3686;  // 0x011dfd18
+float runtimeInitializationFloat3688;  // 0x011dfd50
+float runtimeInitializationFloat3689;  // 0x011dfd6c
+float runtimeInitializationFloat3690;  // 0x011dfd90
+float runtimeInitializationFloat3692;  // 0x011dfdc8
+float runtimeInitializationFloat3693;  // 0x011dfde4
+float runtimeInitializationFloat3694;  // 0x011dfe08
+float runtimeInitializationFloat3696;  // 0x011dfe3c
+float runtimeInitializationFloat3697;  // 0x011dfe48
+float runtimeInitializationFloat3698;  // 0x011dfe50
+float runtimeInitializationFloat3700;  // 0x011dfe88
+float runtimeInitializationFloat3701;  // 0x011dfea4
+float runtimeInitializationFloat3702;  // 0x011dfedc
+float runtimeInitializationFloat3703;  // 0x011dfee8
+float runtimeInitializationFloat3704;  // 0x011dfef0
+float runtimeInitializationFloat3706;  // 0x011dff28
+float runtimeInitializationFloat3707;  // 0x011dff44
+float runtimeInitializationFloat3708;  // 0x011dff64
+float runtimeInitializationFloat3709;  // 0x011dff68
+float runtimeInitializationFloat3710;  // 0x011dff70
+float runtimeInitializationFloat3712;  // 0x011dffa8
+float runtimeInitializationFloat3713;  // 0x011dffc4
+float runtimeInitializationFloat3714;  // 0x011dffec
+float runtimeInitializationFloat3716;  // 0x011e0024
+float runtimeInitializationFloat3717;  // 0x011e0040
+float runtimeInitializationFloat3718;  // 0x011e0064
+float runtimeInitializationFloat3720;  // 0x011e00a4
+float runtimeInitializationFloat3721;  // 0x011e00c0
+float runtimeInitializationFloat3722;  // 0x011e0144
+float runtimeInitializationFloat3724;  // 0x011e0158
+float runtimeInitializationFloat3725;  // 0x011e0160
+float runtimeInitializationFloat3727;  // 0x011e0198
+float runtimeInitializationFloat3728;  // 0x011e01b4
+float runtimeInitializationFloat3729;  // 0x011e01e4
+float runtimeInitializationFloat3732;  // 0x011e0268
+float runtimeInitializationFloat3733;  // 0x011e026c
+float runtimeInitializationFloat3734;  // 0x011e0270
+float runtimeInitializationFloat3735;  // 0x011e02ac
+float runtimeInitializationFloat3736;  // 0x011e02d8
+float runtimeInitializationFloat3738;  // 0x011e0310
+float runtimeInitializationFloat3739;  // 0x011e032c
+float runtimeInitializationFloat3740;  // 0x011e0364
+float runtimeInitializationFloat3743;  // 0x011e03c8
+float runtimeInitializationFloat3744;  // 0x011e03cc
+float runtimeInitializationFloat3745;  // 0x011e03d0
+float runtimeInitializationFloat3746;  // 0x011e03ec
+float runtimeInitializationFloat3747;  // 0x011e0414
+float runtimeInitializationFloat3749;  // 0x011e0470
+float runtimeInitializationFloat3750;  // 0x011e04b0
+float runtimeInitializationFloat3751;  // 0x011e04d0
+float runtimeInitializationFloat3753;  // 0x011e0508
+float runtimeInitializationFloat3754;  // 0x011e0524
+float runtimeInitializationFloat3755;  // 0x011e0554
+float runtimeInitializationFloat3758;  // 0x011e059c
+float runtimeInitializationFloat3759;  // 0x011e05a0
+float runtimeInitializationFloat3760;  // 0x011e05a4
+float runtimeInitializationFloat3761;  // 0x011e05cc
+float runtimeInitializationFloat3762;  // 0x011e0754
+float runtimeInitializationFloat3763;  // 0x011e0758
+float runtimeInitializationFloat3764;  // 0x011e07fc
+float runtimeInitializationFloat3767;  // 0x011e0a3c
+float runtimeInitializationFloat3768;  // 0x011e0a40
+float runtimeInitializationFloat3769;  // 0x011e0a44
+float runtimeInitializationFloat3770;  // 0x011e0b14
+float runtimeInitializationFloat3771;  // 0x011e0d90
+float runtimeInitializationFloat3773;  // 0x011e0dc8
+float runtimeInitializationFloat3774;  // 0x011e0de4
+float runtimeInitializationFloat3775;  // 0x011e0e3c
+float runtimeInitializationFloat3778;  // 0x011f1294
+float runtimeInitializationFloat3779;  // 0x011f1298
+float runtimeInitializationFloat3780;  // 0x011f129c
+float runtimeInitializationFloat3781;  // 0x011f12b8
+float runtimeInitializationFloat3782;  // 0x011f12e0
+float runtimeInitializationFloat3784;  // 0x011f1318
+float runtimeInitializationFloat3785;  // 0x011f1334
+float runtimeInitializationFloat3786;  // 0x011f1358
+float runtimeInitializationFloat3788;  // 0x011f1394
+float runtimeInitializationFloat3789;  // 0x011f13b0
+float runtimeInitializationFloat3790;  // 0x011f1490
+float runtimeInitializationFloat3792;  // 0x011f14c8
+float runtimeInitializationFloat3793;  // 0x011f14e4
+float runtimeInitializationFloat3794;  // 0x011f1508
+float runtimeInitializationFloat3797;  // 0x011f1544
+float runtimeInitializationFloat3798;  // 0x011f1548
+float runtimeInitializationFloat3799;  // 0x011f154c
+float runtimeInitializationFloat3800;  // 0x011f1568
+float runtimeInitializationFloat3801;  // 0x011f1594
+float runtimeInitializationFloat3804;  // 0x011f1604
+float runtimeInitializationFloat3805;  // 0x011f1608
+float runtimeInitializationFloat3806;  // 0x011f160c
+float runtimeInitializationFloat3807;  // 0x011f1628
+float runtimeInitializationFloat3808;  // 0x011f1648
+float runtimeInitializationFloat3811;  // 0x011f16a8
+float runtimeInitializationFloat3812;  // 0x011f16ac
+float runtimeInitializationFloat3813;  // 0x011f16b0
+float runtimeInitializationFloat3814;  // 0x011f16d8
+float runtimeInitializationFloat3815;  // 0x011f1710
+float runtimeInitializationFloat3818;  // 0x011f174c
+float runtimeInitializationFloat3819;  // 0x011f1750
+float runtimeInitializationFloat3820;  // 0x011f1754
+float runtimeInitializationFloat3821;  // 0x011f177c
+float runtimeInitializationFloat3822;  // 0x011f17e0
+float runtimeInitializationFloat3823;  // 0x011f17ec
+float runtimeInitializationFloat3824;  // 0x011f17f4
+float runtimeInitializationFloat3827;  // 0x011f1854
+float runtimeInitializationFloat3828;  // 0x011f1864
+float runtimeInitializationFloat3829;  // 0x011f1868
+float runtimeInitializationFloat3830;  // 0x011f1890
+float runtimeInitializationFloat3831;  // 0x011f18c8
+float runtimeInitializationFloat3834;  // 0x011f1910
+float runtimeInitializationFloat3835;  // 0x011f1914
+float runtimeInitializationFloat3836;  // 0x011f1918
+float runtimeInitializationFloat3837;  // 0x011f1934
+float runtimeInitializationFloat3838;  // 0x011f195c
+float runtimeInitializationFloat3842;  // 0x011f19a4
+float runtimeInitializationFloat3843;  // 0x011f19a8
+float runtimeInitializationFloat3844;  // 0x011f19ac
+float runtimeInitializationFloat3845;  // 0x011f19c8
+float runtimeInitializationFloat3846;  // 0x011f19e8
+float runtimeInitializationFloat3847;  // 0x011f19f4
+float runtimeInitializationFloat3848;  // 0x011f19f8
+float runtimeInitializationFloat3849;  // 0x011f1a04
+float runtimeInitializationFloat3850;  // 0x011f1a08
+float runtimeInitializationFloat3851;  // 0x011f1a14
+float runtimeInitializationFloat3852;  // 0x011f1a28
+float runtimeInitializationFloat3856;  // 0x011f1a8c
+float runtimeInitializationFloat3857;  // 0x011f1a90
+float runtimeInitializationFloat3858;  // 0x011f1a94
+float runtimeInitializationFloat3859;  // 0x011f1abc
+float runtimeInitializationFloat3860;  // 0x011f1aec
+float runtimeInitializationFloat3863;  // 0x011f1b30
+float runtimeInitializationFloat3864;  // 0x011f1b4c
+float runtimeInitializationFloat3865;  // 0x011f1b70
+float runtimeInitializationFloat3868;  // 0x011f1bb4
+float runtimeInitializationFloat3869;  // 0x011f1bd0
+float runtimeInitializationFloat3870;  // 0x011f1bf4
+float runtimeInitializationFloat3871;  // 0x011f1bf8
+float runtimeInitializationFloat3872;  // 0x011f1c04
+float runtimeInitializationFloat3875;  // 0x011f1c60
+float runtimeInitializationFloat3876;  // 0x011f1c8c
+float runtimeInitializationFloat3877;  // 0x011f1cb8
+float runtimeInitializationFloat3881;  // 0x011f1cf4
+float runtimeInitializationFloat3882;  // 0x011f1cf8
+float runtimeInitializationFloat3883;  // 0x011f1cfc
+float runtimeInitializationFloat3884;  // 0x011f1d18
+float runtimeInitializationFloat3885;  // 0x011f1d3c
+float runtimeInitializationFloat3888;  // 0x011f1d78
+float runtimeInitializationFloat3889;  // 0x011f1d94
+float runtimeInitializationFloat3890;  // 0x011f1dc4
+float runtimeInitializationFloat3893;  // 0x011f1dfc
+float runtimeInitializationFloat3894;  // 0x011f1e18
+float runtimeInitializationFloat3895;  // 0x011f1e3c
+float runtimeInitializationFloat3898;  // 0x011f1e74
+float runtimeInitializationFloat3899;  // 0x011f1e90
+float runtimeInitializationFloat3900;  // 0x011f1eb4
+float runtimeInitializationFloat3903;  // 0x011f1eec
+float runtimeInitializationFloat3904;  // 0x011f1f08
+float runtimeInitializationFloat3905;  // 0x011f1f2c
+float runtimeInitializationFloat3908;  // 0x011f1f64
+float runtimeInitializationFloat3909;  // 0x011f1f80
+float runtimeInitializationFloat3910;  // 0x011f1fa4
+float runtimeInitializationFloat3913;  // 0x011f1fdc
+float runtimeInitializationFloat3914;  // 0x011f1ff8
+float runtimeInitializationFloat3915;  // 0x011f202c
+float runtimeInitializationFloat3918;  // 0x011f2064
+float runtimeInitializationFloat3919;  // 0x011f2080
+float runtimeInitializationFloat3920;  // 0x011f20a8
+float runtimeInitializationFloat3923;  // 0x011f20f8
+float runtimeInitializationFloat3924;  // 0x011f2120
+float runtimeInitializationFloat3925;  // 0x011f2140
+float runtimeInitializationFloat3928;  // 0x011f2178
+float runtimeInitializationFloat3929;  // 0x011f2194
+float runtimeInitializationFloat3930;  // 0x011f2218
+float runtimeInitializationFloat3934;  // 0x011f22c0
+float runtimeInitializationFloat3935;  // 0x011f22c4
+float runtimeInitializationFloat3936;  // 0x011f22c8
+float runtimeInitializationFloat3937;  // 0x011f22f0
+float runtimeInitializationFloat3938;  // 0x011f2328
+float runtimeInitializationFloat3941;  // 0x011f2360
+float runtimeInitializationFloat3942;  // 0x011f237c
+float runtimeInitializationFloat3943;  // 0x011f23a0
+float runtimeInitializationFloat3946;  // 0x011f23d8
+float runtimeInitializationFloat3947;  // 0x011f23f4
+float runtimeInitializationFloat3948;  // 0x011f2418
+float runtimeInitializationFloat3951;  // 0x011f2450
+float runtimeInitializationFloat3952;  // 0x011f246c
+float runtimeInitializationFloat3953;  // 0x011f2490
+float runtimeInitializationFloat3957;  // 0x011f24cc
+float runtimeInitializationFloat3958;  // 0x011f24d0
+float runtimeInitializationFloat3959;  // 0x011f24d4
+float runtimeInitializationFloat3960;  // 0x011f24f4
+float runtimeInitializationFloat3961;  // 0x011f2514
+float runtimeInitializationFloat3965;  // 0x011f2550
+float runtimeInitializationFloat3966;  // 0x011f2554
+float runtimeInitializationFloat3967;  // 0x011f2558
+float runtimeInitializationFloat3968;  // 0x011f2574
+float runtimeInitializationFloat3969;  // 0x011f2598
+float runtimeInitializationFloat3973;  // 0x011f25d4
+float runtimeInitializationFloat3974;  // 0x011f25d8
+float runtimeInitializationFloat3975;  // 0x011f25dc
+float runtimeInitializationFloat3976;  // 0x011f25f8
+float runtimeInitializationFloat3977;  // 0x011f261c
+float runtimeInitializationFloat3981;  // 0x011f2658
+float runtimeInitializationFloat3982;  // 0x011f265c
+float runtimeInitializationFloat3983;  // 0x011f2660
+float runtimeInitializationFloat3984;  // 0x011f267c
+float runtimeInitializationFloat3985;  // 0x011f26a0
+float runtimeInitializationFloat3989;  // 0x011f26dc
+float runtimeInitializationFloat3990;  // 0x011f26e0
+float runtimeInitializationFloat3991;  // 0x011f26e4
+float runtimeInitializationFloat3992;  // 0x011f2700
+float runtimeInitializationFloat3993;  // 0x011f2724
+float runtimeInitializationFloat3997;  // 0x011f2760
+float runtimeInitializationFloat3998;  // 0x011f2764
+float runtimeInitializationFloat3999;  // 0x011f2768
+float runtimeInitializationFloat4000;  // 0x011f2784
+float runtimeInitializationFloat4001;  // 0x011f27a8
+float runtimeInitializationFloat4005;  // 0x011f27e4
+float runtimeInitializationFloat4006;  // 0x011f27e8
+float runtimeInitializationFloat4007;  // 0x011f27ec
+float runtimeInitializationFloat4008;  // 0x011f2808
+float runtimeInitializationFloat4009;  // 0x011f282c
+float runtimeInitializationFloat4013;  // 0x011f2868
+float runtimeInitializationFloat4014;  // 0x011f286c
+float runtimeInitializationFloat4015;  // 0x011f2870
+float runtimeInitializationFloat4016;  // 0x011f288c
+float runtimeInitializationFloat4017;  // 0x011f28b0
+float runtimeInitializationFloat4020;  // 0x011f28e8
+float runtimeInitializationFloat4021;  // 0x011f2904
+float runtimeInitializationFloat4022;  // 0x011f2928
+float runtimeInitializationFloat4025;  // 0x011f2960
+float runtimeInitializationFloat4026;  // 0x011f297c
+float runtimeInitializationFloat4027;  // 0x011f29a0
+float runtimeInitializationFloat4031;  // 0x011f29dc
+float runtimeInitializationFloat4032;  // 0x011f29e0
+float runtimeInitializationFloat4033;  // 0x011f29e4
+float runtimeInitializationFloat4034;  // 0x011f2a00
+float runtimeInitializationFloat4035;  // 0x011f2a24
+float runtimeInitializationFloat4038;  // 0x011f2a5c
+float runtimeInitializationFloat4039;  // 0x011f2a78
+float runtimeInitializationFloat4040;  // 0x011f2aa8
+float runtimeInitializationFloat4044;  // 0x011f2b50
+float runtimeInitializationFloat4045;  // 0x011f2b54
+float runtimeInitializationFloat4046;  // 0x011f2b58
+float runtimeInitializationFloat4047;  // 0x011f2bec
+float runtimeInitializationFloat4048;  // 0x011f2c2c
+float runtimeInitializationFloat4051;  // 0x011f2c64
+float runtimeInitializationFloat4052;  // 0x011f2c80
+float runtimeInitializationFloat4053;  // 0x011f2ca4
+float runtimeInitializationFloat4056;  // 0x011f2cdc
+float runtimeInitializationFloat4057;  // 0x011f2cf8
+float runtimeInitializationFloat4058;  // 0x011f2d28
+float runtimeInitializationFloat4061;  // 0x011f2d60
+float runtimeInitializationFloat4062;  // 0x011f2d7c
+float runtimeInitializationFloat4063;  // 0x011f2da0
+float runtimeInitializationFloat4067;  // 0x011f2ddc
+float runtimeInitializationFloat4068;  // 0x011f2de0
+float runtimeInitializationFloat4069;  // 0x011f2de4
+float runtimeInitializationFloat4070;  // 0x011f2e00
+float runtimeInitializationFloat4071;  // 0x011f2e24
+float runtimeInitializationFloat4074;  // 0x011f2e5c
+float runtimeInitializationFloat4075;  // 0x011f2e78
+float runtimeInitializationFloat4076;  // 0x011f2e9c
+float runtimeInitializationFloat4079;  // 0x011f2ed4
+float runtimeInitializationFloat4080;  // 0x011f2ef0
+float runtimeInitializationFloat4081;  // 0x011f2f20
+float runtimeInitializationFloat4085;  // 0x011f2f5c
+float runtimeInitializationFloat4086;  // 0x011f2f60
+float runtimeInitializationFloat4087;  // 0x011f2f64
+float runtimeInitializationFloat4088;  // 0x011f2f80
+float runtimeInitializationFloat4089;  // 0x011f2fa4
+float runtimeInitializationFloat4092;  // 0x011f2fdc
+float runtimeInitializationFloat4093;  // 0x011f2ff8
+float runtimeInitializationFloat4094;  // 0x011f301c
+float runtimeInitializationFloat4097;  // 0x011f3054
+float runtimeInitializationFloat4098;  // 0x011f3070
+float runtimeInitializationFloat4099;  // 0x011f3094
+float runtimeInitializationFloat4103;  // 0x011f30d0
+float runtimeInitializationFloat4104;  // 0x011f30d4
+float runtimeInitializationFloat4105;  // 0x011f30d8
+float runtimeInitializationFloat4106;  // 0x011f30f4
+float runtimeInitializationFloat4107;  // 0x011f3118
+float runtimeInitializationFloat4111;  // 0x011f3154
+float runtimeInitializationFloat4112;  // 0x011f3158
+float runtimeInitializationFloat4113;  // 0x011f315c
+float runtimeInitializationFloat4114;  // 0x011f3178
+float runtimeInitializationFloat4115;  // 0x011f319c
+float runtimeInitializationFloat4118;  // 0x011f31e0
+float runtimeInitializationFloat4119;  // 0x011f31fc
+float runtimeInitializationFloat4120;  // 0x011f3220
+float runtimeInitializationFloat4123;  // 0x011f3258
+float runtimeInitializationFloat4124;  // 0x011f3274
+float runtimeInitializationFloat4125;  // 0x011f32e0
+float runtimeInitializationFloat4126;  // 0x011f32e4
+float runtimeInitializationFloat4127;  // 0x011f33ac
+float runtimeInitializationFloat4128;  // 0x011f33b0
+float runtimeInitializationFloat4129;  // 0x011f3404
+float runtimeInitializationFloat4130;  // 0x011f3408
+float runtimeInitializationFloat4131;  // 0x011f34d0
+float runtimeInitializationFloat4132;  // 0x011f34d4
+float runtimeInitializationFloat4133;  // 0x011f3518
+float runtimeInitializationFloat4134;  // 0x011f351c
+float runtimeInitializationFloat4135;  // 0x011f3528
+float runtimeInitializationFloat4136;  // 0x011f352c
+float runtimeInitializationFloat4137;  // 0x011f353c
+float runtimeInitializationFloat4138;  // 0x011f3540
+float runtimeInitializationFloat4139;  // 0x011f3550
+float runtimeInitializationFloat4140;  // 0x011f3554
+float runtimeInitializationFloat4141;  // 0x011f3580
+float runtimeInitializationFloat4142;  // 0x011f3584
+float runtimeInitializationFloat4143;  // 0x011f3590
+float runtimeInitializationFloat4144;  // 0x011f3594
+float runtimeInitializationFloat4145;  // 0x011f6c14
+float runtimeInitializationFloat4146;  // 0x011f6c20
+float runtimeInitializationFloat4147;  // 0x011f6c24
+float runtimeInitializationFloat4148;  // 0x011f6c30
+float runtimeInitializationFloat4149;  // 0x011f6c34
+float runtimeInitializationFloat4150;  // 0x011f6c40
+float runtimeInitializationFloat4151;  // 0x011f6c44
+float runtimeInitializationFloat4152;  // 0x011f6c50
+float runtimeInitializationFloat4153;  // 0x011f6c54
+float runtimeInitializationFloat4154;  // 0x011f6c60
+float runtimeInitializationFloat4155;  // 0x011f6c68
+float runtimeInitializationFloat4156;  // 0x011f6c74
+float runtimeInitializationFloat4157;  // 0x011f8b80
+float runtimeInitializationFloat4158;  // 0x011f8ba0
+float runtimeInitializationFloat4159;  // 0x011f8bc0
+float runtimeInitializationFloat4160;  // 0x011f8c14
+float runtimeInitializationFloat4161;  // 0x011f8c30
+float runtimeInitializationFloat4162;  // 0x011f8c4c
+float runtimeInitializationFloat4163;  // 0x011f8c98
+float runtimeInitializationFloat4164;  // 0x011f8c9c
+float runtimeInitializationFloat4165;  // 0x011f8ca0
+float runtimeInitializationFloat4166;  // 0x011f8d38
+float runtimeInitializationFloat4167;  // 0x011f8d3c
+float runtimeInitializationFloat4168;  // 0x011f8d40
+float runtimeInitializationFloat4169;  // 0x011f8d44
+float runtimeInitializationFloat4170;  // 0x011f8d48
+float runtimeInitializationFloat4171;  // 0x011f8d4c
+float runtimeInitializationFloat4172;  // 0x011f8d58
+float runtimeInitializationFloat4173;  // 0x011f8d5c
+float runtimeInitializationFloat4174;  // 0x011f8d60
+float runtimeInitializationFloat4175;  // 0x011f8d64
+float runtimeInitializationFloat4176;  // 0x011f8d68
+float runtimeInitializationFloat4177;  // 0x011f8d6c
+float runtimeInitializationFloat4178;  // 0x011f8d70
+float runtimeInitializationFloat4179;  // 0x011f8d74
+float runtimeInitializationFloat4180;  // 0x011f8d78
+float runtimeInitializationFloat4181;  // 0x011f8d8c
+float runtimeInitializationFloat4182;  // 0x011f8d90
+float runtimeInitializationFloat4183;  // 0x011f8d94
+float runtimeInitializationFloat4184;  // 0x011f8e20
+float runtimeInitializationFloat4185;  // 0x011f8e24
+float runtimeInitializationFloat4186;  // 0x011f8e28
+float runtimeInitializationFloat4187;  // 0x011f8e4c
+float runtimeInitializationFloat4188;  // 0x011f8e50
+float runtimeInitializationFloat4189;  // 0x011f8e54
+float runtimeInitializationFloat4190;  // 0x011f8e58
+float runtimeInitializationFloat4191;  // 0x011f8e5c
+float runtimeInitializationFloat4192;  // 0x011f8e60
+float runtimeInitializationFloat4193;  // 0x011f8e64
+float runtimeInitializationFloat4194;  // 0x011f8e68
+float runtimeInitializationFloat4195;  // 0x011f8e6c
+float runtimeInitializationFloat4196;  // 0x011f8e70
+float runtimeInitializationFloat4197;  // 0x011f8e74
+float runtimeInitializationFloat4198;  // 0x011f8e78
+float runtimeInitializationFloat4199;  // 0x011f8e7c
+float runtimeInitializationFloat4200;  // 0x011f8e80
+float runtimeInitializationFloat4201;  // 0x011f8e84
+float runtimeInitializationFloat4202;  // 0x011f8e88
+float runtimeInitializationFloat4203;  // 0x011f8e8c
+float runtimeInitializationFloat4204;  // 0x011f8e90
+float runtimeInitializationFloat4205;  // 0x011f8e94
+float runtimeInitializationFloat4206;  // 0x011f8e98
+float runtimeInitializationFloat4207;  // 0x011f8ea8
+float runtimeInitializationFloat4208;  // 0x011f8ed4
+float runtimeInitializationFloat4209;  // 0x011f8ed8
+float runtimeInitializationFloat4210;  // 0x011f8edc
+float runtimeInitializationFloat4211;  // 0x011f8ee0
+float runtimeInitializationFloat4212;  // 0x011f8ee4
+float runtimeInitializationFloat4213;  // 0x011f8ee8
+float runtimeInitializationFloat4214;  // 0x011f8eec
+float runtimeInitializationFloat4215;  // 0x011f8ef0
+float runtimeInitializationFloat4216;  // 0x011f8ef4
+float runtimeInitializationFloat4217;  // 0x011f8ef8
+float runtimeInitializationFloat4218;  // 0x011f8efc
+float runtimeInitializationFloat4219;  // 0x011f8f00
+float runtimeInitializationFloat4220;  // 0x011f8f10
+float runtimeInitializationFloat4221;  // 0x011f8f14
+float runtimeInitializationFloat4222;  // 0x012031cc

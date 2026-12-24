@@ -3,10 +3,17 @@
 #include <xmmintrin.h>
 #include "hkVector4.h"
 
+#ifndef __clang__   // as in hkVector4.h
 extern "C" __m128 _mm_setr_ps(float, float, float, float);
 extern "C" __m128 _mm_setzero_ps(void);
 extern "C" __m128 _mm_set_ps1(float);
 extern "C" __m128 _mm_mul_ps(__m128, __m128);
+#else   // declared only where no header has (a unit with its own __m128)
+__if_not_exists(_mm_setr_ps) { extern "C" __m128 _mm_setr_ps(float, float, float, float); }
+__if_not_exists(_mm_setzero_ps) { extern "C" __m128 _mm_setzero_ps(void); }
+__if_not_exists(_mm_set_ps1) { extern "C" __m128 _mm_set_ps1(float); }
+__if_not_exists(_mm_mul_ps) { extern "C" __m128 _mm_mul_ps(__m128, __m128); }
+#endif
 
 class hkBool;
 class hkVector4Comparisonq;
@@ -124,7 +131,7 @@ public:
     void setSelect4(const hkVector4Comparisonq& comp, const hkVector4q& trueValue, const hkVector4q& falseValue);
     void _setRotatedInverseDir(const hkMatrix3q& r, const hkVector4q& b);
     void SetRotatedDirection(const hkMatrix3q& r, const hkVector4q& b) throw();
-    void SetRotatedDirection(const hkMatrix3& r, const hkVector4q& b) throw(); // exe: 0x00c7f700
+    void SetRotatedDirection(const hkMatrix3& quat, const hkVector4q& direction) throw(); // exe: 0x00c7f700
     void SetRotatedDirection(const hkRotationq& r, const hkVector4q& b);
     void SetTransformedPoint(const hkTransformq& a, const hkVector4q& bIn);
     void setTransformedPos_00c7f640(const hkTransform& t, const hkVector4q& v);

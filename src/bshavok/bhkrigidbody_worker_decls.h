@@ -83,7 +83,11 @@ class bhkRigidBodyPrefix
     }
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 86
 FNV_STATIC_ASSERT(sizeof(bhkRigidBodyPrefix) == 0x20);
+#endif
+#line 87
 FNV_STATIC_ASSERT(offsetof(bhkRigidBodyPrefix, m_pHavokObject) == 8);
 struct __declspec(align(16)) bhkrigidbody_vector
 {
@@ -94,10 +98,11 @@ struct __declspec(align(16)) bhkrigidbody_vector
         return *this;
     }
 };
-class BhkRigidBody : public bhkRigidBodyPrefix
+// pdb: structure bhkRigidBodyCinfo, size 0xe0, bases: hkEntityCinfo, 1 members
+class bhkRigidBodyCinfo : public bhkRigidBodyPrefix // src: XBOX_RETAIL_PDB 0x00c8f510 (first retail link of 1 high-tier links to its methods; old: BhkRigidBody)
 {
   public:
-    WorldPhysicsSettings rigidBody;
-    BhkRigidBody();
+    WorldPhysicsSettings hk; // src: XBOX_RETAIL_PDB +0x20 (old: rigidBody)
+    bhkRigidBodyCinfo();
 };
 #endif

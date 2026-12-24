@@ -43,7 +43,7 @@ class TopicMenuController
     // TopicMenuController& __cdecl TopicMenuController::*(const TopicMenuController&)
     // void* __cdecl TopicMenuController::*(unsigned int)
     BSSimpleList<MenuTopic*>* MenuTopicManager_GetCurrentTopicList();
-    bool SelectTopic(bool advance);
+    bool SelectTopic(bool abSkipGreeting);
     bool AdvanceTopic();
     MenuTopic* GetSelectedTopic();
     MenuTopic* GetFirstTopic();
@@ -53,11 +53,15 @@ class TopicMenuController
     void BuildTopicList(BSSimpleList<TESTopic*>*, bool, bool, TESTopic*);
     TopicMenuController();
     static TopicMenuController* GetInstance();
-    void RunTopicResultScript();
+    void ProcessCurrentTopic();
 };
 #pragma pack(pop)
 extern TopicMenuController* g_011ddde4;
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 60
 FNV_STATIC_ASSERT(sizeof(TopicMenuController) == 24);
+#endif
+#line 61
 FNV_STATIC_ASSERT(offsetof(TopicMenuController, m_pCurrentTopicList) == 0);
 FNV_STATIC_ASSERT(offsetof(TopicMenuController, m_kTopicListStack) == 4);
 FNV_STATIC_ASSERT(offsetof(TopicMenuController, m_pDialogueSpeaker) == 12);

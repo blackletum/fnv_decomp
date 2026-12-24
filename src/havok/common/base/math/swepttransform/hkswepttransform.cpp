@@ -106,7 +106,11 @@ typedef union __declspec(intrin_type) __declspec(align(16)) {
     float m128_f32[4];
     unsigned __int64 m128_u64[2];
 } __m128, LocalM128;
+#ifdef __clang__   // clang: an extern "C" function is one function in every namespace; this unit's own SSE view stays its own
+extern "C++" LocalM128 _mm_setzero_ps(void);
+#else
 extern "C" LocalM128 _mm_setzero_ps(void);
+#endif
 struct Swept_00cf2410_Sub
 {
     void hkSweptTransform_initSweptTransform(LocalM128 const* a, LocalM128 const* b);
@@ -157,6 +161,8 @@ struct Swept_00cf2410
 // Passes position and rotation to one method, passes rotation to another, stores position, sets m_inverseTime to 1.0f, and zeroes m_vVector.
 // @fnv 0x00cf2410
 // src: XBOX_PDB 0x00cf2410
+// pdb: hkMotionState::initMotionState | hkMotionState.obj | retail, upstream name already matches, high
+// pdb params: position, rotation
 void Swept_00cf2410::hkMotionState_initMotionState(LocalM128 const& position, LocalM128 const& rotation)
 {
     ((Swept_00cf2410_Sub*)((char*)this + 0x40))->hkSweptTransform_initSweptTransform(&position, &rotation);

@@ -4,6 +4,7 @@
 // 12 bytes: the class allocator records the allocation size at +4 and the reference count is at +8 (hkDataClassNative,
 // 0x14 bytes, keeps its hkClass* at +0xc).
 // src: HAVOK_SRC (hkDataObjectImpl.h: hkDataRefCounted members and reference counting)
+// pdb: class hkDataRefCounted, size 0xc, 3 members
 class hkDataRefCounted
 {
 public:
@@ -28,4 +29,8 @@ public:
     mutable int m_count;               // +0x08
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 32
 typedef char hkDataRefCounted_size_check[(sizeof(hkDataRefCounted) == 12) ? 1 : -1];
+#endif
+#line 33

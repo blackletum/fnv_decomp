@@ -40,11 +40,19 @@ FNV_STATIC_ASSERT(offsetof(TESBoundObject__BOUND_DATA, m_kBoundMax) == 6);
 
 #pragma pack(push, 4)
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 43
 FNV_STATIC_ASSERT(sizeof(BSTextureSet) == 8);
 FNV_STATIC_ASSERT(sizeof(TESBoundObject) == 48);
+#endif
+#line 45
 FNV_STATIC_ASSERT(offsetof(TESBoundObject, TESBoundObjectBounds) == 36);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 47
 FNV_STATIC_ASSERT(sizeof(BGSTextureSet) == 0xA0);
+#endif
+#line 48
 FNV_STATIC_ASSERT(offsetof(BGSTextureSet, pTextures) == 56);
 FNV_STATIC_ASSERT(offsetof(BGSTextureSet, m_pDecalData) == 128);
 FNV_STATIC_ASSERT(offsetof(BGSTextureSet, iFlags) == 132);
@@ -76,9 +84,10 @@ struct DecalDataDeleter : public DecalData
 };
 
 // ModelLoader queue call (0x00443af0) on the global at 0x011c3b3c.
+// pdb: class ModelLoader, size 0x30 (here 0x1), 12 members
 struct ModelLoader
 {
-    void QueueTextureFile(BSFileEntry* apEntry, int aePriority, QueuedFile* apQueuedFile);
+    void QueueTextureFile(BSFileEntry* apTextureFileEntry, int aePriority, QueuedFile* apParent);
 };
 extern ModelLoader* g_pModelLoader;
 
@@ -102,6 +111,7 @@ struct TESTextureLoader
 {
     static void ReadTextureData(TESTexture*, TESFile*);
 };
+// pdb: class TaskQueueInterface, size 0x10 (here 0x1), 4 members
 struct TaskQueueInterface
 {
     static void CopyStringToBuffer(char*, unsigned int, const char*);
@@ -114,6 +124,7 @@ class FileNameHash
   public:
     static void CreateDirectoryAndFileHashes(const char*, FileNameHash&, FileNameHash&);
 };
+// pdb: class ArchiveManager, size 0x1, 0 members
 struct ArchiveManager
 {
     static BSFileEntry* FindFileEntry(ARCHIVE_TYPE_INDEX, FileNameHash&, FileNameHash&, const char*);
@@ -155,7 +166,7 @@ struct FUN_005e79a0_t : public TESForm
 };
 struct FUN_005932e0_shell
 {
-    bool Compare(void*);
+    bool DecalData_Compare(void*);
 };
 struct FUN_005926f0_entry
 {
@@ -170,7 +181,7 @@ struct DecalDataOwned : public DecalData
 };
 struct DecalDataCopier
 {
-    void Copy(DecalData* apSrc);
+    void Copy(DecalData* apCopy);
 };
 int FUN_00406d30(char*, unsigned int, const char*);
 namespace s593030 {
@@ -181,7 +192,7 @@ struct ValueList
     int unk04;
     int unk08;
 
-    void FUN_00489100(int iValue);
+    void FUN_00489100(int apFullName);
 };
 
 struct Owner
@@ -228,6 +239,7 @@ void Owner::BGSTextureSet_SetTexturePath(unsigned int uiType, int iValue)
 }
 
 // @fnv 0x005923c0
+// pdb: BGSTextureSet::~BGSTextureSet | BGSTextureSet.obj | retail, upstream name already matches, high
 BGSTextureSet::~BGSTextureSet()
 {
     ClearData();

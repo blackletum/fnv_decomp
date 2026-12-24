@@ -21,6 +21,7 @@ class ShaderPassRenderer;
 class GraphicsRenderer;
 class NiD3DVertexDeclaration;
 #pragma pack(push, 4)
+// pdb: class BSDistantTreeShader, size 0xfc, bases: BSShader, 12 members
 class BSDistantTreeShader : public BSShader
 {
   public:
@@ -38,7 +39,7 @@ class BSDistantTreeShader : public BSShader
     NiColorA m_kColor5;                                      // +0xEC, 16 bytes
     virtual BSShader* CreateShader();
     void InitializeShaderData();
-    void UpdateShaderConstants();
+    void CreateConstantMaps();
     BSDistantTreeShader* FUN_00bb6c30(NiD3DVertexDeclaration*);
     void BSDistantTreeShader_LoadStagesAndPasses();
     // const NiRTTI* __cdecl BSDistantTreeShader::*()
@@ -63,7 +64,11 @@ class BSDistantTreeShader : public BSShader
     // BSDistantTreeShader& __cdecl BSDistantTreeShader::*(const BSDistantTreeShader&)
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 67
 FNV_STATIC_ASSERT(sizeof(BSDistantTreeShader) == 252);
+#endif
+#line 68
 FNV_STATIC_ASSERT(offsetof(BSDistantTreeShader, spRenderPass) == 108);
 FNV_STATIC_ASSERT(offsetof(BSDistantTreeShader, m_spTreeVertexShader) == 116);
 FNV_STATIC_ASSERT(offsetof(BSDistantTreeShader, m_spPixelShaderVariants) == 120);
