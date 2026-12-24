@@ -7,8 +7,8 @@ address: the same bytes once every relocation is resolved through build/units.js
 (a global named in code and the same address written as a constant are the same bytes in the game), only padding
 after it, and the same EH code in the units that list EH tails. A string or floating-point literal counts by its bytes,
 never by an address (build_and_match.py finds it in the game by its bytes, and build/units.json may not bind it), and
-data the unit defines at a bound address (a global's initializer) counts by its bytes as well: a change to a literal's
-value or to an initializer is a change, whatever build/units.json says. Renaming a function, a parameter or a type therefore
+data the unit defines at a bound address (a global's initializer) counts by its bytes as well, and by what its pointers
+lead to: a change to a literal's value or to an initializer is a change, whatever build/units.json says. Renaming a function, a parameter or a type therefore
 passes, as long as build/units.json gets the new decorated names at the same addresses; changing what any function
 compiles to fails.
 
@@ -62,7 +62,7 @@ import tempfile
 
 TOOLS = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLS))
-from compare import Coff, LITERAL, own_data    # noqa: E402
+from compare import COMPILER_TABLE, Coff, LITERAL, own_data    # noqa: E402
 from build_and_match import recipe_names       # noqa: E402
 
 RECIPE = 'build/units.json'
@@ -423,7 +423,21 @@ def fingerprint(obj, unit, names, unwind=None):
                 raise ValueError('%s: one object entry stands for two functions' % n)
     eh_names = dict(names); eh_names.update(local)
     unwind = unwind or {}
-    memo = {}
+    memo, active = {}, set()
+
+    def initializer(sym, own):
+        """What data the unit defines holds: its bytes, and where each of its pointers leads (what the unit defines
+        there included). Names nothing binds count as names. Not the pointers of the compiler's own tables, as in
+        compare.py. None for a variable that starts at zero: only the full build can tell whether the game's does."""
+        data, pointers = own[0].rstrip(b'\0'), [] if COMPILER_TABLE.match(sym['name']) else own[1]
+        key = (sym['section'], sym['value'])
+        if key in active or not data and not own[1]:
+            return None
+        active.add(key)
+        try:
+            return ('data', data, [(o, k, target(t, eh_names, addend)) for o, k, t, addend in pointers])
+        finally:
+            active.discard(key)
 
     def target(sym, mappings, addend=0):
         """What a relocation to sym + addend resolves to, in the order compare.py and build_and_match.py resolve it:
@@ -434,7 +448,9 @@ def fingerprint(obj, unit, names, unwind=None):
             return ('literal', own[0], addend)
         if sym['name'] in mappings:
             if own is not None:   # data the unit defines (a global's initializer): its bytes are part of the code's
-                return ('address', mappings[sym['name']] + addend, ('data', own[0]))   # meaning
+                held = initializer(sym, own)   # meaning
+                if held is not None:
+                    return ('address', mappings[sym['name']] + addend, held)
             return ('address', mappings[sym['name']] + addend)
         sec = sym['section']
         if sec > 0:

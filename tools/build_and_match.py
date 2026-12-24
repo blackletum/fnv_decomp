@@ -9,7 +9,8 @@ functions it must reproduce (original address, decorated symbol, size). Each uni
 every listed function is compared byte for byte, relocations included, with the same function in the image you supply.
 Data the unit defines itself and a function refers to is compared too: a floating-point or string literal must hold the
 bytes the game holds where the original refers (literals are placed by their bytes, never by a binding in
-build/units.json), and so must a global's initializer.
+build/units.json), and so must a global's starting value, with what its pointers lead to. Three things are reported and
+not counted, because they cannot be decided here: see check_data in tools/compare.py.
 
 A unit's eh_tails are the exception-handling code its functions produce: the unwind funclets and the __ehhandler$ stub
 that the compiler puts in a separate .text$x section and the linker places away from the function. Each such section
@@ -207,7 +208,7 @@ def check_unit(unit, pe, spans, scratch, names):
                         literal_symbols=unit.get('literal_symbols', []))
         try:
             coff = Coff(obj)
-            rows = compare(coff, pe, manifest, spans)
+            rows = compare(coff, pe, manifest, spans, names)
         except Exception as e:   # a missing symbol, a span that disagrees: report it, keep going
             return dict(base, status='compare-error', error=str(e)[:300])
         bad = [dict(address=x['address'], size=x['size'], differing_bytes=len(x['byte_differences']),
@@ -215,7 +216,7 @@ def check_unit(unit, pe, spans, scratch, names):
         matched = [x for x in rows if x['verdict'] == 'match']
         result = dict(base, status='ok' if not bad else 'mismatch', matched_functions=len(matched),
                       matched_bytes=sum(x['size'] for x in matched), mismatches=bad,
-                      data_warnings=sorted({w for x in rows for w in x.get('warnings', [])}))
+                      data_warnings=sorted({tuple(w) for x in rows for w in x.get('warnings', [])}))
         if unit.get('eh_tails'):
             try:
                 sections, inferred, errors = eh_sections(coff, pe, unit, rows, names)
@@ -309,7 +310,7 @@ def main():
                    eh_tail_bytes=sum(tails.values()), matched_eh_tail_bytes=sum(tails.values()) - sum(tail_bad.values()),
                    eh_tail_mismatches=sorted(tail_bad), eh_tails_by_inferred_binding=len(tail_inferred),
                    eh_inferred_names=n_inferred, eh_inferred_conflicts=n_conflict,
-                   data_warnings=sum(len(r.get('data_warnings', [])) for r in done))
+                   data_warnings=dict(Counter(kind for r in done for kind, _ in r.get('data_warnings', []))))
     if a.out:
         Path(a.out).write_text(json.dumps(dict(summary=summary, units=done), indent=1) + '\n')
     print('%d units: %s' % (len(done), ', '.join('%s %d' % kv for kv in sorted(summary['status'].items()))))
@@ -318,9 +319,12 @@ def main():
         print('EH tails matched: %d of %d; bytes %d of %d (%d through %d names bound from the original, %d conflicting)'
               % (summary['matched_eh_tails'], len(tails), summary['matched_eh_tail_bytes'], sum(tails.values()),
                  len(tail_inferred), n_inferred, n_conflict))
-    if summary['data_warnings']:
-        print('RTTI type descriptors whose name differs from the game (a class written as a struct, or another '
-              'namespace; not counted as mismatches yet): %d' % summary['data_warnings'])
+    for kind, text in (('rtti', 'RTTI type descriptors whose name differs from the game (a class written as a struct, or '
+                                'another namespace)'),
+                       ('zeroed', 'writable variables the source starts at zero where the image holds something else'),
+                       ('unplaced', 'pointers in data to something without a known address')):
+        if summary['data_warnings'].get(kind):
+            print('not counted as mismatches: %s: %d' % (text, summary['data_warnings'][kind]))
     return 0 if matched_f == functions and not tail_bad else 1
 
 
