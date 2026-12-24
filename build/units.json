@@ -309368,7 +309368,7 @@
     "?Object_DoNothing@fnv_00a67ea0@@YAXPBD0H@Z": "0x00a29680",
     "?NiStream_GetIDFromGroup@SaveStream@fnv_00a68520@@QAEIPAVNiObjectGroup@@@Z": "0x00a634f0",
     "?ReadLinkID@NiStream@@QAEXXZ": "0x00a645b0",
-    "?ReadNiPoint2Array@fnv_00a67ea0@@YAXAAUNiStream@@PAXH@Z": "0x00a67aa0",
+    "?NiPoint2_LoadBinary@fnv_00a67ea0@@YAXAAUNiStream@@PAXH@Z": "0x00a67aa0",
     "?NiPoint2_SaveBinary@fnv_00a68520@@YAXAAUSaveStream@1@PAVNiPoint2@@I@Z": "0x00a67ae0",
     "?NiGeometryData_IndexQSort@FUN_00a68820_cls@@QAEXPAGIIH@Z": "0x00a67dd0",
     "?NiAdditionalGeometryData_LockDataBlock@NiAdditionalGeometryData@@QAEPAXIPAI@Z": "0x00a72590",
