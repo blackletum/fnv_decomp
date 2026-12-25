@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Tests for how the two checks compare data a unit defines (compare.py, compare_builds.py): python3 tools/test_data.py
-Small made-up objects and memory; no game file or compiler needed. The cases come from TeeFynster's review of #36."""
+Small made-up objects and memory; no game file or compiler needed. The cases come from TeeFynster's and chaosen3's reviews of #36."""
 import struct
 import sys
 import unittest
@@ -97,6 +97,23 @@ class Values(unittest.TestCase):
         self.assertEqual(full({'_g': (text + bytes(12), DATA, {})}, {G: text + b'next' + bytes(8)}), (False, []))
         flag = {'?g@@3_NA': (b'\x01' + bytes(3), DATA, {})}   # a bool: its type says one byte
         self.assertEqual(full(flag, {G: b'\x01abc'}, g='?g@@3_NA'), (True, []))
+
+
+class Strings(unittest.TestCase):
+    def same(self, name, content, held):
+        return full({'_g': (word(0), DATA, {0: name}), name: (content, DATA, {})}, {G: word(TEXT), TEXT: held})[0]
+
+    def test_a_wide_string_is_compared_through_its_end(self):
+        def wide(text):
+            return text.encode('utf-16-le') + bytes(2)
+        for name in ('$SG1', '??_C@_15ABCDEFGH@x@'):
+            self.assertTrue(self.same(name, wide('ab') + bytes(2), wide('ab') + b'next'))
+            self.assertFalse(self.same(name, wide('ab') + bytes(2), wide('abc')))
+
+    def test_a_narrow_string_ends_at_its_terminator(self):
+        self.assertTrue(self.same('$SG1', b'ab' + bytes(2), b'ab\0next'))
+        self.assertFalse(self.same('$SG1', b'ab' + bytes(2), b'abc\0'))
+        self.assertTrue(self.same('$SG1', b'a' + bytes(3), b'a\0next'))
 
 
 class Pointers(unittest.TestCase):

@@ -164,9 +164,11 @@ def own_data(coff, symbol):
         if start <= o and o + 4 <= end:
             pointers.append((o - start, kind, coff.symbols[index], struct.unpack_from('<I', sec['data'], o)[0]))
             data[o - start:o - start + 4] = bytes(4)
-    if LITERAL.match(name):   # a string: its characters and one terminator (two bytes for a wide ??_C@_1 literal)
+    if LITERAL.match(name):   # a string: its characters and one terminator (two bytes for a wide literal)
         core = bytes(data).rstrip(b'\0')
-        width = 2 if name.startswith('??_C@_1') else 1
+        # ??_C@_1 says that a literal is wide; $SG does not, so there it is one when every second byte is zero
+        wide = name.startswith('??_C@_1') or name.startswith('$SG') and len(core) > 1 and not any(core[1::2])
+        width = 2 if wide else 1
         core += b'\0' * (len(core) % width)
         return core + b'\0' * width, []
     used = max([len(data.rstrip(b'\0'))] + [o + 4 for o, _, _, _ in pointers])
